@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>מפת הטיולים שלנו</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1f3a6e">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="הטיולים שלנו">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/192.png"><link rel="apple-touch-icon" href="icons/180.png">
+<link rel="stylesheet" href="lib/font.css">
+<link rel="stylesheet" href="lib/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div id="mapbox"><div id="map" dir="ltr"></div><div id="mapmsg">טוען מפה…</div></div>
+<div id="top">
+ <form id="fq" role="search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg>
+  <input id="q" type="search" enterkeyhint="search" placeholder="חיפוש אזור, עיר או מקום" aria-label="חיפוש אזור, עיר או מקום" autocomplete="off" autocorrect="off" spellcheck="false">
+  <button type="button" id="qx" data-a="clearq" aria-label="ניקוי החיפוש" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  <button type="button" id="more" aria-label="תפריט" aria-expanded="false" aria-controls="menu" hidden><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></form>
+ <div id="cats" role="group" aria-label="סוג מקום" hidden></div>
+ <div id="res" hidden></div><div id="menu" hidden></div>
+</div>
+<div id="ctl"><button id="bhere" aria-label="המיקום שלנו"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 2.500v3M12 18.500v3M2.5 12h3M18.5 12h3"/></svg></button><button id="bfit" aria-label="כל המקומות על המפה"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
+<div id="pick" hidden><span id="pickt"></span><button id="pickx">ביטול</button></div>
+<aside id="panel"><div id="grab"><button id="grabb" data-a="grab"><i></i></button><header data-a="grab"><h1 id="tname">מפת הטיולים שלנו</h1><p id="sub">טוען…</p></header><button id="inst" class="pri" data-a="install" hidden>התקנה בטלפון</button><div id="regs" role="group" aria-label="אזור" hidden></div></div>
+<main id="main" tabindex="-1"></main></aside>
+<dialog id="dlg"></dialog><input type="file" id="bakf" accept=".txt,.json,text/plain,application/json" hidden aria-label="בחירת קובץ גיבוי">
+<div id="toast" role="status" hidden></div>
+<input type="file" id="upl" accept="image/*" multiple hidden aria-label="בחירת תמונות">
+<script src="lib/leaflet.js"></script>
+<script src="lib/gsap.min.js"></script>
+<script src="local.js"></script>
+<script src="thumbs.js"></script>
+<script src="app.js"></script>
+</body></html>

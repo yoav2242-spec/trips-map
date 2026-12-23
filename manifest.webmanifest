@@ -1,0 +1,2 @@
+{"id":"./","name":"מפת הטיולים שלנו","short_name":"הטיולים שלנו","lang":"he","dir":"rtl","start_url":"./","scope":"./","display":"standalone","background_color":"#1f3a6e","theme_color":"#1f3a6e",
+"icons":[{"src":"icons/192.png","sizes":"192x192","type":"image/png"},{"src":"icons/512.png","sizes":"512x512","type":"image/png"},{"src":"icons/mask.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}

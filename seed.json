@@ -1,0 +1,1304 @@
+[
+[
+"trips/yunnan2027",
+{
+"name": "יונאן",
+"tz": "Asia/Shanghai",
+"regions": [
+{
+"id": "lijiang",
+"name": "ליג'יאנג"
+},
+{
+"id": "lugu",
+"name": "Lugu Lake"
+},
+{
+"id": "north",
+"name": "Shangri-La והצפון"
+},
+{
+"id": "shaxi",
+"name": "שאקסי"
+},
+{
+"id": "dali",
+"name": "דאלי"
+},
+{
+"id": "west",
+"name": "Weishan ו-Nuodeng"
+},
+{
+"id": "south",
+"name": "דרום יונאן"
+}
+]
+}
+],
+[
+"trips/yunnan2027/items/ynoldtown",
+{
+"region": "lijiang",
+"cat": "town",
+"name": "העיר העתיקה של ליג'יאנג",
+"cn": "丽江古城",
+"lat": 26.8739,
+"lng": 100.23528,
+"sub": "סמטאות, תעלות מים ובתי עץ",
+"info": "יפה, אבל צפופה ותיירותית. רחוב הברים רועש עד אחרי חצות, ולכן עדיף לבוא לכמה שעות ולישון ב-Shuhe או ב-Baisha.\nיש בה מוזיאון על תרבות Dongba ועל כתב הציורים של בני הנאשי.",
+"price": "דמי כניסה ¥50 (כ-₪25)",
+"dur": "כמה שעות",
+"food": "Naxi baba, לחם שטוח ופריך, וחמין צלעות מעושנות",
+"rank": 1,
+"alt": 2400,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/oldtown16.jpg",
+"img/oldtown45.jpg",
+"img/oldtown15.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynheilong",
+{
+"region": "lijiang",
+"cat": "nature",
+"name": "Black Dragon Pool",
+"cn": "黑龙潭",
+"lat": 26.88693,
+"lng": 100.2331,
+"sub": "הבריכה שבה משתקף הר Jade Dragon",
+"info": "פארק ליד העיר העתיקה, ובו הבריכה עם ההשתקפות המפורסמת של ההר. הבקתות והגשר נראים הכי טוב ביום בהיר.",
+"dur": "שעה עד שעתיים",
+"rank": 3,
+"alt": 2400,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/heilong49.jpg",
+"img/heilong37.jpg",
+"img/heilong5.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynshuhe",
+{
+"region": "lijiang",
+"cat": "town",
+"name": "Shuhe",
+"cn": "束河古镇",
+"lat": 26.92347,
+"lng": 100.20359,
+"sub": "הבסיס השקט ליד ליג'יאנג",
+"info": "אותה ארכיטקטורה כמו בעיר העתיקה, עם פחות אנשים. בסיס טוב ללינה, וממנה הולכים כ-5.2 ק״מ במישור עד Baisha.",
+"price": "לינה ¥200 עד 300 (מחיר ישן)",
+"dur": "1 עד 2 לילות",
+"food": "Erkuai, עוגת אורז על הגריל לארוחת בוקר",
+"unv": "חימום בחדרים. לשאול לפני שמזמינים.",
+"rank": 1,
+"alt": 2450,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/shuhe21.jpg",
+"img/shuhe0.jpg",
+"img/shuhe20.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynbaisha",
+{
+"region": "lijiang",
+"cat": "culture",
+"name": "Baisha וציורי הקיר",
+"cn": "白沙壁画",
+"lat": 26.95866,
+"lng": 100.21636,
+"sub": "כפר שקט עם ציורי קיר מהמאה ה-15",
+"info": "ציורי קיר שמערבבים בודהיזם טיבטי, נאשי וסיני באותה תמונה. הכפר קרוב להר, שקט יותר מ-Shuhe, ומשם ממשיכים ל-Yuhu.",
+"price": "ציורי הקיר ¥30 (כ-₪15), לינה כ-¥180 (מחיר ישן)",
+"dur": "חצי יום או לילה",
+"rank": 1,
+"alt": 2500,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/baisha26.jpg",
+"img/baisha18.jpg",
+"img/baisha5.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynyuhu",
+{
+"region": "lijiang",
+"cat": "town",
+"name": "Yuhu",
+"cn": "玉湖村",
+"lat": 27.01462,
+"lng": 100.21263,
+"sub": "כפר אבן למרגלות Jade Dragon",
+"info": "הכפר האחרון לפני ההר. מגיעים בהליכה של 7.3 ק״מ מ-Baisha, או בשאטל. מכאן יוצאים ל-Ganheba.",
+"dur": "חצי יום",
+"unv": "איפה ישנים בכפר ואם יש חימום.",
+"rank": 2,
+"alt": 2750,
+"altApprox": true,
+"type": "place",
+"status": "idea"
+}
+],
+[
+"trips/yunnan2027/items/ynganheba",
+{
+"region": "lijiang",
+"cat": "nature",
+"name": "Ganheba",
+"cn": "干河坝",
+"lat": 27.07105,
+"lng": 100.259,
+"sub": "עמק נחל יבש מתחת לשלג",
+"info": "עמק שקט עם נוף ישיר להר, ומעט תיירים. מ-Yuhu עד הכניסה לעמק כ-7.5 ק״מ. המסלול הארוך הוא כ-12.5 ק״מ, עלייה של 600 מ׳ וכ-5.5 שעות.\nהנקודה על המפה היא קצה השביל שמסומן ב-OpenStreetMap ליד Milk Lake.",
+"price": "לא ידוע",
+"dur": "2.5 עד 5.5 שעות",
+"warn": "הודעת המחוז מ-7.1.2026 אוסרת הליכה באזורים לא מפותחים מעל 3,500 מ׳. המסלול שממשיך ל-Milk Lake מופיע ברשימת האסורים. שואלים ב-Yuhu ולא עולים מעבר לעמק.",
+"unv": "מצב השלג והשביל בינואר.",
+"links": [
+"https://www.gokunming.com/en/blog/item/4574/hiking-in-lijiang-dry-river-valley",
+"https://m.sohu.com/a/973837504_100260304"
+],
+"approx": true,
+"rank": 2,
+"alt": 3050,
+"altApprox": true,
+"type": "place",
+"status": "idea"
+}
+],
+[
+"trips/yunnan2027/items/ynglacier",
+{
+"region": "lijiang",
+"cat": "nature",
+"name": "Jade Dragon, Glacier Park",
+"cn": "玉龙雪山冰川公园",
+"lat": 27.10482,
+"lng": 100.19971,
+"sub": "השלג הבטוח שלכם, 4,506 מ׳",
+"info": "רכבל גדול עולה עד ליד הקרחון, ומשם מדרגות עץ. יש השכרת מעילים וחמצן. כרטיסים נפתחים 7 ימים מראש, ומזמינים עם הדרכון.\nסיור מ-Trip.com שכולל גם את Blue Moon Valley עולה מ-¥350 לאדם.",
+"price": "רכבל ¥120, ועוד ¥120 כניסה ואוטובוס (יחד כ-₪120)",
+"dur": "יום שלם",
+"warn": "גבוה מאוד. קודם יומיים של התאקלמות. הרכבל נסגר ברוח, ובערך ב-20 בכל חודש לתחזוקה.",
+"links": [
+"https://homegroundchina.com/guides/jade-dragon-snow-mountain-cable-car-booking/",
+"https://visit-yunnan.com/en/blog/jade-dragon-snow-mountain-guide",
+"https://www.chinahighlights.com/lijiang/attraction/jade-dragon-snow-mountain.htm"
+],
+"rank": 1,
+"alt": 4506,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/glacier3.jpg",
+"img/glacier10.jpg",
+"img/glacier8.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynspruce",
+{
+"region": "lijiang",
+"cat": "nature",
+"name": "Spruce Meadow",
+"cn": "云杉坪",
+"lat": 27.14357,
+"lng": 100.22953,
+"sub": "אחו ביער עם מבט אל ההר",
+"info": "החלופה הנמוכה אם הגובה ב-Glacier Park קשה או אם הרכבל הגדול סגור. רכבל קטן מוביל לאחו מוקף עצי אשוח.",
+"price": "רכבל ¥40, ועוד ¥120 כניסה ואוטובוס (יחד כ-₪80)",
+"dur": "2 עד 3 שעות",
+"links": [
+"https://homegroundchina.com/guides/jade-dragon-snow-mountain-cable-car-booking/"
+],
+"rank": 3,
+"alt": 3240,
+"type": "place",
+"status": "idea"
+}
+],
+[
+"trips/yunnan2027/items/ynbluemoon",
+{
+"region": "lijiang",
+"cat": "nature",
+"name": "Blue Moon Valley",
+"cn": "蓝月谷",
+"lat": 27.12938,
+"lng": 100.24193,
+"sub": "אגמי טורקיז מתחת להר",
+"info": "שרשרת בריכות בצבע טורקיז למרגלות Jade Dragon. משלבים אותה באותו יום עם Glacier Park.",
+"price": "כלול בכניסה להר",
+"dur": "1 עד 2 שעות",
+"links": [
+"https://www.chinahighlights.com/lijiang/attraction/jade-dragon-snow-mountain.htm"
+],
+"rank": 2,
+"alt": 2900,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/glacier4.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynwenhai",
+{
+"region": "lijiang",
+"cat": "nature",
+"name": "Wenhai",
+"cn": "文海",
+"lat": 26.97912,
+"lng": 100.16475,
+"sub": "אגם וכפר בהרים מעל Baisha",
+"info": "ההליכה היחידה בתוכנית שהיא באמת מכפר לכפר: מ-Baisha כ-12 ק״מ, עלייה של 750 מ׳ וכ-4 שעות. אפשר להמשיך למחרת בירידה אל Lashi.",
+"price": "לא ידוע",
+"dur": "לילה אחד",
+"unv": "אם הלודג׳ פתוח בחורף ואם יש בו חימום.",
+"maybe": true,
+"rank": 2,
+"alt": 3100,
+"type": "place",
+"status": "idea"
+}
+],
+[
+"trips/yunnan2027/items/ynlashi",
+{
+"region": "lijiang",
+"cat": "nature",
+"name": "Lashihai",
+"cn": "拉市海",
+"lat": 26.88172,
+"lng": 100.13342,
+"sub": "אגם וביצות ליד ליג'יאנג",
+"info": "אגם רדוד עם שמורת ציפורים, רכיבה על סוסים ושיט. יש הרבה חבילות מכירה, אז בודקים מחיר לפני שעולים על סוס.",
+"price": "לא נבדק",
+"dur": "חצי יום",
+"maybe": true,
+"rank": 3,
+"alt": 2450,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/lashi0.jpg",
+"img/lashi7.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynbaoshan",
+{
+"region": "lijiang",
+"cat": "town",
+"name": "Baoshan Stone City",
+"cn": "宝山石头城",
+"lat": 27.47581,
+"lng": 100.43109,
+"sub": "כפר על סלע מעל נהר Jinsha",
+"info": "כפר נאשי על גוש סלע, עם טרסות שיורדות אל הנהר. ההליכות סביבו בינוניות עד קשות.",
+"price": "אוטובוס כ-₪23",
+"dur": "2 עד 3 ימים",
+"unv": "לינה, חימום ומצב הדרך בחורף.",
+"maybe": true,
+"rank": 2,
+"alt": 1700,
+"altApprox": true,
+"type": "place",
+"status": "idea"
+}
+],
+[
+"trips/yunnan2027/items/ynlangfang",
+{
+"region": "lugu",
+"cat": "town",
+"name": "Langfang Pier",
+"cn": "蒗放",
+"lat": 27.67369,
+"lng": 100.81941,
+"sub": "הצד השקט של Lugu Lake, המלצה שקיבלתם",
+"info": "כפר קטן על גדת האגם, נקודת צילום ואזור לינה. אוטובוס מליג'יאנג לאגם לוקח כ-4 שעות.",
+"price": "כניסה לאגם ¥70, אוטובוס ¥80 עד 100, לינה כ-¥200 לאדם",
+"dur": "2 עד 3 לילות",
+"food": "בשר חזיר מיובש של בני Mosuo, סיר נחושת, כ-¥100 לארוחה",
+"warn": "קר מאוד בחורף, עם כפור.",
+"unv": "חימום בחדרים. לבדוק בכל הזמנה.",
+"links": [
+"https://www.chinaxiantour.com/lijiang-attractions/lugu-lake.html",
+"https://nz.trip.com/moments/detail/ninglang-2169-139117973"
+],
+"rank": 1,
+"alt": 2700,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/langfang1.jpg",
+"img/langfang32.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynlige",
+{
+"region": "lugu",
+"cat": "town",
+"name": "Lige",
+"cn": "里格",
+"lat": 27.73232,
+"lng": 100.74613,
+"sub": "לשון יבשה בתוך האגם",
+"info": "כפר על חצי אי קטן, שקט בחורף. סירות יוצאות בערפל הבוקר, בערך בין 7:30 ל-9:00.",
+"price": "סירה ¥30 עד 60",
+"dur": "חצי יום",
+"links": [
+"https://www.chinaxiantour.com/lijiang-attractions/lugu-lake.html"
+],
+"rank": 1,
+"alt": 2700,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/langfang0.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/yngemu",
+{
+"region": "lugu",
+"cat": "nature",
+"name": "הר Gemu",
+"cn": "格姆女神山",
+"lat": 27.75372,
+"lng": 100.74972,
+"sub": "תצפית מעל כל האגם",
+"info": "הר האלה של בני Mosuo. רכבל כיסאות עולה כמעט עד לתצפית.",
+"price": "רכבל ¥70 (כ-₪35)",
+"dur": "2 עד 3 שעות",
+"links": [
+"https://www.chinaxiantour.com/lijiang-attractions/lugu-lake.html"
+],
+"rank": 2,
+"alt": 3450,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/gemu6.jpg",
+"img/gemu3.jpg",
+"img/langfang6.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynzouhun",
+{
+"region": "lugu",
+"cat": "culture",
+"name": "גשר Walking Marriage",
+"cn": "走婚桥",
+"lat": 27.71292,
+"lng": 100.87578,
+"sub": "גשר עץ ארוך מעל ביצת קנים",
+"info": "הגשר נקרא על שם מנהג הנישואים של בני Mosuo, שבו בני הזוג לא גרים יחד. הולכים עליו מעל Grass Lake.",
+"dur": "שעה",
+"rank": 2,
+"alt": 2700,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/zouhun3.jpg",
+"img/zouhun5.jpg",
+"img/langfang44.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynlover",
+{
+"region": "lugu",
+"cat": "nature",
+"name": "Lover's Beach",
+"cn": "情人滩",
+"lat": 27.74371,
+"lng": 100.81583,
+"sub": "חוף שקט בצפון האגם",
+"info": "עצירה קצרה בסיבוב סביב האגם.",
+"dur": "חצי שעה",
+"rank": 3,
+"alt": 2700,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/langfang11.jpg",
+"img/langfang15.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/yntlg",
+{
+"region": "north",
+"cat": "nature",
+"name": "Tiger Leaping Gorge, החלק העליון",
+"cn": "上虎跳峡",
+"lat": 27.19223,
+"lng": 100.11411,
+"sub": "קניון עוצמתי בדרך ל-Shangri-La",
+"info": "שביל עץ מסודר אל המקום הצר ביותר בקניון. עוצרים כאן בדרך מליג'יאנג ל-Shangri-La. הסעה דרך Trip.com עולה מ-¥108 לאדם.",
+"price": "כניסה ¥45 (כ-₪22)",
+"dur": "2 עד 3 שעות",
+"warn": "רק החלק העליון. לפי אתר עצמאי, ה-High Trail סגור בצו של שמורת Haba מ-20.10.2026, בלי תאריך סיום.",
+"links": [
+"https://www.travelchinaguide.com/cityguides/lijiang-to-shangri-la.htm"
+],
+"rank": 1,
+"alt": 1800,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/tlg41.jpg",
+"img/tlg43.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynhaba",
+{
+"region": "north",
+"cat": "town",
+"name": "Haba",
+"cn": "哈巴村",
+"lat": 27.38164,
+"lng": 100.13596,
+"sub": "כפר הרים קטן מתחת להר השלג",
+"info": "כפר שקט מתחת להר Haba (5,396 מ׳). אין תחנת אוטובוס, ובעלי האכסניות יודעים מתי עובר האוטובוס הבא.",
+"price": "אוטובוס מליג'יאנג ¥37 עד 40",
+"dur": "1 עד 2 לילות",
+"food": "בעיקר באכסניה",
+"warn": "ייתכן שהשבילים סביב הכפר כלולים בצו הסגירה של השמורה.",
+"unv": "לינה, חימום ואוטובוסים בחורף.",
+"links": [
+"https://en.wikivoyage.org/wiki/Haba"
+],
+"maybe": true,
+"rank": 2,
+"alt": 2650,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/haba2.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/yndukezong",
+{
+"region": "north",
+"cat": "town",
+"name": "Shangri-La, Dukezong",
+"cn": "独克宗古城",
+"lat": 27.81051,
+"lng": 99.70758,
+"sub": "עיר עתיקה טיבטית וגלגל תפילה ענק",
+"info": "קרה, בהירה וטיבטית. בינואר יש בממוצע רק כ-3 ימי שלג. רכבת מליג'יאנג לוקחת כשעה וחצי.",
+"price": "רכבת ¥49 עד 70, רכב פרטי ליום מ-¥498",
+"dur": "3 לילות",
+"food": "חמין יאק ותה חמאה",
+"warn": "לילה ממוצע בינואר הוא כ-9 מעלות מתחת לאפס. רק חדר עם חימום.",
+"unv": "כמה מסעדות ואכסניות פתוחות בחורף.",
+"links": [
+"https://www.travelchinaguide.com/cityguides/lijiang-to-shangri-la.htm"
+],
+"rank": 1,
+"alt": 3300,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/dukezong3.jpg",
+"img/dukezong7.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynsongzan",
+{
+"region": "north",
+"cat": "culture",
+"name": "Songzanlin",
+"cn": "松赞林寺",
+"lat": 27.86359,
+"lng": 99.70422,
+"sub": "המנזר הטיבטי הגדול ביונאן",
+"info": "מתחם מנזר על גבעה עם גגות זהב. הולכים סביבו בכיוון השעון, כמו המתפללים.",
+"dur": "חצי יום",
+"rank": 1,
+"alt": 3300,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/songzan39.jpg",
+"img/songzan57.jpg",
+"img/songzan37.jpg",
+"img/songzan24.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynnapa",
+{
+"region": "north",
+"cat": "nature",
+"name": "Napa Lake",
+"cn": "纳帕海",
+"lat": 27.87962,
+"lng": 99.64048,
+"sub": "אגם עונתי ומישור מרעה",
+"info": "מישור רחב מוקף הרים, ליד Shangri-La. אפשר לשלב באותו יום עם Songzanlin.",
+"price": "כניסה ¥30, מונית הלוך ושוב ¥150 עד 200",
+"dur": "חצי יום",
+"rank": 2,
+"alt": 3250,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/napa4.jpg",
+"img/napa7.jpg",
+"img/napa13.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynpudacuo",
+{
+"region": "north",
+"cat": "nature",
+"name": "Pudacuo",
+"cn": "普达措",
+"lat": 27.91136,
+"lng": 99.95206,
+"sub": "שבילי עץ סביב אגם Shudu",
+"info": "פארק לאומי עם אגם, יער ושבילי עץ נוחים. הנקודה היא האגם. נכנסים ממרכז המבקרים שבדרום הפארק, וממשיכים באוטובוס פנימי.",
+"price": "¥138 כולל אוטובוס (כ-₪69)",
+"dur": "יום",
+"unv": "מקור אחד כותב שחלקים נסגרו לתחזוקה.",
+"rank": 2,
+"alt": 3600,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/pudacuo2.jpg",
+"img/pudacuo7.jpg",
+"img/pudacuo9.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynyubeng",
+{
+"region": "north",
+"cat": "nature",
+"name": "Yubeng",
+"cn": "雨崩村",
+"lat": 28.40062,
+"lng": 98.79129,
+"sub": "כפר מתחת ל-Meili, מגיעים אליו ברגל",
+"info": "הנוף החזק ביותר ברשימה, וגם הקשה ביותר. היום הראשון הוא כ-18 ק״מ עם 1,500 מ׳ עלייה. מהכפר יוצאים ל-Ice Lake ול-Sacred Waterfall.",
+"price": "לא ידוע",
+"dur": "5 לילות כולל הדרך",
+"food": "באכסניות",
+"warn": "בחורף המעבר עלול להיסגר בשלג, וחלק מהאכסניות סגורות. בפברואר 2025 האזור נסגר זמנית.",
+"unv": "מצב הכביש והמעבר עכשיו.",
+"links": [
+"https://www.takeyourbackpack.com/backpacking-in-china/hike-yubeng-village-trek/",
+"https://globaltimes.cn/page/202502/1329066.shtml",
+"https://yunoritravel.com/journeys/northwest-yunnan-yubeng-adventure/"
+],
+"maybe": true,
+"rank": 1,
+"alt": 3200,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/yubeng11.jpg",
+"img/yubeng4.jpg",
+"img/yubeng0.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynsideng",
+{
+"region": "shaxi",
+"cat": "town",
+"name": "שאקסי, כיכר Sideng",
+"cn": "沙溪寺登街",
+"lat": 26.31969,
+"lng": 99.85142,
+"sub": "כיכר שוק עתיקה מדרך התה והסוסים",
+"info": "במת תיאטרון מול מקדש Xingjiao, סביב כיכר מרוצפת. עיירה שקטה עם אכסניות בחצרות.\nמליג'יאנג נוסעים כשעה ל-Jianchuan, ומשם כ-45 דקות במיניבוס.",
+"price": "שאטל מדאלי ¥80 (כ-₪40)",
+"dur": "4 עד 5 לילות",
+"food": "חמין פטריות וגבינת עיזים מקומית",
+"unv": "חימום בחדרים.",
+"links": [
+"https://www.yunnanexploration.com/destination/shaxi-ancient-town/transportation"
+],
+"rank": 1,
+"alt": 2100,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/sideng46.jpg",
+"img/sideng42.jpg",
+"img/sideng34.jpg",
+"img/sideng28.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynmarket",
+{
+"region": "shaxi",
+"cat": "food",
+"name": "שוק יום שישי בשאקסי",
+"cn": "沙溪赶集",
+"lat": 26.31885,
+"lng": 99.8502,
+"sub": "השוק השבועי של כפרי העמק",
+"info": "כפריים בני Bai ו-Yi יורדים מההרים עם ירקות, עשבים, בדים וחיות. השוק מתקיים בכל יום שישי.\nהשוק נפרש ברחובות ליד הכיכר, והנקודה מסמנת את אזור מרכז העיירה.",
+"dur": "בוקר",
+"food": "דוכני אטריות אורז ותפוחי אדמה עם צ׳ילי",
+"approx": true,
+"rank": 2,
+"alt": 2100,
+"altApprox": true,
+"type": "food",
+"status": "idea"
+}
+],
+[
+"trips/yunnan2027/items/ynyujin",
+{
+"region": "shaxi",
+"cat": "culture",
+"name": "גשר Yujin",
+"cn": "玉津桥",
+"lat": 26.31783,
+"lng": 99.85233,
+"sub": "גשר האבן של שיירות הסוסים",
+"info": "כאן חצו השיירות את הנהר בדרך לטיבט. יפה בזריחה, חמש דקות מהכיכר.",
+"dur": "חצי שעה",
+"rank": 3,
+"alt": 2100,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/yujin5.jpg",
+"img/yujin6.jpg",
+"img/yujin1.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynshibao",
+{
+"region": "shaxi",
+"cat": "culture",
+"name": "Shibaoshan",
+"cn": "石钟山石窟",
+"lat": 26.35943,
+"lng": 99.83649,
+"sub": "פסלי בודהה בסלע אדום, המאה ה-9",
+"info": "מערות מגולפות מתקופת ממלכת Nanzhao, כמעט בלי מבקרים. מהעיירה כ-5.3 ק״מ, ואחריהם עלייה אל מקדש Shizhong. אין תחבורה ציבורית בקטע האחרון.",
+"price": "כניסה ¥50 (כ-₪25)",
+"dur": "חצי יום עד יום",
+"rank": 1,
+"alt": 2450,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/shibao3.jpg",
+"img/shibao6.jpg",
+"img/shibao5.jpg",
+"img/shibao2.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynshadeng",
+{
+"region": "shaxi",
+"cat": "nature",
+"name": "Shadengqing",
+"cn": "沙登箐",
+"lat": 26.34515,
+"lng": 99.8384,
+"sub": "הליכה קצרה מהעיירה אל גילופים",
+"info": "כ-4.7 ק״מ מהעיירה, קצת יותר משעה. במפה זהו אתר של גילופי סלע, חלק ממערות Shizhongshan.",
+"dur": "חצי יום",
+"unv": "אם זו גם התצפית עם הביתן שהמקור מתאר.",
+"rank": 3,
+"alt": 2200,
+"altApprox": true,
+"type": "place",
+"status": "idea"
+}
+],
+[
+"trips/yunnan2027/items/ynjianchuan",
+{
+"region": "shaxi",
+"cat": "town",
+"name": "Jianchuan",
+"cn": "剑川古城",
+"lat": 26.53289,
+"lng": 99.90203,
+"sub": "עיר עתיקה של נגרי העץ",
+"info": "תחנת מעבר בין ליג'יאנג לשאקסי, עם עיר עתיקה קטנה וגילופי עץ. המיניבוס לשאקסי יוצא כשהוא מתמלא, אז מגיעים לפני הערב.",
+"dur": "כמה שעות",
+"rank": 2,
+"alt": 2200,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/jianchuan16.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/yndali",
+{
+"region": "dali",
+"cat": "town",
+"name": "העיר העתיקה של דאלי",
+"cn": "大理古城",
+"lat": 25.69565,
+"lng": 100.16267,
+"sub": "בין הרי Cangshan לאגם Erhai",
+"info": "שמש, בתי קפה ואווירה רגועה. בחורף 2 עד 16 מעלות. בסיס נוח לרכבלים, למקדשים ולכפרים.",
+"price": "לינה על האגם כ-¥300 לאדם",
+"dur": "4 לילות יחד עם Xizhou",
+"food": "Rushan, גבינה על מקל עם ריבת ורדים, ודג מהאגם",
+"links": [
+"https://www.gokunming.com/en/blog/item/2260/getting_away_trekking_around_dali_and_beyond"
+],
+"rank": 1,
+"alt": 2000,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/dali375.jpg",
+"img/dali10.jpg",
+"img/dali3201.jpg",
+"img/dali340.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynpagoda",
+{
+"region": "dali",
+"cat": "culture",
+"name": "שלוש הפגודות",
+"cn": "崇圣寺三塔",
+"lat": 25.70864,
+"lng": 100.14657,
+"sub": "סמל של דאלי, מהמאה ה-9",
+"info": "שלוש פגודות גבוהות מתחת להרים. אפשר לצלם אותן מבחוץ, מכיוון פארק ההשתקפות.",
+"price": "כניסה ¥75 (מחיר ישן)",
+"dur": "1 עד 2 שעות",
+"rank": 2,
+"alt": 2050,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/pag234.jpg",
+"img/pag29.jpg",
+"img/pag238.jpg",
+"img/pag242.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynzhonghe",
+{
+"region": "dali",
+"cat": "nature",
+"name": "Cangshan, Zhonghe ושביל Jade Belt",
+"cn": "苍山中和寺",
+"lat": 25.68682,
+"lng": 100.13042,
+"sub": "כיסא רכבל ושביל שטוח מעל האגם",
+"info": "הרכבל המומלץ בדאלי: כיסא פתוח ושקט, עם גישה לשביל Jade Belt. בין Zhonghe ל-Gantong כ-10 ק״מ, אז כדאי לעשות רק קטע.",
+"price": "רכבל ¥60 הלוך ושוב (כ-₪30)",
+"dur": "חצי יום",
+"warn": "רק שבילים מוסדרים. עונת השריפות נמשכת מ-15.11 עד 15.6. שביל Gantong ל-Qingbixi נסגר באפריל 2026, ולא ידוע אם נפתח.",
+"links": [
+"https://travelchinawith.me/attractions/yunnan/dali/cangshan-cable-cars/"
+],
+"rank": 1,
+"alt": 2600,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/zhonghe5.jpg",
+"img/zhonghe3.jpg",
+"img/zhonghe2.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/yngantong",
+{
+"region": "dali",
+"cat": "nature",
+"name": "Cangshan, רכבל Gantong",
+"cn": "苍山感通索道",
+"lat": 25.64801,
+"lng": 100.14277,
+"sub": "קרוניות סגורות ונוף לקניון",
+"info": "החלופה החמה יותר ל-Zhonghe. יש כ-225 מדרגות והרבה קבוצות.",
+"price": "רכבל ¥80 (כ-₪40)",
+"dur": "חצי יום",
+"links": [
+"https://travelchinawith.me/attractions/yunnan/dali/cangshan-cable-cars/"
+],
+"rank": 3,
+"alt": 2600,
+"altApprox": true,
+"type": "place",
+"status": "idea"
+}
+],
+[
+"trips/yunnan2027/items/ynximatan",
+{
+"region": "dali",
+"cat": "nature",
+"name": "Cangshan, Ximatan",
+"cn": "洗马潭",
+"lat": 25.66004,
+"lng": 100.09987,
+"sub": "אגם קטן ליד הפסגה, 3,920 מ׳",
+"info": "הרכבל הגבוה של דאלי. נסגר הרבה בגלל רוח, ופחות נחוץ אם כבר הייתם ב-Glacier Park.",
+"price": "רכבל ¥300 (כ-₪150), חצי דרך ¥160",
+"dur": "חצי יום",
+"links": [
+"https://travelchinawith.me/attractions/yunnan/dali/cangshan-cable-cars/"
+],
+"maybe": true,
+"rank": 2,
+"alt": 3920,
+"type": "place",
+"status": "idea"
+}
+],
+[
+"trips/yunnan2027/items/ynxizhou",
+{
+"region": "dali",
+"cat": "town",
+"name": "Xizhou",
+"cn": "喜洲古镇",
+"lat": 25.85657,
+"lng": 100.13001,
+"sub": "אחוזות סוחרים, שדות ולחם חם",
+"info": "עיירה של בני Bai, 20 ק״מ מצפון לדאלי. בסיס שקט יותר מהעיר העתיקה, עם שוק בוקר ובתי חצר.",
+"price": "לינה כ-¥250 (מחיר ישן)",
+"dur": "לילה עד 3",
+"food": "Xizhou baba, לחם שכבות מהמחבת, כ-¥6",
+"rank": 1,
+"alt": 2000,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/xizhou1.jpg",
+"img/xizhou28.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynzhoucheng",
+{
+"region": "dali",
+"cat": "culture",
+"name": "Zhoucheng",
+"cn": "周城",
+"lat": 25.89792,
+"lng": 100.1073,
+"sub": "הכפר של בדי האינדיגו",
+"info": "כאן צובעים בדים באינדיגו כבר דורות. מ-Xizhou הולכים 9.6 ק״מ כמעט במישור, כשעתיים, ואפשר לחזור באוטובוס.",
+"price": "סדנה ¥120 עד 180 (מחיר ישן)",
+"dur": "חצי יום",
+"rank": 1,
+"alt": 2000,
+"altApprox": true,
+"type": "place",
+"status": "idea"
+}
+],
+[
+"trips/yunnan2027/items/ynerhai",
+{
+"region": "dali",
+"cat": "nature",
+"name": "Erhai, השביל על האגם",
+"cn": "洱海生态廊道",
+"lat": 25.75227,
+"lng": 100.15181,
+"sub": "שביל אופניים והליכה לאורך האגם",
+"info": "שביל ארוך בלי מכוניות על הגדה המערבית. אפשר גם סיור יום סביב האגם, מ-¥68 לאדם, שעובר ב-Xizhou וב-Shuanglang.",
+"dur": "חצי יום עד יום",
+"rank": 1,
+"alt": 1950,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/erhai24.jpg",
+"img/erhai18.jpg",
+"img/erhai40.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynshuanglang",
+{
+"region": "dali",
+"cat": "town",
+"name": "Shuanglang",
+"cn": "双廊",
+"lat": 25.91503,
+"lng": 100.19275,
+"sub": "כפר בתי קפה על הגדה המזרחית",
+"info": "כפר על המים עם מבט אל Cangshan. תיירותי יותר, ומספיק לעצור בו ביום הסיור סביב האגם.",
+"price": "לא נבדק",
+"dur": "כמה שעות",
+"maybe": true,
+"rank": 2,
+"alt": 2000,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/shuanglang3.jpg",
+"img/shuanglang1.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynweishan",
+{
+"region": "west",
+"cat": "town",
+"name": "Weishan",
+"cn": "巍山古城",
+"lat": 25.2292,
+"lng": 100.30838,
+"sub": "עיר עתיקה שחיה את עצמה",
+"info": "עיר שקטה עם שערים, בתים ישנים ואוכל רחוב, ומעט תיירים. הרכבת מתחנת דאלי לוקחת 22 דקות.",
+"price": "רכבת ¥15 עד 20, לינה ¥150 עד 300",
+"dur": "לילה אחד",
+"food": "Yi gen mian, אטריה אחת ארוכה",
+"links": [
+"https://travelchinawith.me/attractions/yunnan/dali/weishan-ancient-town/"
+],
+"maybe": true,
+"rank": 1,
+"alt": 1750,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/weishan25.jpg",
+"img/weishan20.jpg",
+"img/weishan21.jpg",
+"img/weishan57.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynweibao",
+{
+"region": "west",
+"cat": "culture",
+"name": "Weibaoshan",
+"cn": "巍宝山",
+"lat": 25.17947,
+"lng": 100.34967,
+"sub": "הר של מקדשים טאואיסטיים ביער",
+"info": "הליכה בין מקדשים קטנים ביער, ליד Weishan. הנקודה היא מקדש Jade Emperor.",
+"price": "כניסה ¥40 (כ-₪20)",
+"dur": "חצי יום",
+"links": [
+"https://travelchinawith.me/attractions/yunnan/dali/weishan-ancient-town/"
+],
+"maybe": true,
+"rank": 1,
+"alt": 2300,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/weibao0.jpg",
+"img/weibao3.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynnuodeng",
+{
+"region": "west",
+"cat": "town",
+"name": "Nuodeng",
+"cn": "诺邓",
+"lat": 25.91796,
+"lng": 99.37814,
+"sub": "כפר מלח בן אלף שנים על צלע הר",
+"info": "כפר עתיק ונידח שידוע בנקניק החזיר המיובש שלו. אוטובוס מדאלי ל-Yunlong לוקח כ-3.5 שעות, ומשם עוד 20 עד 30 דקות במיניוואן.",
+"price": "מיניוואן ¥30 עד 40 לרכב",
+"dur": "1 עד 2 לילות",
+"food": "חזיר מיובש במלח מקומי",
+"warn": "הרבה מדרגות. עדיף להגיע עם תיק גב.",
+"unv": "חימום בחדרים, ולוח האוטובוסים (המקור מ-2018).",
+"links": [
+"https://www.yunnanexploration.com/?p=17347",
+"https://www.ipacktravel.com/post/nuodeng-ancient-village-yunlong"
+],
+"maybe": true,
+"rank": 1,
+"alt": 1900,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/nuodeng28.jpg",
+"img/nuodeng231.jpg",
+"img/nuodeng228.jpg",
+"img/nuodeng220.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynkunming",
+{
+"region": "south",
+"cat": "town",
+"name": "קונמינג, Green Lake",
+"cn": "翠湖公园",
+"lat": 25.05149,
+"lng": 102.70252,
+"sub": "עיר המעבר בדרך לדרום",
+"info": "עיר גדולה ונוחה ללילה בדרך. לפי המומחית יש בינואר פסטיבל פנסים בחינם. רכבת מדאלי לוקחת כשעתיים עד שלוש.",
+"price": "רכבת מדאלי ¥109 עד 155",
+"dur": "לילה אחד",
+"maybe": true,
+"rank": 1,
+"alt": 1900,
+"altApprox": true,
+"type": "place",
+"status": "idea"
+}
+],
+[
+"trips/yunnan2027/items/ynduoyishu",
+{
+"region": "south",
+"cat": "nature",
+"name": "Yuanyang, Duoyishu",
+"cn": "多依树梯田",
+"lat": 23.09222,
+"lng": 102.79475,
+"sub": "טרסות אורז מוצפות בזריחה",
+"info": "הטרסות מלאות מים מנובמבר עד אפריל, אז ינואר הוא זמן טוב. Duoyishu היא נקודת הזריחה.",
+"price": "לא נבדק",
+"dur": "2 עד 3 לילות באזור",
+"unv": "זמן הנסיעה מקונמינג וטמפרטורת הלילה.",
+"links": [
+"https://www.tripbase.com/destinations/yuanyang-china/when-to-visit/"
+],
+"maybe": true,
+"rank": 1,
+"alt": 1900,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/duoyishu10.jpg",
+"img/duoyishu0.jpg",
+"img/duoyishu11.jpg",
+"img/duoyishu13.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynlaohuzui",
+{
+"region": "south",
+"cat": "nature",
+"name": "Yuanyang, Laohuzui",
+"cn": "老虎嘴梯田",
+"lat": 23.07597,
+"lng": 102.74355,
+"sub": "תצפית השקיעה על הטרסות",
+"info": "הצד השני של אותו רכס, מתאים לשעות אחר הצהריים.",
+"price": "לא נבדק",
+"dur": "שעה עד שעתיים",
+"maybe": true,
+"rank": 2,
+"alt": 1600,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/laohuzui1.jpg",
+"img/laohuzui0.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynjianshui",
+{
+"region": "south",
+"cat": "town",
+"name": "Jianshui",
+"cn": "建水古城",
+"lat": 23.61923,
+"lng": 102.82947,
+"sub": "עיר עתיקה ושער Chaoyang",
+"info": "עיר של מלומדים עם מקדש קונפוציוס גדול ובית משפחת Zhu. הליכה שטוחה ונוחה. כ-6 ק״מ מחוץ לעיר עומד גשר Double Dragon, זה שבתמונה הראשונה.",
+"price": "לינה ¥150 עד 200 (מחיר ישן)",
+"dur": "1 עד 2 לילות",
+"food": "טופו על הגריל, חמין עוף באידוי",
+"maybe": true,
+"rank": 1,
+"alt": 1300,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/jianshui42.jpg",
+"img/jianshui52.jpg",
+"img/jianshui50.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynpuzhehei",
+{
+"region": "south",
+"cat": "nature",
+"name": "Puzhehei",
+"cn": "普者黑",
+"lat": 24.13324,
+"lng": 104.12074,
+"sub": "אגמים בין גבעות קארסט",
+"info": "נוף של גבעות עגולות ואגמים, הליכה שטוחה. בדרך למזרח המחוז.",
+"price": "לא נבדק",
+"dur": "1 עד 2 לילות",
+"maybe": true,
+"rank": 1,
+"alt": 1450,
+"altApprox": true,
+"type": "place",
+"status": "idea"
+}
+],
+[
+"trips/yunnan2027/items/ynjingmai",
+{
+"region": "south",
+"cat": "nature",
+"name": "Jingmai",
+"cn": "景迈山古茶林",
+"lat": 22.18465,
+"lng": 99.98848,
+"sub": "יערות תה עתיקים וכפרי Dai ו-Bulang",
+"info": "חם יחסית בינואר, והליכה קלה בין כפרים כמו Wengji. מקונמינג רכבת של כ-3 שעות ל-Pu'er, ואז 3 עד 3.5 שעות באוטובוס.",
+"price": "רכבת ¥148",
+"dur": "2 עד 3 לילות",
+"unv": "לינה בינואר והמשך הדרך ללאוס.",
+"links": [
+"https://www.chinahighlights.com/xishuangbanna/attraction/jingmai-mountain.htm"
+],
+"maybe": true,
+"rank": 1,
+"alt": 1350,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/jingmai4.jpg",
+"img/jingmai40.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynxtbg",
+{
+"region": "south",
+"cat": "nature",
+"name": "Xishuangbanna, הגן הבוטני",
+"cn": "西双版纳热带植物园",
+"lat": 21.91736,
+"lng": 101.27276,
+"sub": "ג'ונגל וגן טרופי ענק",
+"info": "הקצה החם של יונאן. מתאים אם יוצאים ללאוס.",
+"price": "לא נבדק",
+"dur": "יום",
+"maybe": true,
+"rank": 1,
+"alt": 600,
+"altApprox": true,
+"type": "place",
+"status": "idea",
+"photos": [
+"img/xtbg25.jpg",
+"img/xtbg23.jpg",
+"img/xtbg29.jpg"
+]
+}
+]
+]
