@@ -327,7 +327,12 @@
 "alt": 1700,
 "altApprox": true,
 "type": "place",
-"status": "idea"
+"status": "idea",
+"photos": [
+"img/ynbaoshan4.jpg",
+"img/ynbaoshan0.jpg",
+"img/ynbaoshan9.jpg"
+]
 }
 ],
 [
@@ -908,7 +913,12 @@
 "alt": 2600,
 "altApprox": true,
 "type": "place",
-"status": "idea"
+"status": "idea",
+"photos": [
+"img/yngantong4.jpg",
+"img/yngantong6.jpg",
+"img/yngantong22.jpg"
+]
 }
 ],
 [
@@ -1139,7 +1149,12 @@
 "alt": 1900,
 "altApprox": true,
 "type": "place",
-"status": "idea"
+"status": "idea",
+"photos": [
+"img/ynkunming6.jpg",
+"img/ynkunming8.jpg",
+"img/ynkunming28.jpg"
+]
 }
 ],
 [
@@ -1243,7 +1258,12 @@
 "alt": 1450,
 "altApprox": true,
 "type": "place",
-"status": "idea"
+"status": "idea",
+"photos": [
+"img/ynpuzhehei7.jpg",
+"img/ynpuzhehei4.jpg",
+"img/ynpuzhehei17.jpg"
+]
 }
 ],
 [
