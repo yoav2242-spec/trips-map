@@ -155,7 +155,11 @@
 "alt": 2750,
 "altApprox": true,
 "type": "place",
-"status": "idea"
+"status": "idea",
+"photos": [
+"img/ynyuhu_0.jpg",
+"img/ynyuhu1.jpg"
+]
 }
 ],
 [
@@ -280,7 +284,11 @@
 "rank": 2,
 "alt": 3100,
 "type": "place",
-"status": "idea"
+"status": "idea",
+"photos": [
+"img/ynwenhai_0.jpg",
+"img/ynwenhai_1.jpg"
+]
 }
 ],
 [
@@ -714,7 +722,12 @@
 "alt": 2100,
 "altApprox": true,
 "type": "food",
-"status": "idea"
+"status": "idea",
+"photos": [
+"img/ynmarket_0.jpg",
+"img/ynmarket_1.jpg",
+"img/ynmarket_2.jpg"
+]
 }
 ],
 [
@@ -986,7 +999,10 @@
 "alt": 2000,
 "altApprox": true,
 "type": "place",
-"status": "idea"
+"status": "idea",
+"photos": [
+"img/ynzhoucheng_0.jpg"
+]
 }
 ],
 [
