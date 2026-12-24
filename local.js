@@ -99,6 +99,8 @@ const take = async (inDocs, ph, seen) => {
     const m = docs.get(p), newer = !m || r.at > m.at, w = newer ? r : m, x = newer ? m : r, n = { ...w.d };
     // Both people may have added photos to the same place: keep both, except photos someone deleted.
     if (!w.del && x && !x.del && x.at) { const own = (x.d.photos || []).filter(q => String(q).startsWith('asset:')), a = [...new Set([...own, ...(n.photos || [])])].filter(q => !photos.get(String(q).slice(6))?.del); if (a.length) n.photos = a; else delete n.photos; }
+    // Hearts and "we were there" are merged one by one (the later tap wins), so one phone's tap never erases the other's.
+    if (!w.del && x && !x.del) for (const k of ['love1', 'love2', 'been']) if (Math.abs(x.d[k] || 0) > Math.abs(n[k] || 0)) n[k] = x.d[k];
     if (newer || !eq(n, m.d)) out.push([p, { base: m?.base, d: n, at: w.at, del: !!w.del, sent: seen && newer ? w.at : m?.sent }]);
   }
   if (out.length) await save(out); else if (ph.length) fire(new Set([...subs].map(s => s.c)));
@@ -270,6 +272,6 @@ addEventListener('online', kick); setInterval(() => { if (S && document.visibili
 
 // A photo the other phone has announced but that has not arrived yet.
 const COMING = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 30"><path fill="#8da0c0" d="M0 0h40v30H0z"/><path fill="none" stroke="#fff" stroke-width="1.6" d="M20 9v10m-4-4 4 4 4-4M14 22h12"/></svg>');
-window.LOCAL = { url: id => urls.get(id) || (photos.get(id)?.del ? '' : COMING), sync, linked, pair, join, unpair, syncNow: run, unsent: () => dirtyDocs().length + dirtyPhotos().length, coming: () => S ? Object.keys(S.want).length : 0, pretty: s => s.match(/.{1,4}/g).join('-'), backup, restore, off, prepare, standalone, ios: /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1), canInstall: () => !!prompt, install: async () => { const p = prompt; prompt = null; await p?.prompt(); say(); } };
+window.LOCAL = { slot: () => S?.slot || 1, url: id => urls.get(id) || (photos.get(id)?.del ? '' : COMING), sync, linked, pair, join, unpair, syncNow: run, unsent: () => dirtyDocs().length + dirtyPhotos().length, coming: () => S ? Object.keys(S.want).length : 0, pretty: s => s.match(/.{1,4}/g).join('-'), backup, restore, off, prepare, standalone, ios: /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1), canInstall: () => !!prompt, install: async () => { const p = prompt; prompt = null; await p?.prompt(); say(); } };
 window.claude = { use: async n => n === 'db' ? db : n === 'assets' ? assets : null };
 })();

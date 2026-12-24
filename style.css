@@ -109,10 +109,10 @@ main{overflow:auto;overscroll-behavior:contain;padding:0 20px calc(var(--hid,0px
 
 .wx{margin:0 0 18px}.wx p{margin:6px 0}.wx .ok b,.wx .ok{color:#1d6b45}.wx .mid{color:#8a5a0b}.months{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;margin:8px 0;direction:rtl}.months span{font-size:12px;text-align:center;padding:5px 0;border-radius:6px;background:rgba(127,127,127,.14)}.months span.best{background:#1f6a4a;color:#fff}.months span.cur{outline:2px solid currentColor;outline-offset:1px;font-weight:700}
 @media (prefers-color-scheme:dark){.wx .ok{color:#7fd1a8}.wx .mid{color:#e3b567}}
-#pal{position:absolute;z-index:3;top:64px;inset-inline:0;background:var(--bg);border-radius:20px;box-shadow:0 12px 32px #0b142a59;padding:10px 14px}
-#pal h3{margin:4px 0 6px;font-size:16px}#pal .row1{margin:8px 0}#pal .row1 b{display:block;font-size:14px;font-weight:600}
-#pal .sw{display:flex;justify-content:space-between;gap:2px}#pal .sw button{width:36px;height:40px;min-height:0;padding:0;border:0;background:none;display:grid;place-items:center}
-#pal .sw i{width:26px;height:26px;border-radius:50%;display:block}#pal .sw button[aria-pressed=true] i{outline:2.5px solid var(--ink);outline-offset:2px}
-#pal p{margin:8px 0 4px;font-size:13px;color:var(--dim)}#pal>button{border:0;background:none;color:var(--indigo);font-weight:600;padding:8px 0}
-@media (prefers-color-scheme:dark){#pal>button{color:var(--ink)}}
-#cats .wheel{width:16px;height:16px;border-radius:50%;background:conic-gradient(#e0162b,#f26b00,#00954f,#1456f0,#9b1fd6,#e0162b)}
+
+.marks{margin:12px 0}.marks button[aria-pressed=true]{background:var(--indigo);color:#fff}.heart{color:#d1105a;font-weight:600}.done{color:var(--dim);font-weight:500;font-size:13px}
+.pin .hb,.pin .vb{position:absolute;z-index:2;top:-4px;background:#fff;border-radius:10px;padding:0 5px;font-size:13px;line-height:19px;box-shadow:0 1px 4px #0b142a80}.pin .hb{right:-6px;color:#d1105a}.pin .vb{left:-6px;color:#111;font-weight:700}
+.pin.was img{filter:grayscale(.85)}.pt.was{opacity:.45}
+dialog.driver{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;border:0;border-radius:0;background:#fff;color:#000;padding:24px}
+dialog.driver[open]{display:flex;flex-direction:column;justify-content:center;gap:28px;text-align:center}
+dialog.driver .ask{font-size:28px;margin:8px 0}dialog.driver .big{font-size:clamp(44px,14vw,88px);line-height:1.2;font-weight:700;margin:20px 0;overflow-wrap:anywhere}dialog.driver .heb{font-size:15px;color:#555}
