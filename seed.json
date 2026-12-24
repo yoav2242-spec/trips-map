@@ -1336,5 +1336,91 @@
 "img/xtbg29.jpg"
 ]
 }
+],
+[
+"trips/yunnan2027/items/ynimpression",
+{
+"region": "lijiang",
+"cat": "culture",
+"name": "Impression Lijiang",
+"cn": "印象·丽江",
+"lat": 27.10069,
+"lng": 100.25645,
+"alt": 3100,
+"sub": "מופע ענק באוויר הפתוח מול Jade Dragon",
+"info": "מופע של מאות משתתפים מהמיעוטים המקומיים על במה אדומה, בתיאטרון פתוח ב-Ganhaizi. נמשך כשעה. בדרך כלל שתי הצגות ביום, בסביבות 11:10 ו-13:30.",
+"price": "¥200 עד ¥260, בנפרד מהכניסה לאתר ומהרכבל",
+"dur": "1.5 עד 2 שעות",
+"warn": "בחוץ ובגובה 3,100 מ׳. גשם, שלג או רוח יכולים לבטל.",
+"unv": "לא מצאתי אם יש הצגות כל החורף. לבדוק יום לפני.",
+"links": [
+"https://visit-yunnan.com/en/blog/impression-lijiang-show-tickets-guide"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"photos": [
+"img/ynimpression8.jpg",
+"img/ynimpression2.jpg",
+"img/ynimpression6.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/yntrain",
+{
+"region": "lijiang",
+"cat": "nature",
+"name": "רכבת הנוף של Jade Dragon",
+"cn": "丽江雪山观光火车",
+"lat": 26.94143,
+"lng": 100.23105,
+"alt": 2500,
+"altApprox": true,
+"sub": "35 דקות ברכבת עם חלונות גדולים מול ההר",
+"info": "יוצאת מתחנת מרכז המבקרים (起点游客中心站) ליד Baisha אל תחנת Jade Dragon Snow Mountain, כ-20 ק״מ. רכבת ראשונה ב-9:00. כדאי להגיע לפחות שעתיים לפני שעת הרכבל שהזמנתם.",
+"price": "¥50 לכיוון, ¥80 הלוך ושוב (מחיר הפתיחה מ-2025)",
+"dur": "35 דקות לכיוון",
+"links": [
+"https://www.lijiang.cn/article/145748.html"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"photos": [
+"img/yntrain4.jpg",
+"img/yntrain6.jpg",
+"img/yntrain0.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/ynyundian",
+{
+"region": "lijiang",
+"cat": "food",
+"name": "Yun Di'an Cafe",
+"cn": "云堤岸咖啡庄园",
+"q": "云堤岸咖啡庄园",
+"lat": 26.9625,
+"lng": 100.213,
+"alt": 2500,
+"altApprox": true,
+"approx": true,
+"sub": "בית קפה עם תצפית על ההר, ליד Baisha",
+"info": "גג תצפית, חדר זכוכית מול ההר, בריכת השתקפות ומדשאה עם עץ גדול. מגישים קפה, המבורגרים ופסטה. לפי בלוג מטייל: פתוח 07:00 עד 21:00, נכנסים בהזמנה (שתייה מכ-¥50). בזריחה רואים את ההר מוזהב, ובין 9 ל-11 האור נוח לצילום.",
+"food": "קפה, המבורגרים, פסטה",
+"price": "שתייה מכ-¥50",
+"dur": "שעה עד שעתיים",
+"warn": "כ-1 עד 1.5 ק״מ מ-Baisha. להגיע במונית (Didi), לא ברגל. בענן לא רואים את ההר.",
+"unv": "המיקום על המפה משוער. כפתורי הניווט מחפשים את הקפה לפי שמו.",
+"links": [
+"https://www.trip.com/moments/detail/lijiang-32-148104679/",
+"https://bishdream.com/lijiang-yundian-coffee-manor-china/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2
+}
 ]
 ]
