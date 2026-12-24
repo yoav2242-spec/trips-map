@@ -121,3 +121,5 @@ dialog.driver .ask{font-size:28px;margin:8px 0}dialog.driver .big{font-size:clam
 .dirs .swap{flex:none;width:44px;height:44px;border-radius:50%;padding:0;font-size:20px}
 .dirs .modes{display:flex;gap:8px;margin:16px 0}.dirs .modes button{display:flex;gap:6px;align-items:center;border-radius:22px;min-height:44px}.dirs .modes button[aria-pressed=true]{background:light-dark(#d3e3fd,#1f4788);border-color:transparent;font-weight:700}
 .dirs .eta b{font-size:30px;color:light-dark(#137333,#81c995)}.dirs .eta span{font-size:20px;color:var(--dim)}.dirs .go{justify-content:center;min-height:48px;padding:0 22px;border-radius:24px;margin:4px 0}.dirs .lnk{display:block;margin-top:18px}
+.card .rate{margin:2px 0 6px}.card .rate a{color:var(--dim);text-decoration:none}.card .rate b{color:light-dark(#8a5a00,#f5c451);font-size:18px}
+.card details.rm{margin:4px 0 14px}.card details.rm summary{color:var(--blue);font-weight:700;min-height:44px;display:flex;align-items:center;cursor:pointer;gap:6px}.card details.rm summary::after{content:"▾"}.card details.rm[open] summary::after{content:"▴"}.card details.rm p{margin:0}
