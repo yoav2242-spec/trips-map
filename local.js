@@ -110,7 +110,7 @@ const take = async (inDocs, ph, seen) => {
 // ---------- offline: every map part and photo is stored under its content hash, so updates fetch only what changed
 const off = { total: 0, done: 0, state: 'idle', bytes: 0 };
 const say = () => dispatchEvent(new Event('offline-progress'));
-const standalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const standalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true || /TripsApp/.test(navigator.userAgent);
 let running = null;
 const prepare = start => running ??= (async () => {
   try {

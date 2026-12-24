@@ -106,7 +106,7 @@ const retheme=()=>{colors();base.redraw();drawMap()};new MutationObserver(rethem
 const mk=L.layerGroup().addTo(map);
 const calm=()=>!window.gsap||matchMedia('(prefers-reduced-motion:reduce)').matches;
 let boxes=[];const marks=new Map;
-const me=()=>LOCAL.slot()===2?2:1,loved=(i,k)=>i['love'+k]>0,bothLove=i=>loved(i,1)&&loved(i,2),been=i=>i.been>0,hearts=i=>bothLove(i)?'♥♥':loved(i,1)||loved(i,2)?'♥':'';
+const me=()=>LOCAL.slot()%2?1:2,loved=(i,k)=>i['love'+k]>0,bothLove=i=>loved(i,1)&&loved(i,2),been=i=>i.been>0,hearts=i=>bothLove(i)?'♥♥':loved(i,1)||loved(i,2)?'♥':'';
 let onlyBoth=false,hideBeen=ls('hideBeen')==='1';
 const stamp=(i,k,on)=>Math.max(Date.now(),Math.abs(i[k]||0)+1)*(on?1:-1);
 const vis=()=>items.filter(i=>(!reg||i.region===reg)&&(!on.size||on.has(catOf(i)))&&(i.id===sel||(!(hideBeen&&been(i))&&!(onlyBoth&&!bothLove(i)))));
@@ -324,7 +324,7 @@ const A={tab:d=>{tab=d.t;sel=null;sheet=tab==='plan'?'half':'full';render();$('m
  join:async d=>{busy='pair';toast('מחבר…');try{await LOCAL.join(d.c);toast('הטלפונים מחוברים.')}catch(e){console.warn(e);toast(e.message==='code'?'בקוד צריכים להיות 32 תווים. בדקו שלא חסר משהו.':e.message==='unknown'?'השרת לא מכיר את הקוד הזה. אם הוא נוצר ממש עכשיו, נסו שוב בעוד דקה.':'אין גישה לשרת הסנכרון. בדקו את החיבור ונסו שוב.',7000)}busy='';render()},
  sharelink:async()=>{const url=location.origin+location.pathname+'#join='+LOCAL.sync.secret;try{if(navigator.share)await navigator.share({title:'מפת הטיולים שלנו',text:'קישור לחיבור למפת הטיולים שלנו',url});else{await navigator.clipboard.writeText(url);toast('הקישור הועתק.')}}catch(e){if(e.name!=='AbortError')toast('השיתוף נחסם. אפשר להקליד את הקוד בטלפון השני.')}},
  unpair:()=>ask('לנתק את הטלפון הזה? המידע יישאר בו, אבל שינויים לא יעברו יותר.','ניתוק',()=>LOCAL.unpair()),
- backup:async()=>{busy='bak';render();try{const f=await LOCAL.backup();if(LOCAL.ios||(phone()&&navigator.canShare?.({files:[f]})))await navigator.share({files:[f]});else{const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),6e4)}}catch(e){if(e.name!=='AbortError'){console.warn(e);toast('הגיבוי לא נשמר. נסו שוב.')}}busy='';render()},
+ backup:async()=>{busy='bak';render();try{const f=await LOCAL.backup();if(window.TripsAndroid){toast(TripsAndroid.save(f.name,await f.text())?'הגיבוי נשמר בתיקיית ההורדות.':'הגיבוי לא נשמר. נסו שוב.')}else if(LOCAL.ios||(phone()&&navigator.canShare?.({files:[f]})))await navigator.share({files:[f]});else{const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),6e4)}}catch(e){if(e.name!=='AbortError'){console.warn(e);toast('הגיבוי לא נשמר. נסו שוב.')}}busy='';render()},
  restore:()=>$('bakf').click(),
  reg:d=>{reg=d.r;render();$('main').scrollTop=0;fit(!reg)},cat:d=>{on.has(d.k)?on.delete(d.k):on.add(d.k);render();$('main').scrollTop=0},both:()=>{onlyBoth=!onlyBoth;render();fit()},hidebeen:()=>{hideBeen=!hideBeen;ls('hideBeen',hideBeen?'1':'0');render()},
  love:async d=>{const i=items.find(x=>x.id===d.id),k='love'+me();if(i)await saveItem({...i,[k]:stamp(i,k,!loved(i,me()))})},
