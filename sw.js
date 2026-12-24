@@ -1,5 +1,5 @@
 // VERSION and SHELL are filled in by build.py.
-const VERSION = '4e1d5f85c8', SHELL = ["./", "style.css", "app.js", "local.js", "thumbs.js", "season.js", "extra.js", "seed.json", "credits.json", "manifest.webmanifest", "lib/font.css", "lib/leaflet.css", "lib/leaflet.js", "lib/gsap.min.js", "icons/192.png", "icons/180.png", "icons/512.png", "world.json", "labels.json", "gaz.json", "files.json"];
+const VERSION = 'aab525a1b1', SHELL = ["./", "style.css", "app.js", "local.js", "thumbs.js", "season.js", "extra.js", "seed.json", "credits.json", "manifest.webmanifest", "lib/font.css", "lib/leaflet.css", "lib/leaflet.js", "lib/gsap.min.js", "icons/192.png", "icons/180.png", "icons/512.png", "world.json", "labels.json", "gaz.json", "files.json"];
 const CACHE = 'trips-map-shell-' + VERSION, FILES = 'trips-map-files';
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(CACHE);
