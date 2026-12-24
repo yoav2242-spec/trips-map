@@ -55,7 +55,7 @@ const dsig=i=>{let h=0;for(const c of descr(i)+(i.address||''))h=h*31+c.charCode
 const linked=i=>i.cal&&i.cal.calendarId===trip()?.calendarId;
 const pending=()=>trip()?.calendarId?items.filter(i=>i.date&&(!linked(i)||i.cal.sig!==sig(i)||(i.cal.own&&i.cal.dsig!==dsig(i)))):[];
 // ---------- map
-const map=L.map('map',{zoomControl:false,fadeAnimation:false,minZoom:2,maxZoom:16,worldCopyJump:true,attributionControl:true}).setView([30,60],3);
+const map=L.map('map',{zoomControl:false,fadeAnimation:false,zoomSnap:0,bounceAtZoomLimits:false,minZoom:2,maxZoom:16,worldCopyJump:true,attributionControl:true}).setView([30,60],3);
 map.attributionControl.setPrefix(false).addAttribution('<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a> · OpenFreeMap · Natural Earth');L.control.zoom({position:'bottomleft'}).addTo(map);L.control.scale({imperial:false,position:'bottomleft'}).addTo(map);
 map.createPane('labels').style.zIndex=450;map.getPane('labels').style.pointerEvents='none';
 map.createPane('hill').style.zIndex=250;map.getPane('hill').style.pointerEvents='none';
