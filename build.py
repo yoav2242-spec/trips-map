@@ -4,7 +4,7 @@ Usage: python3 build.py OUT_DIR   (copies the site there, ready to publish)"""
 import hashlib, json, pathlib, shutil, sys
 src, out = pathlib.Path(__file__).resolve().parent, pathlib.Path(sys.argv[1])
 h = lambda f: hashlib.sha256(f.read_bytes()).hexdigest()[:10]
-shell = ['index.html', 'style.css', 'app.js', 'local.js', 'thumbs.js', 'seed.json', 'credits.json', 'manifest.webmanifest',
+shell = ['index.html', 'style.css', 'app.js', 'local.js', 'thumbs.js', 'season.js', 'seed.json', 'credits.json', 'manifest.webmanifest',
          'lib/font.css', 'lib/leaflet.css', 'lib/leaflet.js', 'lib/gsap.min.js', 'icons/192.png', 'icons/180.png', 'icons/512.png', 'world.json', 'labels.json', 'gaz.json']
 data = sorted(p.relative_to(src).as_posix() for d in ('hill', 'y', 'img', 't') for p in (src / d).iterdir())
 out.mkdir(parents=True, exist_ok=True)

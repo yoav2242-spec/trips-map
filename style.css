@@ -106,3 +106,6 @@ main{overflow:auto;overscroll-behavior:contain;padding:0 20px calc(var(--hid,0px
  .srch #res,#menu{border-radius:20px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 #inst{display:block;width:calc(100% - 40px);margin:2px 20px 10px}.sel #inst,.sec #inst{display:none}
+
+.wx{margin:0 0 18px}.wx p{margin:6px 0}.wx .ok b,.wx .ok{color:#1d6b45}.wx .mid{color:#8a5a0b}.months{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;margin:8px 0;direction:rtl}.months span{font-size:12px;text-align:center;padding:5px 0;border-radius:6px;background:rgba(127,127,127,.14)}.months span.best{background:#1f6a4a;color:#fff}.months span.cur{outline:2px solid currentColor;outline-offset:1px;font-weight:700}
+@media (prefers-color-scheme:dark){.wx .ok{color:#7fd1a8}.wx .mid{color:#e3b567}}
