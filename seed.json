@@ -1426,5 +1426,249 @@
 "status": "idea",
 "rank": 2
 }
+],
+[
+"trips/yunnan2027/items/ynmishan",
+{
+"region": "dali",
+"cat": "food",
+"name": "Mishan, חנות ספרים ובית קפה",
+"cn": "迷山书院",
+"q": "迷山书院咖啡",
+"lat": 25.7372,
+"lng": 100.1656,
+"approx": true,
+"sub": "חנות ספרים ובה קפה, ליד השביל של Erhai",
+"info": "מהפוסט ששמרתם: שלוש קומות, קפה ועוגות ורדים (Nnou Coffee) בתוך החנות, ונוף לאגם. נמצאת בכפר Majiuyi ליד שביל האגם.",
+"price": "הקומה הראשונה בחינם, למעלה מינימום ¥48 לאדם",
+"dur": "שעה עד שעתיים",
+"unv": "המיקום על המפה משוער. כפתורי הניווט מחפשים לפי השם.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"photos": []
+}
+],
+[
+"trips/yunnan2027/items/ynblove",
+{
+"region": "dali",
+"cat": "food",
+"name": "BLOVE Cafe",
+"cn": "彼蓝咖啡",
+"q": "BLOVE CAFE彼蓝咖啡",
+"lat": 25.77593,
+"lng": 100.14852,
+"approx": true,
+"sub": "בית קפה וצילום ליד שביל Erhai",
+"info": "הופיע בסרטון המדריך ליונאן ששמרתם. נמצא באזור Yinqiao, ליד שביל האגם.",
+"dur": "שעה",
+"unv": "המיקום על המפה משוער. כפתורי הניווט מחפשים לפי השם. לא אומתו מחירים ושעות.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"photos": []
+}
+],
+[
+"trips/yunnan2027/items/ynchujian",
+{
+"region": "dali",
+"cat": "food",
+"name": "Chu Jian Yun Ding",
+"cn": "初见云顶悬崖美宿",
+"q": "大理初见云顶悬崖美宿",
+"lat": 25.7408,
+"lng": 100.2305,
+"approx": true,
+"sub": "מלון על צוק עם קפה ונוף ל-Erhai, בצד המזרחי",
+"info": "בסרטון ששמרתם זה בית קפה עם תצפית. ב-Ctrip זה רשום כאכסניה על צוק, בכפר Wenbi, Haidong, עם תה אחר הצהריים.",
+"dur": "שעה עד שעתיים",
+"unv": "המיקום על המפה משוער. כפתורי הניווט מחפשים לפי השם. לא אומת אם מקבלים אורחים שלא לנים.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"photos": []
+}
+],
+[
+"trips/yunnan2027/items/ynnorthgate",
+{
+"region": "dali",
+"cat": "town",
+"name": "דאלי, השער הצפוני",
+"cn": "大理古城北门",
+"lat": 25.70252,
+"lng": 100.157,
+"sub": "השער הצפוני של העיר העתיקה",
+"info": "השער שממנו נכנסים לעיר העתיקה מצפון, עם שוק ואוכל בסביבה.",
+"dur": "חצי שעה",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"photos": []
+}
+],
+[
+"trips/yunnan2027/items/ynfirstbend",
+{
+"region": "north",
+"cat": "nature",
+"name": "העיקול הראשון של היאנגצה, Shigu",
+"cn": "长江第一湾",
+"lat": 26.86886,
+"lng": 99.96353,
+"sub": "הנהר עושה כאן פניית פרסה, ליד העיירה Shigu",
+"info": "כ-71 ק״מ מליג׳יאנג. אפשר לשלב בדרך ל-Tiger Leaping Gorge או ל-Shangri-La.",
+"price": "לפי travelchinaguide הכניסה חופשית",
+"dur": "שעה",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"photos": []
+}
+],
+[
+"trips/yunnan2027/items/ynjinsha",
+{
+"region": "north",
+"cat": "nature",
+"name": "העיקול הגדול של Jinsha",
+"cn": "金沙江大拐弯",
+"lat": 28.26314,
+"lng": 99.28217,
+"sub": "תצפית על פרסה של הנהר, בדרך מ-Shangri-La ל-Deqin",
+"info": "תצפית ליד הכביש לכיוון Deqin ו-Meili, בגבול עם סצ׳ואן.",
+"price": "לפי kikiholidays נמכר בכרטיס משולב עם Feilaisi, כ-¥150",
+"dur": "חצי שעה",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"photos": []
+}
+],
+[
+"trips/yunnan2027/items/ynfeilaisi",
+{
+"region": "north",
+"cat": "nature",
+"name": "Meili, תצפית Feilaisi",
+"cn": "飞来寺观景台",
+"lat": 28.44119,
+"lng": 98.87618,
+"alt": 3300,
+"sub": "התצפית על פסגות Meili ו-Kawagebo",
+"info": "נקודת התצפית הקלאסית לזריחה על הר Meili. ליד Deqin.",
+"price": "כרטיס משולב כ-¥150 (לא אומת)",
+"dur": "לילה, לתפוס זריחה",
+"warn": "כבר הורדתם את Feilaisi מהתוכנית. הוספתי אותה כי Meili מופיע בפוסטים ששמרתם. רחוק וגבוה, ובחורף קר מתחת לאפס.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"photos": []
+}
+],
+[
+"trips/yunnan2027/items/ynkmold",
+{
+"region": "south",
+"cat": "town",
+"name": "קונמינג, הרחוב הישן",
+"cn": "昆明老街",
+"lat": 25.04285,
+"lng": 102.70751,
+"sub": "הרובע הישן במרכז קונמינג",
+"info": "רחובות משושלות מינג וצ׳ינג עם חצרות, בתי תה ואוכל.",
+"dur": "שעתיים עד שלוש",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"photos": []
+}
+],
+[
+"trips/yunnan2027/items/ynnaxi",
+{
+"region": "north",
+"cat": "nature",
+"name": "Tiger Leaping, אכסניית Naxi",
+"cn": "纳西雅阁",
+"q": "纳西雅阁客栈",
+"lat": 27.1854,
+"lng": 100.08831,
+"sub": "תחילת ה-High Trail",
+"info": "נקודת ההתחלה הנפוצה של הטרק מאכסניה לאכסניה מהסרטון ששמרתם.",
+"price": "לינה ¥100 עד 200 (לא אומת)",
+"warn": "לפי הודעה של מחוז Diqing מ-28.2.2026 (כפי שמצוטטת באתר gochinafreely) ה-High Trail סגור למטיילים זרים. אתרים אחרים כותבים שהוא פתוח. אל תעלו בלי לברר במקום.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"photos": []
+}
+],
+[
+"trips/yunnan2027/items/ynteahorse",
+{
+"region": "north",
+"cat": "nature",
+"name": "Tiger Leaping, Tea Horse",
+"cn": "茶马客栈",
+"q": "虎跳峡茶马客栈",
+"lat": 27.20987,
+"lng": 100.11123,
+"sub": "אכסניה ועצירת צהריים על ה-High Trail",
+"info": "העצירה שאחרי \"28 הסיבובים\".",
+"price": "לינה ¥100 עד 200 (לא אומת)",
+"warn": "לפי הודעה של מחוז Diqing מ-28.2.2026 (כפי שמצוטטת באתר gochinafreely) ה-High Trail סגור למטיילים זרים. אתרים אחרים כותבים שהוא פתוח. אל תעלו בלי לברר במקום.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"photos": []
+}
+],
+[
+"trips/yunnan2027/items/ynhalfway",
+{
+"region": "north",
+"cat": "nature",
+"name": "Tiger Leaping, Halfway",
+"cn": "中途客栈",
+"q": "虎跳峡中途客栈",
+"lat": 27.24055,
+"lng": 100.1346,
+"sub": "לינת הלילה הנפוצה על ה-High Trail, עם מרפסת מול ההר",
+"info": "בכפר Bendiwan. מהאכסניות הידועות בטרק.",
+"price": "לינה ¥150 עד 300 (לא אומת)",
+"warn": "לפי הודעה של מחוז Diqing מ-28.2.2026 (כפי שמצוטטת באתר gochinafreely) ה-High Trail סגור למטיילים זרים. אתרים אחרים כותבים שהוא פתוח. אל תעלו בלי לברר במקום.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"photos": []
+}
+],
+[
+"trips/yunnan2027/items/yntinghua",
+{
+"region": "lijiang",
+"cat": "nature",
+"name": "Ting Hua Valley",
+"cn": "丽江百花园听花谷",
+"q": "丽江百花园听花谷",
+"lat": 26.956,
+"lng": 100.213,
+"approx": true,
+"alt": 2600,
+"altApprox": true,
+"sub": "גן פרחים ב-Baisha מול הר Jade Dragon",
+"info": "גן עם בית עץ, מדשאה, בריכת השתקפות ומסעדה. עונתי.",
+"price": "המקורות סותרים, ¥40 עד 80",
+"dur": "2 עד 3 שעות",
+"warn": "בינואר כמעט אין פריחה. לבדוק תמונות עדכניות לפני שמשלמים.",
+"unv": "המיקום על המפה משוער. כפתורי הניווט מחפשים לפי השם.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"photos": []
+}
 ]
 ]
