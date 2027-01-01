@@ -2,7 +2,7 @@
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const T={trek:'טרק',place:'מקום',stay:'לינה',transport:'תחבורה',food:'אוכל'},S={idea:'רעיון',planned:'מתוכנן',booked:'הוזמן'};
 const IC={trek:'M3 20 10 6l4 7 2-3 5 10z',place:'M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12zM12 11.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5',stay:'M3 19V6M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-8v6M6.500 11.500h.01',transport:'M5 17V6h14v11zM5 12h14M8 17v3M16 17v3',food:'M7 3v18M4 3v5a3 3 0 0 0 6 0V3M17 21V3c-3 2-3 8 0 9'};
-const CAT={town:'עיירות',nature:'טבע',culture:'תרבות',food:'אוכל',stay:'לינה',transport:'תחבורה'},catOf=i=>CAT[i.cat]?i.cat:({trek:'nature',food:'food',stay:'stay',transport:'transport'})[i.type]||'town';
+const CAT={trek:'טרקים',town:'עיירות',nature:'טבע',culture:'תרבות',food:'אוכל',stay:'לינה',transport:'תחבורה'},catOf=i=>CAT[i.cat]?i.cat:({trek:'nature',food:'food',stay:'stay',transport:'transport'})[i.type]||'town';
 const EXTRA=['love1','love2','been','cn','region','cat','sub','dur','q','food','warn','unv','maybe','rank','alt','altApprox','photos'];
 const BASE=[['מסמכים וכסף','דרכון בתוקף לחצי שנה לפחות','ויזה או אישור כניסה','ביטוח נסיעות שמכסה גם טרקים','כרטיס אשראי וקצת מזומן','צילום מסמכים בענן'],['לינה ותחבורה','טיסות או נסיעה ליעד','לינה ללילה הראשון','דרך להגיע מנקודת הנחיתה ללינה'],['בריאות וביטחון','חיסונים ותרופות קבועות','ערכת עזרה ראשונה','מישהו בבית יודע מה המסלול'],['ציוד לטרק','נעלי הליכה','שכבה חמה ומעיל גשם','פנס ראש','בקבוקי מים או מסנן','סוללה ניידת ומתאם חשמל'],['לפני שיוצאים','מפות שמורות לשימוש בלי קליטה','כרטיס SIM או eSIM','בדיקת מזג אוויר','אישורי כניסה לשמורות']];
 const CAL='Google Calendar';
@@ -111,9 +111,9 @@ let onlyBoth=false,hideBeen=ls('hideBeen')==='1';
 const stamp=(i,k,on)=>Math.max(Date.now(),Math.abs(i[k]||0)+1)*(on?1:-1);
 const vis=()=>items.filter(i=>(!reg||i.region===reg)&&(!on.size||on.has(catOf(i)))&&(i.id===sel||(!(hideBeen&&been(i))&&!(onlyBoth&&!bothLove(i)))));
 const thumb=(i,cls='ph',big)=>{let p=src(photos(i)[0]);if(!big)p=window.THUMBS?.[p]||p;return p?`<span class="${cls}"><img src="${esc(p)}" alt="" loading="lazy"></span>`:`<span class="${cls} no" style="--c:var(--${catOf(i)})">${esc([...short(i.name)][0])}</span>`};
-const short=n=>n.replace(/^Shangri-La, |^Cangshan, |^Yuanyang, |^Jade Dragon, |^קונמינג, /,'').replace(/ ושביל.*| וציורי.*|, החלק.*|, השביל.*|, הגן.*/,'').replace(/^העיר העתיקה של /,'');
+const short=n=>n.replace(/^Shangri-La, |^Cangshan, |^Yuanyang, |^Jade Dragon, |^קונמינג, /,'').replace(/ ושביל.*| וציורי.*|, החלק.*|, השביל.*|, הגן.*/,'').replace(/^העיר העתיקה של /,'').replace(/^(טרק |הטרק )/,'').replace(/, Xishuangbanna$|, Shangri-La$|, מ-Ping'an ל-Dazhai$/,'').replace(/^אגם /,'');
 // Every place always has a mark at its exact point. Where there is room the mark becomes a photo whose tip touches that point.
-const drawPins=()=>{const z=map.getZoom(),size=z<8?50:z<11?58:66,B=map.getSize(),V=vis().filter(hasLL);boxes=[];const next=new Map;
+const drawPins=()=>{const z=map.getZoom(),size=z<8?50:z<11?58:66,B=map.getSize(),V=vis().filter(i=>hasLL(i)&&!(i.id===sel&&trekOf(i)));boxes=[];const next=new Map;
  const cand=V.map(i=>({i,p:map.latLngToContainerPoint([i.lat,i.lng]),s:i.id===sel?0:(i.rank||2)+(photos(i).length?0:3)+(i.maybe?.5:0)})).sort((a,b)=>a.s-b.s);
  const pts=cand.map(c=>c.p),dots=[];
  for(const{i,p}of cand){const on=i.id===sel,s=on?size+22:size,w=Math.max(s,short(i.name).length*8.2+6),r=[p.x-w/2,p.y-s-8,p.x+w/2,p.y+20];let k='d';
@@ -127,8 +127,31 @@ const drawPins=()=>{const z=map.getZoom(),size=z<8?50:z<11?58:66,B=map.getSize()
  boxes.push(...dots);drawLabels()};
 map.on('moveend',()=>drawPins());
 const xl=L.layerGroup().addTo(map);
+const trekOf=i=>i&&window.TREKS?.[i.id];
+const trekPts=(k,n)=>{const d=n>=0?[k.days[n]]:k.days,p=d.flatMap(x=>x.line||(x.sleep?.at?[x.sleep.at]:[]));return n>=0&&p.length>1?p:[...p,...(n>=0?[]:k.pts.filter(x=>x.k!=='far').map(x=>x.at))]};
+const trekBounds=(i,n=-1)=>{const k=trekOf(i);let p=trekPts(k,n);if(n>=0&&!k.days[n].line){const a=n?k.days[n-1].sleep?.at:k.pts[0].at;p=[a,k.days[n].sleep?.at].filter(Boolean)}return p.length?L.latLngBounds(p):null};
+const drawTreks=()=>{const V=vis().filter(i=>trekOf(i)&&(i.id===sel||on.has('trek'))).sort((a,b)=>(a.id===sel)-(b.id===sel));
+ for(const i of V){const k=trekOf(i),me_=i.id===sel,col=k.status==='closed'?'#6b6b6b':'#d1127a';
+  for(const d of k.days)if(d.line){const dash=k.line==='route'||d.route?'2 9':null;L.polyline(d.line,{color:'#fff',weight:me_?9:7,opacity:.95,interactive:false}).addTo(xl);L.polyline(d.line,{color:col,weight:me_?5:3.5,dashArray:dash,lineCap:dash?'round':'butt',className:'trekline'}).on('click',()=>open(i.id,null,1)).addTo(xl)}
+  if(!me_)continue;
+  for(const p of k.pts)L.marker(p.at,{zIndexOffset:5500,icon:L.divIcon({className:'',iconSize:[14,14],html:'<div class="tpt"></div>'})}).bindTooltip(esc(p.n),{direction:'top',offset:[0,-6]}).addTo(xl);
+  k.days.forEach((d,n)=>{if(d.sleep?.at&&!d.opt)L.marker(d.sleep.at,{zIndexOffset:5600,icon:L.divIcon({className:'',iconSize:[26,26],html:`<div class="tsl" style="--c:${col}">${n+1}</div>`})}).bindTooltip(esc(`לינה אחרי יום ${n+1}: ${d.sleep.n}`),{direction:'top',offset:[0,-12]}).addTo(xl)})}};
+const dayProf=p=>{if(!p)return'';const lo=Math.min(...p),hi=Math.max(...p,lo+50);return`<svg class="eprof" viewBox="0 0 400 56" preserveAspectRatio="none" role="img" aria-label="פרופיל גובה מ-${lo} עד ${hi} מטר"><path d="M0 56${p.map((y,x)=>`L${(x/(p.length-1)*400).toFixed(1)} ${(52-(y-lo)/(hi-lo)*48).toFixed(1)}`).join('')}L400 56z"/></svg>`};
+const nf=n=>Number(n).toLocaleString('he');
+const tph=(p,alt)=>p&&src(p)?`<img class="tph" src="${esc(p)}" alt="${esc(alt)}" loading="lazy">`:'';
+const trekInfo=i=>{const k=trekOf(i);if(!k)return'';const D=k.days.filter(d=>!d.opt),sum=f=>D.reduce((a,d)=>a+(d[f]||0),0),op=k.line==='none';
+ return`<section class="trek"><p class="tbadge st-${k.status}">${esc(k.badge)}</p>
+ <dl class="tsum"><div><dt>ימים</dt><dd>${D.length}</dd></div><div><dt>ק״מ${op?' (לפי המפעיל)':''}</dt><dd>${nf(Math.round(sum('km')*10)/10)}</dd></div>${op?'':`<div><dt>עלייה</dt><dd>${nf(sum('up'))} מ׳</dd></div><div><dt>ירידה</dt><dd>${nf(sum('down'))} מ׳</dd></div>`}</dl>
+ <p class="tbasis"><i class="tkey ${k.line} st-${k.status}"></i>${esc(k.basis)}</p>
+ <button data-a="tday" data-id="${esc(i.id)}" data-n="-1">להראות את כל המסלול על המפה</button>
+ ${k.days.map((d,n)=>`<div class="tday"><button class="th" data-a="tday" data-id="${esc(i.id)}" data-n="${n}"><b>${d.opt?'תוספת':D.length>1?'יום '+(n+1):'המסלול'}</b><span dir="rtl">מ-<bdi>${esc(d.a)}</bdi> אל <bdi>${esc(d.b)}</bdi></span><em>במפה</em></button>
+  <p class="tst"><span>${nf(d.km)} ק״מ</span>${d.up==null?`<span>${d.operator?'עלייה וירידה לא ידועות':''}</span>`:`<span>עלייה ${nf(d.up)} מ׳</span><span>ירידה ${nf(d.down)} מ׳</span><span>שיא ${nf(d.max)} מ׳</span>`}</p>${dayProf(d.prof)}${d.txt?`<p>${esc(d.txt)}</p>`:''}
+  ${d.sleep?`<div class="tsleep">${tph(d.sleep.img,d.sleep.n)}<p><b>ישנים: <bdi>${esc(d.sleep.n)}</bdi></b>${esc(d.sleep.t||'')}</p></div>`:''}</div>`).join('')}
+ <h3>בדרך</h3>${k.pts.map((p,n)=>`<div class="tpoi">${tph(p.img,p.n)}<button class="lnk" data-a="tpt" data-id="${esc(i.id)}" data-n="${n}"><b><bdi>${esc(p.n)}</bdi></b></button><p>${p.t?esc(p.t)+' ':''}<span class="dim">גובה ${nf(p.e)} מ׳</span></p></div>`).join('')}
+ <p class="srcs">מקורות: ${k.src.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(new URL(u).hostname.replace(/^www\./,''))}</a>`).join(' · ')}</p></section>`};
 const drawMap=()=>{xl.clearLayers();const line=items.filter(i=>hasLL(i)&&i.date).sort(byDay);
  if(line.length>1)L.polyline(line.map(i=>[i.lat,i.lng]),{color:css('blue'),weight:3,dashArray:'2 8',interactive:false}).addTo(xl);
+ drawTreks();
  for(const i of items)if(i.track){const p=[];for(let k=0;k<i.track.length;k+=3)p.push([i.track[k],i.track[k+1]]);L.polyline(p,{color:'#fff',weight:8,interactive:false}).addTo(xl);L.polyline(p,{color:'#c22f4b',weight:4}).on('click',()=>open(i.id,null,1)).addTo(xl)}
  const rw=route&&sel===route.to&&route.mode==='walk'&&walks.get(route.key);if(rw?.line){L.polyline(rw.line,{color:'#fff',weight:9,opacity:.9,interactive:false}).addTo(xl);L.polyline(rw.line,{color:'#1a73e8',weight:6,dashArray:'0 10',lineCap:'round',interactive:false}).addTo(xl)}
  const h=here();if(h)L.marker([h.lat,h.lng],{icon:L.divIcon({className:'here',iconSize:[22,22]}),zIndexOffset:-10}).bindTooltip('אנחנו כאן').addTo(xl);drawPins()};
@@ -136,7 +159,7 @@ const drawMap=()=>{xl.clearLayers();const line=items.filter(i=>hasLL(i)&&i.date)
 const phone=()=>innerWidth<=760,pad=()=>{const v=Math.min(vis_(),innerHeight*.62);return phone()?{t:$('top').offsetHeight+16,b:v+16,l:0,r:0}:{t:20,b:20,l:0,r:460}};
 const go=(ll,z)=>{const p=pad(),c=map.unproject(map.project(ll,z).add([(p.r-p.l)/2,(p.b-p.t)/2]),z);calm()?map.setView(c,z):map.flyTo(c,z,{duration:1.1,easeLinearity:.2})};
 const frame=(b,maxZoom=13)=>{const p=pad(),o={paddingTopLeft:[36+p.l,p.t+60],paddingBottomRight:[36+p.r,p.b+20],maxZoom};calm()?map.fitBounds(b,o):map.flyToBounds(b,{...o,duration:1})};
-const fit=firm=>{let v=vis().filter(hasLL);if(firm===true&&v.some(i=>!i.maybe))v=v.filter(i=>!i.maybe);const p=v.map(i=>[i.lat,i.lng]);if(!p.length)return toast('אין מקומות להציג על המפה.');frame(p)};
+const fit=firm=>{let v=vis().filter(hasLL);if(firm===true&&v.some(i=>!i.maybe))v=v.filter(i=>!i.maybe);if(firm===true&&!reg&&!on.size&&v.some(i=>i.region!=='guilin'))v=v.filter(i=>i.region!=='guilin');const p=v.map(i=>[i.lat,i.lng]);if(!p.length)return toast('אין מקומות להציג על המפה.');frame(p)};
 // ---------- the sheet: closed strip, small card, half, full
 let sheet='peek',before='peek',shown=0;const P=()=>$('panel');
 const vis_=(s=sheet)=>{const H=P().offsetHeight,g=$('grab').offsetHeight;return s==='peek'?g:s==='card'?Math.min(H,g+($('main').firstElementChild?.offsetHeight||140)+12):s==='half'?Math.min(H,Math.round(innerHeight*(phone()?.56:.7))):H};
@@ -161,7 +184,7 @@ const open=(id,from,small)=>{const i=items.find(x=>x.id===id);if(!i)return;const
  if(!sel){before=sheet;listY=$('main').scrollTop}sel=id;tab='plan';sheet=small?'card':phone()?(sheet==='full'?'full':'half'):'full';if(!small&&phone()&&sheet==='half')sheet='half';render();$('main').scrollTop=0;
  const im=document.querySelector('.hero img');if(a&&a.width&&im&&!small&&!calm())setTimeout(()=>{const fly=()=>{const b=im.getBoundingClientRect();if(!b.width)return;const c=im.cloneNode();c.className='fly';c.removeAttribute('loading');Object.assign(c.style,{width:b.width+'px',height:b.height+'px'});document.body.append(c);im.style.opacity=0;const k=Math.max(a.width/b.width,a.height/b.height);
    gsap.fromTo(c,{x:a.x+a.width/2-b.width*k/2,y:a.y+a.height/2-b.height*k/2,scale:k,clipPath:'inset(0% round 10px)'},{x:b.x,y:b.y,scale:1,clipPath:'inset(0% round 0px)',duration:.45,ease:'expo.out',onComplete(){im.style.opacity='';c.remove()}})};im.complete?fly():im.addEventListener('load',fly,{once:true})},phone()?300:0);
- if(hasLL(i))go([i.lat,i.lng],Math.max(map.getZoom(),i.region==='south'?10:12))};
+ const tb=trekOf(i)&&trekBounds(i);if(tb)frame(tb,14);else if(hasLL(i))go([i.lat,i.lng],Math.max(map.getZoom(),i.region==='south'?10:12))};
 let listY=0;
 let picking=null;const pick=(t,cb)=>{picking=cb;$('pickt').textContent=t;$('pick').hidden=false;document.getElementById('map').style.cursor='crosshair'},unpick=()=>{picking=null;$('pick').hidden=true;$('map').style.cursor=''};
 map.on('click',e=>{if(!picking){if(!$('res').hidden)endSearch();else if(sel&&sheet==='card')A.back();return}{const f=picking,p=e.latlng.wrap();unpick();f({lat:+p.lat.toFixed(5),lng:+p.lng.toFixed(5)})}});
@@ -283,9 +306,9 @@ const detail=i=>{if(route&&route.to!==i.id)route=null;if(route)return dirs(i);co
  const f=[[highAlt(i),'גובה'],[i.dur,'זמן מומלץ'],[i.price,'מחיר'],[i.food,'מה אוכלים'],[i.date&&when(i),'מתי'],[i.status&&i.status!=='idea'&&S[i.status],'מצב'],[i.km&&i.km+' ק״מ','אורך'],[i.ascent&&i.ascent+' מ׳','עלייה'],[i.difficulty,'קושי'],[h&&hasLL(i)&&fk(km(h,i)),'מרחק מכם']].filter(x=>x[0]);
  return`<article class="card"><div class="hero ${P.length?'':'none'}" style="--c:var(--${c})"><button class="x" data-a="back">חזרה לכל המקומות</button>${P.length?`<div class="sc" id="sc">${P.map((p,n)=>`<div><img src="${esc(src(p))}" alt="${esc(i.name)}, תמונה ${n+1}" ${n?'loading="lazy"':''}>${p.startsWith('asset:')?`<button class="rb own" style="width:auto;padding:0 12px" data-a="delphoto" data-id="${esc(i.id)}" data-p="${esc(p)}">מחיקת התמונה</button>`:''}</div>`).join('')}</div>${P.length>1?`<div class="bar2"><button class="rb" data-a="ph" data-d="-1" aria-label="התמונה הקודמת"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m9 5 7 7-7 7"/></svg></button><button class="rb" data-a="ph" data-d="1" aria-label="התמונה הבאה"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m15 5-7 7 7 7"/></svg></button><span class="cnt" id="cnt" dir="ltr">1 / ${P.length}</span></div>`:''}`:`<p style="margin:0">עוד אין תמונה של המקום הזה.${assets?' אפשר להוסיף תמונה שלכם למטה.':''}</p>`}</div>
  <h2>${esc(i.name)}</h2>${rating(i)}<p class="cn"><i class="dot" style="--c:var(--${c})"></i>${CAT[c]}${i.cn?` · <span lang="zh">${esc(i.cn)}</span>`:''}${i.maybe?' · <span class="may">מתלבטים</span>':''}</p>${i.sub?`<p class="subt">${esc(i.sub)}</p>`:''}
- <div class="row marks">${hasLL(i)?`<button class="pri" data-a="route" data-id="${esc(i.id)}">מסלול</button>`:''}<button data-a="love" data-id="${esc(i.id)}" aria-pressed="${loved(i,me())}">${loved(i,me())?'♥ אני רוצה':'♡ אני רוצה'}</button><button data-a="been" data-id="${esc(i.id)}" aria-pressed="${been(i)}">${been(i)?'✓ היינו שם':'היינו שם'}</button>${i.cn&&hasLL(i)&&inChina(i)?`<button data-a="driver" data-id="${esc(i.id)}">כרטיס לנהג</button>`:''}</div>
+ <div class="row marks">${hasLL(i)?`<button class="pri" data-a="route" data-id="${esc(i.id)}">${trekOf(i)?'איך מגיעים להתחלה':'מסלול'}</button>`:''}<button data-a="love" data-id="${esc(i.id)}" aria-pressed="${loved(i,me())}">${loved(i,me())?'♥ אני רוצה':'♡ אני רוצה'}</button><button data-a="been" data-id="${esc(i.id)}" aria-pressed="${been(i)}">${been(i)?'✓ היינו שם':'היינו שם'}</button>${i.cn&&hasLL(i)&&inChina(i)?`<button data-a="driver" data-id="${esc(i.id)}">כרטיס לנהג</button>`:''}</div>
  ${bothLove(i)?'<p class="heart">♥♥ שניכם רוצים להגיע לכאן</p>':loved(i,3-me())?'<p class="heart">♥ יש לב מהטלפון השני</p>':''}
- ${i.warn?`<p class="warn"><b>שימו לב</b>${esc(i.warn)}</p>`:''}${i.info?`<p class="info">${esc(i.info)}</p>`:i.sub?'':'<p class="dim">עוד אין מידע על המקום הזה.</p>'}
+ ${i.warn?`<p class="warn"><b>שימו לב</b>${esc(i.warn)}</p>`:''}${i.info?`<p class="info">${esc(i.info)}</p>`:i.sub?'':'<p class="dim">עוד אין מידע על המקום הזה.</p>'}${trekInfo(i)}
  ${window.MORE?.[i.id]?`<details class="rm" data-id="${esc(i.id)}" ${opened.has(i.id)?'open':''}><summary>קרא עוד</summary><p>${esc(MORE[i.id])}</p><p class="srcs">מקורות: ${(window.SRC?.[i.id]||[]).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(new URL(u).hostname.replace(/^www\./,''))}</a>`).join(' · ')}</p></details>`:''}
  <dl class="facts">${f.map(x=>`<div><dt>${x[1]}</dt><dd>${esc(x[0])}</dd></div>`).join('')}</dl>${i.address?`<p>${esc(i.address)}</p>`:''}${prof(i)}
  ${weather(i)}
@@ -348,7 +371,9 @@ const baseTasks=async tid=>{const l=BASE.flatMap(([c,...a])=>a.map(text=>({text,
 const refresh=()=>{if(trip()&&!sel&&tab==='plan'&&!busy){const o=LOCAL.off;$('inst').hidden=LOCAL.standalone()||!LOCAL.canInstall();const n=vis().length;$('sub').textContent=o.state==='run'?`נשמר בטלפון, ${Math.floor(o.done/o.total*100)}%`:n===items.length?n+' מקומות על המפה':`${n} מתוך ${items.length} מקומות`}if(tab==='sync'||tab==='app'){const f=document.activeElement?.id==='code';if(!f)render()}};
 const A={route:d=>{const i=items.find(x=>x.id===d.id);if(i)startRoute(i)},rmode:d=>{route.mode=d.m;render();walk()},rclose:()=>{route=null;render();$('main').scrollTop=0},rgps:()=>{route.nogps=false;render();findMe()},rretry:()=>{walks.delete(route.key);render();walk()},rswap:()=>{[route.from,route.to]=[route.to,route.from];sel=route.to;render();walk()},
  tab:d=>{tab=d.t;sel=null;sheet=tab==='plan'?'half':'full';render();$('main').scrollTop=0},open:(d,b)=>open(d.id,b),back:()=>{sel=null;sheet=before==='card'?'peek':before;render();$('main').scrollTop=listY},
- more1:(d,b)=>open(d.id,b),grab:()=>setSheet(sheet==='peek'||sheet==='card'?'half':'peek'),
+ more1:(d,b)=>open(d.id,b),
+ tday:d=>{const i=items.find(x=>x.id===d.id),b=i&&trekBounds(i,+d.n);if(!b)return;if(phone())setSheet('half');frame(b,15)},
+ tpt:d=>{const i=items.find(x=>x.id===d.id),p=trekOf(i)?.pts[+d.n];if(!p)return;if(phone())setSheet('half');go(p.at,Math.max(map.getZoom(),14))},grab:()=>setSheet(sheet==='peek'||sheet==='card'?'half':'peek'),
  goreg:d=>{endSearch();$('q').value='';$('qx').hidden=true;sel=null;tab='plan';sheet='peek';reg=d.r;render();fit()},gopl:d=>{endSearch();$('q').value='';$('qx').hidden=true;if(!sel)before='peek';open(d.id,null,1)},goarea:d=>goArea((d.k==='w'?web.r:areas)[+d.n]),websearch:()=>webSearch(),
  clearq:()=>{$('q').value='';found1?.remove();found1=null;$('qx').hidden=true;if(!$('res').hidden){results();$('q').focus()}},addfound:()=>{const x=found1.x;itemForm({type:'place',name:aName(x),cn:x.zh||undefined,lat:x.lat,lng:x.lng});track()},
  install:()=>LOCAL.install(),offline:()=>LOCAL.prepare(true),syncnow:()=>LOCAL.syncNow(),
