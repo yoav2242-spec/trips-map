@@ -1406,7 +1406,7 @@
 "trips/yunnan2027/items/ynyundian",
 {
 "region": "lijiang",
-"cat": "food",
+"cat": "cafe",
 "name": "Yun Di'an Cafe",
 "cn": "云堤岸咖啡庄园",
 "q": "云堤岸咖啡庄园",
@@ -1435,7 +1435,7 @@
 "trips/yunnan2027/items/ynmishan",
 {
 "region": "dali",
-"cat": "food",
+"cat": "cafe",
 "name": "Mishan, חנות ספרים ובית קפה",
 "cn": "迷山书院",
 "q": "迷山书院咖啡",
@@ -1457,7 +1457,7 @@
 "trips/yunnan2027/items/ynblove",
 {
 "region": "dali",
-"cat": "food",
+"cat": "cafe",
 "name": "BLOVE Cafe",
 "cn": "彼蓝咖啡",
 "q": "BLOVE CAFE彼蓝咖啡",
@@ -1478,7 +1478,7 @@
 "trips/yunnan2027/items/ynchujian",
 {
 "region": "dali",
-"cat": "food",
+"cat": "cafe",
 "name": "Chu Jian Yun Ding",
 "cn": "初见云顶悬崖美宿",
 "q": "大理初见云顶悬崖美宿",
