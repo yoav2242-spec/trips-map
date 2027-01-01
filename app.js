@@ -2,7 +2,7 @@
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const T={trek:'טרק',place:'מקום',stay:'לינה',transport:'תחבורה',food:'אוכל'},S={idea:'רעיון',planned:'מתוכנן',booked:'הוזמן'};
 const IC={trek:'M3 20 10 6l4 7 2-3 5 10z',place:'M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12zM12 11.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5',stay:'M3 19V6M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-8v6M6.500 11.500h.01',transport:'M5 17V6h14v11zM5 12h14M8 17v3M16 17v3',food:'M7 3v18M4 3v5a3 3 0 0 0 6 0V3M17 21V3c-3 2-3 8 0 9'};
-const CAT={trek:'טרקים',town:'עיירות',nature:'טבע',culture:'תרבות',food:'אוכל',stay:'לינה',transport:'תחבורה'},catOf=i=>CAT[i.cat]?i.cat:({trek:'nature',food:'food',stay:'stay',transport:'transport'})[i.type]||'town';
+const CAT={trek:'טרקים',town:'עיירות',nature:'טבע',culture:'תרבות',food:'אוכל',cafe:'בתי קפה',stay:'לינה',transport:'תחבורה'},catOf=i=>CAT[i.cat]?i.cat:({trek:'nature',food:'food',stay:'stay',transport:'transport'})[i.type]||'town';
 const EXTRA=['love1','love2','been','cn','region','cat','sub','dur','q','food','warn','unv','maybe','rank','alt','altApprox','photos'];
 const BASE=[['מסמכים וכסף','דרכון בתוקף לחצי שנה לפחות','ויזה או אישור כניסה','ביטוח נסיעות שמכסה גם טרקים','כרטיס אשראי וקצת מזומן','צילום מסמכים בענן'],['לינה ותחבורה','טיסות או נסיעה ליעד','לינה ללילה הראשון','דרך להגיע מנקודת הנחיתה ללינה'],['בריאות וביטחון','חיסונים ותרופות קבועות','ערכת עזרה ראשונה','מישהו בבית יודע מה המסלול'],['ציוד לטרק','נעלי הליכה','שכבה חמה ומעיל גשם','פנס ראש','בקבוקי מים או מסנן','סוללה ניידת ומתאם חשמל'],['לפני שיוצאים','מפות שמורות לשימוש בלי קליטה','כרטיס SIM או eSIM','בדיקת מזג אוויר','אישורי כניסה לשמורות']];
 const CAL='Google Calendar';
