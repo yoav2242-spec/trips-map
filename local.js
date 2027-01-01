@@ -101,7 +101,7 @@ const take = async (inDocs, ph, seen) => {
     if (!w.del && x && !x.del && x.at) { const own = (x.d.photos || []).filter(q => String(q).startsWith('asset:')), a = [...new Set([...own, ...(n.photos || [])])].filter(q => !photos.get(String(q).slice(6))?.del); if (a.length) n.photos = a; else delete n.photos; }
     // Hearts and "we were there" are merged one by one (the later tap wins), so one phone's tap never erases the other's.
     if (!w.del && x && !x.del) for (const k of ['love1', 'love2', 'been']) if (Math.abs(x.d[k] || 0) > Math.abs(n[k] || 0)) n[k] = x.d[k];
-    if (newer || !eq(n, m.d)) out.push([p, { base: m?.base, d: n, at: w.at, del: !!w.del, sent: seen && newer ? w.at : m?.sent }]);
+    if (newer || !eq(n, m.d)) out.push([p, { base: m?.base, d: n, at: !seen && !newer ? later(m) : w.at, del: !!w.del, sent: seen && newer ? w.at : m?.sent }]); // a backup that adds to a newer record must still reach the other phone
   }
   if (out.length) await save(out); else if (ph.length) fire(new Set([...subs].map(s => s.c)));
   return out.length;
