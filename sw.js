@@ -6,9 +6,18 @@ self.addEventListener('install', e => e.waitUntil((async () => {
   await c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })));
   await self.skipWaiting();
 })()));
+// A page that was opened from the previous version moves to this one by itself. A newer page answers 'moving' and reloads
+// when it suits the person; a page from before this change doesn't answer, so it is reloaded from here.
+const move = async client => {
+  const answered = await new Promise(done => { const ch = new MessageChannel; ch.port1.onmessage = () => done(true); client.postMessage('new-version', [ch.port2]); setTimeout(done, 2500, false); });
+  if (!answered) await client.navigate(client.url).catch(() => {});
+};
 self.addEventListener('activate', e => e.waitUntil((async () => {
-  for (const k of await caches.keys()) if (k.startsWith('trips-map-shell-') && k !== CACHE) await caches.delete(k);
+  const old = (await caches.keys()).filter(k => k.startsWith('trips-map-shell-') && k !== CACHE);
+  for (const k of old) await caches.delete(k);
   await self.clients.claim();
+  // Not awaited: a reload waits for this worker to finish activating.
+  if (old.length) for (const c of await self.clients.matchAll({ type: 'window' })) move(c);
 })()));
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url);

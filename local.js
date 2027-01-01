@@ -132,7 +132,20 @@ const prepare = start => running ??= (async () => {
 let prompt = null;
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); prompt = e; say(); });
 addEventListener('appinstalled', () => { prompt = null; say(); });
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').then(() => prepare(standalone())).catch(e => { console.warn(e); off.state = 'none'; say(); });
+// A new version takes over by reloading the page, but never in the middle of filling in a form.
+const busyTyping = () => document.querySelector('dialog[open]') || ['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName);
+let moving = false;
+const moveOn = () => { if (moving) return; moving = true; const go = () => { if (busyTyping() && !document.hidden) return void setTimeout(go, 2000); location.reload(); }; go(); };
+if ('serviceWorker' in navigator) {
+  const sw = navigator.serviceWorker;
+  sw.addEventListener('message', e => { if (e.data !== 'new-version') return; e.ports[0]?.postMessage('moving'); moveOn(); });
+  sw.startMessages?.();
+  sw.register('sw.js', { updateViaCache: 'none' }).then(reg => {
+    // An installed app is often only brought back to the front, not opened anew, so look for a new version then too.
+    addEventListener('visibilitychange', () => { if (!document.hidden) reg.update().catch(() => {}); });
+    return prepare(standalone());
+  }).catch(e => { console.warn(e); off.state = 'none'; say(); });
+}
 addEventListener('online', () => { if (off.state === 'error') prepare(true); });
 
 // ---------- sync between the phones
