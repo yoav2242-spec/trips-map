@@ -32,6 +32,10 @@
 {
 "id": "south",
 "name": "דרום יונאן"
+},
+{
+"id": "guilin",
+"name": "Guilin ו-Longji"
 }
 ]
 }
@@ -1544,7 +1548,9 @@
 "type": "place",
 "status": "idea",
 "rank": 2,
-"photos": []
+"photos": [
+"img/jinsha1.jpg"
+]
 }
 ],
 [
@@ -1695,6 +1701,181 @@
 "img/ynmuseum_1.jpg",
 "img/ynmuseum_2.jpg",
 "img/ynmuseum_3.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/trek-banna",
+{
+"region": "south",
+"cat": "trek",
+"name": "טרק כפרי Bulang, Xishuangbanna",
+"cn": "布朗族村寨徒步",
+"lat": 21.8407,
+"lng": 100.1013,
+"sub": "3 ימים בין כפרים, 41 ק\"מ",
+"info": "טרק מכפר לכפר בהרים של Menghai, דרך יער טרופי, גני תה ישנים וכפרי Bulang. מזג האוויר בחורף הכי נוח מכל הטרקים ברשימה.",
+"dur": "3 ימים",
+"warn": "קרוב לגבול מיאנמר. לא אומת שזרים רשאים ללכת בשביל ושהוא פתוח. לא לשלם לפני שמדריך מקומי מאשר את זה בכתב.",
+"type": "place",
+"status": "idea",
+"rank": 1,
+"photos": []
+}
+],
+[
+"trips/yunnan2027/items/trek-yuanyang",
+{
+"region": "south",
+"cat": "trek",
+"name": "טרק הטרסות של Yuanyang",
+"cn": "元阳梯田徒步",
+"lat": 23.11867,
+"lng": 102.74511,
+"sub": "2 ימים קלים בין כפרי Hani",
+"info": "הליכה בין כפרי Hani לטרסות מוצפות מים. החורף הוא מהעונות היפות לטרסות.",
+"dur": "2 ימים",
+"warn": "הקו על המפה משוער. תצפית Laohuzui סגורה חלקית לפי המפעיל.",
+"type": "place",
+"status": "idea",
+"rank": 1,
+"photos": [
+"img/duoyishu10.jpg",
+"img/duoyishu0.jpg",
+"img/laohuzui1.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/trek-lugu",
+{
+"region": "lugu",
+"cat": "trek",
+"name": "מ-Lugu Lake ל-Baoshan Stone City",
+"cn": "泸沽湖至宝山石头城",
+"lat": 27.67982,
+"lng": 100.77161,
+"sub": "4 ימים, פס בגובה 3,600 מ'",
+"info": "הדרך הישנה בין אגם Lugu לכפר האבן Baoshan מעל היאנגצה. ימים ארוכים, 20 עד 28 ק\"מ, עם עליות וירידות גדולות.",
+"dur": "4 ימים",
+"warn": "טרק קשה. קטע צוק חשוף ב-Taiziguan, וייתכן שלג בפס בחורף. לא בדקתי אם יש איסור מקומי, ולינה בדרך לא אומתה. לא ללכת בלי מדריך.",
+"type": "place",
+"status": "idea",
+"rank": 1,
+"photos": [
+"img/ynbaoshan4.jpg",
+"img/ynbaoshan0.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/trek-longji",
+{
+"region": "guilin",
+"cat": "trek",
+"name": "טרסות Longji, מ-Ping'an ל-Dazhai",
+"cn": "龙脊梯田 平安至大寨",
+"lat": 25.75911,
+"lng": 110.11748,
+"sub": "יום הליכה, 14 ק\"מ, ליד Guilin",
+"info": "שביל מוכר בין כפרי Zhuang ו-Yao דרך טרסות אורז. קל יחסית לתכנון, עם לינה בשני הקצוות. אפשר לשלב עם נהר Li.",
+"dur": "יום עד יומיים",
+"warn": "בחורף הטרסות חומות ולפעמים מושלגות, וקר.",
+"type": "place",
+"status": "idea",
+"rank": 1,
+"photos": [
+"img/trek_longji1.jpg",
+"img/trek_longji2.jpg",
+"img/trek_longji3.jpg",
+"img/trek_longji4.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/trek-bing",
+{
+"region": "north",
+"cat": "trek",
+"name": "Bingzhongluo, Wuli ו-Qiunatong",
+"cn": "丙中洛至秋那桶",
+"lat": 28.01836,
+"lng": 98.62168,
+"sub": "יום או יומיים בעמק Nujiang",
+"info": "עמק מבודד ומתון בעונה זו: כפרים טיבטיים, Nu ו-Lisu, ושביל התה העתיק על הצוק ליד Wuli.",
+"dur": "יום עד יומיים",
+"warn": "רחוק מאוד ואזור גבול. לקחת דרכון, ומומלץ מדריך מקומי. הקו על המפה משוער.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"photos": [
+"img/trek_bing1.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/trek-yubeng",
+{
+"region": "north",
+"cat": "trek",
+"name": "Yubeng והמפל הקדוש",
+"cn": "雨崩神瀑",
+"lat": 28.39984,
+"lng": 98.7927,
+"sub": "16 ק\"מ מהכפר ובחזרה",
+"info": "מכפר Yubeng, שאין אליו כביש פרטי, עולים ביער אל המפל הקדוש מתחת ל-Meili. מגיעים לכפר בהסעה מ-Xidang.",
+"dur": "יום, ועוד יום הגעה",
+"warn": "אגם הקרח והאגם הקדוש אסורים לכניסה. שלג יכול לסגור את הדרך בחורף. לבדוק הזמנה בשם אמיתי לפני שמגיעים.",
+"type": "place",
+"status": "idea",
+"rank": 1,
+"photos": [
+"img/yubeng11.jpg",
+"img/yubeng4.jpg",
+"img/yubeng0.jpg"
+]
+}
+],
+[
+"trips/yunnan2027/items/trek-abuji",
+{
+"region": "north",
+"cat": "trek",
+"name": "אגם Abujicuo, Shangri-La",
+"cn": "阿布吉措徒步",
+"lat": 27.7334,
+"lng": 99.96789,
+"sub": "אגם אלפיני בגובה 4,300 מ'",
+"info": "הליכה על רכסים ומרעה אל אגם אלפיני.",
+"dur": "יום ארוך או יומיים",
+"warn": "באפריל 2024 העירייה אסרה להכניס מטיילים לאזור הלא מפותח של האגם. ב-2026 יש פרסומים על טיולים עם מדריך. לא ללכת בלי אישור ברור. בחורף שלג, קור קיצוני ואין קליטה.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"photos": []
+}
+],
+[
+"trips/yunnan2027/items/trek-tlg",
+{
+"region": "north",
+"cat": "trek",
+"name": "Tiger Leaping Gorge, השביל הגבוה",
+"cn": "虎跳峡高路",
+"lat": 27.18545,
+"lng": 100.08863,
+"sub": "סגור רשמית מ-29.9.2026",
+"info": "השביל הקלאסי בין Qiaotou ל-Walnut Garden. נשאר כאן כדי שתדעו איפה הוא ולמה לא ללכת.",
+"dur": "יומיים",
+"warn": "סגור בהודעה רשמית מ-29.9.2026. יש אתרים שמדווחים שאנשים עדיין הולכים, אבל זה לא הופך את זה למותר או בטוח.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"photos": [
+"img/trek_tlg1.jpg",
+"img/trek_tlg3.jpg",
+"img/trek_tlg2.jpg",
+"img/trek_tlg4.jpg"
 ]
 }
 ]
