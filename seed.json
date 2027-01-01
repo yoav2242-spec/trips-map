@@ -1529,7 +1529,9 @@
 "type": "place",
 "status": "idea",
 "rank": 2,
-"photos": []
+"photos": [
+"img/firstbend1.jpg"
+]
 }
 ],
 [
@@ -1652,7 +1654,9 @@
 "type": "place",
 "status": "idea",
 "rank": 2,
-"photos": []
+"photos": [
+"img/halfway1.jpg"
+]
 }
 ],
 [
