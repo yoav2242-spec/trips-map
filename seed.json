@@ -1918,7 +1918,8 @@
 "q": "天艺园木雕博物馆",
 "ils": 116,
 "runs": {
-"type": "unknown"
+"type": "unknown",
+"note": "חובה לתאם מראש, ימי פתיחה לא פורסמו."
 }
 }
 ],
@@ -1942,7 +1943,8 @@
 "rank": 2,
 "ils": 196,
 "runs": {
-"type": "unknown"
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
 }
 }
 ],
@@ -1967,7 +1969,8 @@
 "approx": true,
 "ils": 507,
 "runs": {
-"type": "unknown"
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
 }
 }
 ],
@@ -1992,7 +1995,8 @@
 "approx": true,
 "ils": 135,
 "runs": {
-"type": "unknown"
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
 }
 }
 ],
@@ -2015,9 +2019,10 @@
 "status": "idea",
 "rank": 2,
 "approx": true,
-"ils": 135,
+"ils": 136,
 "runs": {
-"type": "unknown"
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
 }
 }
 ],
@@ -2042,9 +2047,10 @@
 "rank": 2,
 "cn": "蓝续",
 "q": "蓝续 周城",
-"ils": 10,
+"ils": 66,
 "runs": {
-"type": "unknown"
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
 }
 }
 ],
@@ -2067,9 +2073,10 @@
 "status": "idea",
 "rank": 2,
 "approx": true,
-"ils": 645,
+"ils": 647,
 "runs": {
-"type": "unknown"
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
 }
 }
 ],
@@ -2094,7 +2101,8 @@
 "approx": true,
 "ils": 169,
 "runs": {
-"type": "unknown"
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
 }
 }
 ],
@@ -2121,7 +2129,8 @@
 "q": "汤堆村",
 "ils": 804,
 "runs": {
-"type": "unknown"
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
 }
 }
 ],
@@ -2148,7 +2157,8 @@
 "q": "建水紫陶街",
 "ils": 15,
 "runs": {
-"type": "unknown"
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
 },
 "approx": true
 }
@@ -2176,7 +2186,8 @@
 "q": "勐养镇曼掌村",
 "ils": 41,
 "runs": {
-"type": "unknown"
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
 }
 }
 ],
@@ -2204,7 +2215,8 @@
 "q": "陶也陶艺 湘湖",
 "ils": 1402,
 "runs": {
-"type": "unknown"
+"type": "unknown",
+"note": "תאריכים רק בהודעה לסטודיו. הרבה סטודיואים סוגרים סביב ראש השנה הסיני, 6.2.2027."
 }
 }
 ],
@@ -2217,8 +2229,8 @@
 "lat": 29.28622,
 "lng": 117.24629,
 "sub": "קרמיקה, כפר Hutian",
-"price": "3 ימים $464 לאדם לזוג, 7 ימים מ-$759",
-"dur": "3 או 7 ימים",
+"price": "טעימה של 3 שעות מ-$75, קורס 3 ימים מ-$382, 7 ימים מ-$759",
+"dur": "3 שעות, 3 ימים או 7 ימים",
 "info": "קורס קרמיקה של כמה ימים עם תרגום לאנגלית.\nכפר Hutian (湖田村) 87, מחוז Zhushan.\nשפה: תרגום לאנגלית.\nהמיקום הוא מוזיאון הכבשנים של Hutian ולא בית מספר 87.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
 "links": [
 "https://jingdezhenexperiences.com/jingdezhen-pottery-classes-foreigners/",
@@ -2230,9 +2242,10 @@
 "approx": true,
 "cn": "湖田村",
 "q": "景德镇湖田村87号",
-"ils": 1567,
+"ils": 253,
 "runs": {
-"type": "unknown"
+"type": "unknown",
+"note": "תאריכים לפי תיאום. ייתכן שסגור סביב ראש השנה הסיני, 6.2.2027."
 }
 }
 ],
@@ -2258,7 +2271,8 @@
 "approx": true,
 "ils": 114,
 "runs": {
-"type": "unknown"
+"type": "unknown",
+"note": "בהזמנה מראש, ימי סגירה לא פורסמו."
 }
 }
 ],
@@ -2271,8 +2285,8 @@
 "lat": 34.04591,
 "lng": 134.23098,
 "sub": "הכנת נייר, Tokushima",
-"price": "3 שעות ¥5,000 ועוד כניסה, קורס 4 ימים ¥120,000",
-"dur": "3 שעות, או קורס ב-13 עד 16.2.2027",
+"price": "גלויות מ-¥1,000, מפגש 3 שעות ¥5,000, ועוד כניסה למוזיאון",
+"dur": "מפגש 3 שעות, או קורס 4 ימים",
 "info": "מכינים נייר Washi יפני בעבודת יד.\nAwagami Washi Hall (阿波和紙伝統産業会館).\nשפה: לא צוינה.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
 "links": [
 "https://www.awagami.or.jp/hall/papermaking/index.html?mc_eid=de8372a7e4"
@@ -2280,9 +2294,10 @@
 "type": "place",
 "status": "idea",
 "rank": 2,
-"ils": 104,
+"ils": 21,
 "runs": {
-"type": "unknown"
+"type": "unknown",
+"note": "מועדי ההתנסות הקצרה לא פורסמו. קורס של 4 ימים: 13-16 בפברואר 2027."
 }
 }
 ],
@@ -2295,7 +2310,7 @@
 "lat": 34.11511,
 "lng": 134.4825,
 "sub": "צביעת אינדיגו, Aizumi",
-"price": "מ-¥1,000",
+"price": "מ-¥1,300 (צביעה מ-¥1,000 וכניסה ¥300)",
 "dur": "לא צוין",
 "info": "צובעים בד באינדיגו.\nAi no Yakata (藍の館), Aizumi.\nשפה: לא צוינה.\nסגור בימי שלישי.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
 "links": [
@@ -2304,12 +2319,23 @@
 "type": "place",
 "status": "idea",
 "rank": 2,
-"ils": 21,
+"ils": 27,
 "runs": {
-"type": "unknown",
+"type": "daily",
 "closed_weekdays": [
 2
+],
+"closed": [
+[
+"2026-12-28",
+"2027-01-01"
+],
+[
+"2027-12-28",
+"2028-01-01"
 ]
+],
+"note": "סגור בימי שלישי, אלא אם זה חג."
 }
 }
 ],
@@ -2319,12 +2345,12 @@
 "region": "japan",
 "cat": "workshop",
 "name": "אריגת SAORI בטוקיו",
-"lat": 35.68108,
-"lng": 139.71118,
+"lat": 35.6853,
+"lng": 139.70382,
 "sub": "אריגה, טוקיו",
 "price": "¥12,000 ועוד 10% מס",
 "dur": "יום, 10:30 עד 16:30",
-"info": "אורגים על נול בשיטת SAORI, שבה כל אחד אורג חופשי.\nSAORI Sendagaya.\nשפה: יפנית, אנגלית מוגבלת.\nסגור 1 עד 20.1. להזמין לפחות 5 ימים מראש. יש גם סניפים באוסקה.\nהמיקום הוא תחנת Sendagaya.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"info": "אורגים על נול בשיטת SAORI, שבה כל אחד אורג חופשי.\nSAORI Sendagaya.\nשפה: יפנית, אנגלית מוגבלת.\nסגור 1 עד 20.1. להזמין לפחות 5 ימים מראש. יש גם סניפים באוסקה.\nהמיקום על המפה משוער, באזור Sendagaya.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
 "links": [
 "https://www.saoriglobal.com/1day-visitors-class"
 ],
@@ -2334,13 +2360,143 @@
 "approx": true,
 "ils": 274,
 "runs": {
-"type": "unknown",
+"type": "daily",
+"closed_weekdays": [],
 "closed": [
 [
 "2027-01-01",
 "2027-01-20"
+],
+[
+"2027-01-30",
+"2027-01-30"
+],
+[
+"2027-02-10",
+"2027-02-10"
+],
+[
+"2027-02-20",
+"2027-02-20"
+],
+[
+"2027-03-10",
+"2027-03-10"
+],
+[
+"2027-03-20",
+"2027-03-20"
+],
+[
+"2027-03-30",
+"2027-03-30"
+],
+[
+"2027-04-10",
+"2027-04-10"
+],
+[
+"2027-04-20",
+"2027-04-20"
+],
+[
+"2027-04-30",
+"2027-04-30"
+],
+[
+"2027-05-10",
+"2027-05-10"
+],
+[
+"2027-05-20",
+"2027-05-20"
+],
+[
+"2027-05-30",
+"2027-05-30"
+],
+[
+"2027-06-10",
+"2027-06-10"
+],
+[
+"2027-06-20",
+"2027-06-20"
+],
+[
+"2027-06-30",
+"2027-06-30"
+],
+[
+"2027-07-10",
+"2027-07-10"
+],
+[
+"2027-07-20",
+"2027-07-20"
+],
+[
+"2027-07-30",
+"2027-07-30"
+],
+[
+"2027-08-30",
+"2027-08-30"
+],
+[
+"2027-09-10",
+"2027-09-10"
+],
+[
+"2027-09-20",
+"2027-09-20"
+],
+[
+"2027-09-30",
+"2027-09-30"
+],
+[
+"2027-10-10",
+"2027-10-10"
+],
+[
+"2027-10-20",
+"2027-10-20"
+],
+[
+"2027-10-30",
+"2027-10-30"
+],
+[
+"2027-11-10",
+"2027-11-10"
+],
+[
+"2027-11-20",
+"2027-11-20"
+],
+[
+"2027-11-30",
+"2027-11-30"
+],
+[
+"2027-12-10",
+"2027-12-10"
+],
+[
+"2027-12-20",
+"2027-12-20"
+],
+[
+"2027-08-10",
+"2027-08-20"
+],
+[
+"2027-12-26",
+"2027-12-31"
 ]
-]
+],
+"note": "סגור ב-10, ב-20 וב-30 בכל חודש ו-1 עד 20 בינואר. להזמין לפחות 5 ימים מראש."
 }
 }
 ],
@@ -2365,13 +2521,145 @@
 "approx": true,
 "ils": 274,
 "runs": {
-"type": "unknown",
+"type": "daily",
+"closed_weekdays": [
+0
+],
 "closed": [
 [
 "2027-01-01",
 "2027-01-20"
+],
+[
+"2027-01-30",
+"2027-01-30"
+],
+[
+"2027-02-10",
+"2027-02-10"
+],
+[
+"2027-02-20",
+"2027-02-20"
+],
+[
+"2027-03-10",
+"2027-03-10"
+],
+[
+"2027-03-20",
+"2027-03-20"
+],
+[
+"2027-03-30",
+"2027-03-30"
+],
+[
+"2027-04-10",
+"2027-04-10"
+],
+[
+"2027-04-20",
+"2027-04-20"
+],
+[
+"2027-04-30",
+"2027-04-30"
+],
+[
+"2027-05-10",
+"2027-05-10"
+],
+[
+"2027-05-20",
+"2027-05-20"
+],
+[
+"2027-05-30",
+"2027-05-30"
+],
+[
+"2027-06-10",
+"2027-06-10"
+],
+[
+"2027-06-20",
+"2027-06-20"
+],
+[
+"2027-06-30",
+"2027-06-30"
+],
+[
+"2027-07-10",
+"2027-07-10"
+],
+[
+"2027-07-20",
+"2027-07-20"
+],
+[
+"2027-07-30",
+"2027-07-30"
+],
+[
+"2027-08-30",
+"2027-08-30"
+],
+[
+"2027-09-10",
+"2027-09-10"
+],
+[
+"2027-09-20",
+"2027-09-20"
+],
+[
+"2027-09-30",
+"2027-09-30"
+],
+[
+"2027-10-10",
+"2027-10-10"
+],
+[
+"2027-10-20",
+"2027-10-20"
+],
+[
+"2027-10-30",
+"2027-10-30"
+],
+[
+"2027-11-10",
+"2027-11-10"
+],
+[
+"2027-11-20",
+"2027-11-20"
+],
+[
+"2027-11-30",
+"2027-11-30"
+],
+[
+"2027-12-10",
+"2027-12-10"
+],
+[
+"2027-12-20",
+"2027-12-20"
+],
+[
+"2027-08-10",
+"2027-08-20"
+],
+[
+"2027-12-26",
+"2027-12-31"
 ]
-]
+],
+"note": "סגור בימי ראשון, ב-10, ב-20 וב-30 בכל חודש ו-1 עד 20 בינואר. להזמין לפחות 5 ימים מראש."
 }
 }
 ],
@@ -2396,7 +2684,8 @@
 "approx": true,
 "ils": 623,
 "runs": {
-"type": "unknown"
+"type": "unknown",
+"note": "תאריכים לפי תיאום."
 }
 }
 ],
@@ -2406,8 +2695,8 @@
 "region": "japan",
 "cat": "workshop",
 "name": "חישול סכין בקיוטו",
-"lat": 35.06523,
-"lng": 135.8085,
+"lat": 35.0785,
+"lng": 135.8175,
 "sub": "חישול סכין, קיוטו (Yase)",
 "price": "מ-$152 לאדם",
 "dur": "כ-3 שעות",
@@ -2419,9 +2708,10 @@
 "status": "idea",
 "rank": 2,
 "approx": true,
-"ils": 513,
+"ils": 509,
 "runs": {
-"type": "unknown"
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
 }
 }
 ],
@@ -2445,9 +2735,430 @@
 "status": "idea",
 "rank": 2,
 "approx": true,
-"ils": 507,
+"ils": 508,
 "runs": {
-"type": "unknown"
+"type": "daily",
+"closed_weekdays": [],
+"closed": [],
+"note": "לפי Klook: חול 10:30-16:30, סוף שבוע 11:30-17:30."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-dali-pottery-village",
+{
+"region": "dali",
+"cat": "workshop",
+"name": "קרמיקה בכפר הקדרים ליד דאלי",
+"lat": 25.593,
+"lng": 100.23,
+"sub": "קרמיקה, כפר Jingtian, Xiaguan",
+"price": "מ-$24.60 (Klook), $39 ב-GetYourGuide",
+"dur": "3 עד 5 שעות",
+"info": "חופרים חימר, מעצבים כלי או חתול גגות עם אומן, רואים תנור שריפה עתיק ואוכלים צהריים אצל משפחה.\nמקום המפגש או הסטודיו: Jingtian village, Xiaguan, Dali.\nשפה: אנגלית וסינית.\nהעבודה נשרפת אחרי שעוזבים ונשלחת אחר כך.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.klook.com/en-US/activity/187413-dali-old-pottery-village-handicraft-experience/",
+"https://www.getyourguide.com/dali-city-l32344/dali-old-pottery-village-handicraft-experience-t1153014/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"ils": 83,
+"runs": {
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-dali-mushroom-lamp",
+{
+"region": "dali",
+"cat": "workshop",
+"name": "מנורת יער פטריות בדאלי",
+"lat": 25.72419,
+"lng": 100.13244,
+"sub": "עבודה בחומרים מהטבע, Mountain Studio, דאלי",
+"price": "$47.60",
+"dur": "שעתיים",
+"info": "מרכיבים יער קטן מפטריות, חזזיות וטחב בתוך מנורת לילה ולוקחים אותה.\nמקום המפגש או הסטודיו: Mountain Studio, Dali (plus code P4FJ+MX).\nשפה: אנגלית.\nהמנורה שבירה, לחשוב איך נוסעים איתה.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.klook.com/en-US/activity/251930-dali-mushroom-lamp-making-workshop/",
+"https://www.getyourguide.com/dali-city-l32344/dali-mushroom-lamp-making-workshop-t1559428/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"ils": 161,
+"runs": {
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-dali-insect-art",
+{
+"region": "dali",
+"cat": "workshop",
+"name": "חרקים מעלים וזרעים בדאלי",
+"lat": 25.72439,
+"lng": 100.13264000000001,
+"sub": "עבודה בחומרים מהטבע, Mountain Studio, דאלי",
+"price": "$47.65",
+"dur": "שעתיים",
+"info": "מרכיבים חיפושית, פרפר או דבורה מעלים, זרעים וזרדים.\nמקום המפגש או הסטודיו: Mountain Studio, Dali (plus code P4FJ+MX).\nשפה: אנגלית.\nמתאים גם לילדים, הכי קליל ברשימה.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.klook.com/en-US/activity/251934-dali-botanical-insect-art-workshop-at-mountain-studio/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"ils": 161,
+"runs": {
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-dali-plant-print",
+{
+"region": "dali",
+"cat": "workshop",
+"name": "הדפסי צמחים ליד נהר Miju",
+"lat": 25.72399,
+"lng": 100.13224,
+"sub": "הדפס צמחים, יציאה מ-Mountain Studio, דאלי",
+"price": "$95.66",
+"dur": "5 שעות, 13:00 עד 18:00",
+"info": "אוספים צמחים ליד הנהר, מדפיסים איתם, מכינים טמפורה מירקות ושותים תה.\nמקום המפגש או הסטודיו: Starts at Mountain Studio, Dali (plus code P4FJ+MX).\nשפה: אנגלית.\nכשעה נסיעה לכל כיוון. הליקוט תלוי בעונה.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.getyourguide.com/dali-city-l32344/dali-miju-river-botanical-print-and-tempura-walk-t1559439/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"ils": 323,
+"runs": {
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-xizhou-calligraphy",
+{
+"region": "dali",
+"cat": "workshop",
+"name": "תה בשקט וקליגרפיה ב-Xizhou",
+"lat": 25.85364,
+"lng": 100.13044,
+"sub": "קליגרפיה, Xizhou",
+"price": "$40",
+"dur": "שעתיים וחצי",
+"info": "טועמים תה פו-אר בשתיקה כחצי שעה, ואז לומדים לכתוב סימן סיני במכחול על נייר אדום.\nמקום המפגש או הסטודיו: Jia Ke Di Heritage Courtyard, Xizhou.\nשפה: אנגלית וסינית.\nבבית באי בן 500 שנה. עדיין אין ביקורות.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.getyourguide.com/dali-city-l32344/xizhou-silent-tea-calligraphy-in-a-500-year-old-bai-house-t1537830/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"ils": 135,
+"runs": {
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-dali-ink-painting",
+{
+"region": "dali",
+"cat": "workshop",
+"name": "ציור דיו סיני בדאלי",
+"lat": 25.69138,
+"lng": 100.16124,
+"sub": "ציור דיו, העיר העתיקה של דאלי",
+"price": "$73",
+"dur": "שעתיים וחצי",
+"info": "שותים תה, מתבוננים בציורי הנוף שבשיש של דאלי ומציירים נוף בדיו. יוצאים עם ציור ממוסגר.\nמקום המפגש או הסטודיו: Dali Marble Museum, 23 Longquan Lane 龙泉巷23号, Dali Old Town.\nשפה: אנגלית.\nעדיין אין ביקורות.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.getyourguide.com/dali-city-l32344/dali-chinese-painting-aesthetics-with-tea-and-ink-t1444128/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"ils": 247,
+"runs": {
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-dali-tea",
+{
+"region": "dali",
+"cat": "workshop",
+"name": "קטיף וקליית תה בדאלי",
+"lat": 25.68019,
+"lng": 100.15394,
+"sub": "הכנת תה, למרגלות Cangshan",
+"price": "$34",
+"dur": "3.5 שעות",
+"info": "קוטפים עלי תה, קולים אותם בווק ברזל בבית המארחת או המארח, טועמים ולוקחים את התה.\nמקום המפגש או הסטודיו: Meeting point below Cangshan (plus code M5J3+3H).\nשפה: אנגלית וסינית.\nדירוג 5 מ-11 ביקורות. בחורף כדאי לשאול אם יש מה לקטוף.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.getyourguide.com/dali-city-l32344/dali-cangshan-mountain-tea-picking-and-tasting-t1301624/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"ils": 115,
+"runs": {
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-lijiang-rose-cake",
+{
+"region": "lijiang",
+"cat": "workshop",
+"name": "עוגיות ורדים ב-Shuhe",
+"lat": 26.92347,
+"lng": 100.20359,
+"sub": "אפייה, Shuhe",
+"price": "$41.34",
+"dur": "שעה וחצי",
+"info": "מכינים בצק שכבות, ממלאים בריבת ורדים ואופים שבע עוגיות.\nמקום המפגש או הסטודיו: Meet at the North Gate Archway, Shuhe Ancient Town.\nשפה: אנגלית.\nלהזמין לפחות 10 שעות מראש. עדיין אין ביקורות.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.getyourguide.com/lijiang-l1075/lijiang-rose-cake-diy-workshop-with-mountain-views-t1319172/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"ils": 140,
+"runs": {
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-lijiang-dongba",
+{
+"region": "lijiang",
+"cat": "workshop",
+"name": "כתב הציורים של הנאשי ב-Lijiang",
+"lat": 26.8721,
+"lng": 100.2335,
+"sub": "קליגרפיה, ליג'יאנג",
+"price": "$126.64",
+"dur": "3 שעות",
+"info": "לומדים את כתב הציורים של הנאשי ומכינים איתו ציור למזכרת.\nמקום המפגש או הסטודיו: Lijiang, address given after booking; pickup included.\nשפה: אנגלית.\nיקר ביחס לאחרות. כולל איסוף.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.getyourguide.com/lijiang-l1075/lijiang-naxi-dongba-pictograph-experience-t1319200/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"ils": 428,
+"runs": {
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-shangrila-yak",
+{
+"region": "north",
+"cat": "workshop",
+"name": "סוס מצמר יאק ב-Shangri-La",
+"lat": 27.81049,
+"lng": 99.70861,
+"sub": "צמר, Shangri-La",
+"price": "$156",
+"dur": "5 שעות",
+"info": "מלפפים ותופרים צמר יאק ביד לסוס קטן.\nמקום המפגש או הסטודיו: Meet at Dukezong old town office, Jinlong Street (plus code RP65+5CX).\nשפה: אנגלית וסינית.\nכולל תה חמאה, הסעה בעיר וביקור בבית טיבטי.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.getyourguide.com/shangri-la-city-l247848/shangri-la-tibetan-yak-khullu-workshop-tea-break-t1296183/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"ils": 527,
+"runs": {
+"type": "daily",
+"closed_weekdays": [],
+"closed": [],
+"note": "לפי המודעה יוצא כל יום."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-kunming-tilecat",
+{
+"region": "south",
+"cat": "workshop",
+"name": "חתול גגות מחימר בקונמינג",
+"lat": 25.0406,
+"lng": 102.7125,
+"sub": "קרמיקה, קונמינג",
+"price": "מ-$78.63 ועוד ¥115 דמי סדנה",
+"dur": "4 שעות",
+"info": "מפסלים מחימר חתול גגות, הדמות ששומרת על הבתים ביונאן.\nמקום המפגש או הסטודיו: Kunming, hotel pickup; workshop address not published.\nשפה: אנגלית.\nדמי הסדנה ¥115 והמשלוח אינם כלולים במחיר.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.viator.com/tours/Kunming/Kunming-Tile-Cat-Making-Experience/d22633-5520398P5"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"ils": 321,
+"runs": {
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-kunming-seal",
+{
+"region": "south",
+"cat": "workshop",
+"name": "גילוף חותמת אישית בקונמינג",
+"lat": 25.0426,
+"lng": 102.7145,
+"sub": "גילוף באבן, קונמינג",
+"price": "מ-$94",
+"dur": "3 שעות",
+"info": "שותים תה, בוחרים אבן ומגלפים בה חותמת עם השם שלכם.\nמקום המפגש או הסטודיו: Kunming, pickup included; address not published.\nשפה: אנגלית.\nעדיין אין ביקורות.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.getyourguide.com/kunming-l1043/kunming-chinese-seal-carving-workshop-t1640958/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"ils": 318,
+"runs": {
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-kintsugi-kyoto",
+{
+"region": "japan",
+"cat": "workshop",
+"name": "קינצוגי בקיוטו",
+"lat": 35.00008,
+"lng": 135.76276,
+"sub": "תיקון קרמיקה בזהב, קיוטו",
+"price": "מ-$18",
+"dur": "שעה וחצי",
+"info": "מתקנים קערה או צלחת סדוקה בלכה ובאבקת זהב ולוקחים אותה.\nמקום המפגש או הסטודיו: 高辻三原ビル, Takatsuji-dori, Shimogyo-ku, Kyoto 600-8425.\nשפה: אנגלית.\nדירוג 4.93 מ-2,322 ביקורות. כלים יפים יותר בתוספת תשלום.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.viator.com/tours/Kyoto/Kyoto-Traditional-Kintsugi-Workshop-in-Gion-Gold-Repair-Art/d332-478764P28"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"ils": 61,
+"runs": {
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-bamboo-kyoto",
+{
+"region": "japan",
+"cat": "workshop",
+"name": "קליעת סל במבוק בקיוטו",
+"lat": 35.02172,
+"lng": 135.75352,
+"sub": "קליעה בבמבוק, קיוטו",
+"price": "מ-¥9,900",
+"dur": "שעתיים",
+"info": "קולעים סל במבוק באחד משלושה סגנונות.\nמקום המפגש או הסטודיו: TAKENOKO, 110-4 Kainokami-cho, Kamigyo-ku, Kyoto.\nשפה: אנגלית בסדר, לפי מבקרים.\nדירוג 9.2 מ-10, מ-5 ביקורות.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.veltra.com/en/asia/japan/kyoto/a/120377"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"ils": 206,
+"runs": {
+"type": "daily",
+"closed_weekdays": [
+0
+],
+"closed": [],
+"note": "לפי לוח ההזמנות פתוח שני עד שבת."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-pottery-osaka",
+{
+"region": "japan",
+"cat": "workshop",
+"name": "קרמיקה בבית ישן באוסקה",
+"lat": 34.64777,
+"lng": 135.52332,
+"sub": "קרמיקה, אוסקה",
+"price": "מ-$89.64",
+"dur": "שעתיים",
+"info": "מכינים קערת תה, סט סאקה או סט סושי בבית עץ בן 100 שנה.\nמקום המפגש או הסטודיו: Meet at Teradacho Station, Osaka.\nשפה: אנגלית, ספרדית, יפנית.\nדירוג 5 מ-34 ביקורות. המשלוח בתשלום נפרד.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.viator.com/tours/Osaka/Private-Handicraft-Session-with-Japanese-Ceramics-in-Osaka/d333-353105P1"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"ils": 303,
+"runs": {
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-pottery-tokyo",
+{
+"region": "japan",
+"cat": "workshop",
+"name": "שיעור אובניים בטוקיו",
+"lat": 35.65137,
+"lng": 139.75189,
+"sub": "קרמיקה, טוקיו",
+"price": "מ-$25.39 ועוד שריפה",
+"dur": "שעה",
+"info": "מעצבים כלי על אובניים בסטודיו ליד מגדל טוקיו.\nמקום המפגש או הסטודיו: Uzumako ceramic art school, Shiba 2-chome, Minato-ku, Tokyo.\nשפה: אנגלית ויפנית.\nדירוג 4.84 מ-61 ביקורות. שריפה ומשלוח בתשלום נפרד.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.viator.com/tours/Tokyo/Join-a-Japanese-Pottery-Class-in-Tokyo/d334-114125P1"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"ils": 86,
+"runs": {
+"type": "unknown",
+"note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
 }
 }
 ]
