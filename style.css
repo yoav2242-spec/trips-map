@@ -3,7 +3,7 @@
 --bg:light-dark(#fff,#111a2d);--soft:light-dark(#edf1f5,#1b2740);--ink:light-dark(#141e36,#edf1f8);--dim:light-dark(#4c5870,#a9b6cd);--line:light-dark(#d6dde6,#2d3b57);
 --indigo:#1f3a6e;--blue:light-dark(#1f3a6e,#a9c2f0);--fill:light-dark(#1f3a6e,#3a5c9f);--cam:light-dark(#c22f4b,#f0718a);--camf:#c22f4b;
 --or:light-dark(#9c2039,#ff9db0);--orf:light-dark(#fae6ea,#3a1a28);--ok:light-dark(#1f6148,#86d3b3);
---town:light-dark(#1456f0,#6ea8ff);--nature:light-dark(#00954f,#35d98a);--culture:light-dark(#9b1fd6,#d08cff);--food:light-dark(#f26b00,#ffa23d);--stay:light-dark(#00a3c4,#3fd6f2);--transport:light-dark(#4d5b7c,#a9b8da);--trek:light-dark(#d1127a,#ff6ab8);--cafe:light-dark(#7a4a24,#d9a066);
+--town:light-dark(#1456f0,#6ea8ff);--nature:light-dark(#00954f,#35d98a);--culture:light-dark(#9b1fd6,#d08cff);--food:light-dark(#f26b00,#ffa23d);--stay:light-dark(#00a3c4,#3fd6f2);--transport:light-dark(#4d5b7c,#a9b8da);--trek:light-dark(#d1127a,#ff6ab8);--cafe:light-dark(#7a4a24,#d9a066);--workshop:light-dark(#7c7f00,#d2d64a);
 --land:light-dark(#eef0e9,#1a2638);--forest:light-dark(#d3e0d0,#1c3334);--ice:light-dark(#fff,#8fa5c4);--sea:light-dark(#a9c4de,#0d1830);--border:light-dark(#8f8a9c,#73808c);--adm:light-dark(#c4c4cc,#37465e);--road:light-dark(#fff,#465778);--case:light-dark(#b9b4a6,#101a2c);--small:light-dark(#fff,#33425f);--path:light-dark(#8b7a5c,#8b9bb8);--river:light-dark(#8fb2d3,#2a4672);--cable:light-dark(#141e36,#dfe7f5)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}html,body{height:100%}[hidden]{display:none!important}
