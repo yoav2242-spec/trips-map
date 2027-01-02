@@ -47,7 +47,19 @@
 },
 {
 "id": "thailand",
-"name": "צ'יאנג מאי"
+"name": "תאילנד"
+},
+{
+"id": "korea",
+"name": "דרום קוריאה"
+},
+{
+"id": "vietnam",
+"name": "וייטנאם"
+},
+{
+"id": "hungary",
+"name": "הונגריה"
 }
 ]
 }
@@ -3159,6 +3171,654 @@
 "runs": {
 "type": "unknown",
 "note": "ימי פעילות לא פורסמו, לבדוק בהזמנה."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-bkk-flower-hammer",
+{
+"region": "thailand",
+"cat": "workshop",
+"name": "הדפסת פרחים בפטיש, שוק Ban Mai Chai Khlong",
+"lat": 13.744273,
+"lng": 100.414922,
+"sub": "הדפסת פרחים על בד, בנגקוק",
+"price": "฿99, תיק בתוספת ฿50",
+"info": "מסדרים פרחים ועלים טריים על בד ודופקים עליהם בפטיש, והצבע נשאר על הבד.\nמקום: Ban Mai Chai Khlong weekend market, Soi Bang Waek 116.\nכדאי להזמין מקום בטלפון 084-669-7871. השוק רחוק ממרכז העיר.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.instagram.com/reel/DdEDNvqP85t/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"ils": 10,
+"runs": {
+"type": "daily",
+"closed_weekdays": [
+1,
+2,
+3,
+4,
+5
+],
+"note": "רק בשבת וראשון, 9:00 עד 16:00."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-bkk-herbal-inhaler",
+{
+"region": "thailand",
+"cat": "workshop",
+"name": "משאף צמחים תאילנדי ב-WATAPO",
+"lat": 13.746481,
+"lng": 100.490556,
+"sub": "צמחי מרפא וריח, בנגקוק",
+"price": "מ-฿399",
+"info": "בוחרים מתוך כ-30 צמחים, כותשים אותם, ומכינים משאף ריחני אישי בבקבוק שמקשטים.\nמקום: WATAPO flagship store, Tha Tien, near MRT Sanam Chai exit 1.\nאפשר להגיע בלי הזמנה. לפי הסרטון מקבלים גם עיסוי צוואר קצר בחינם.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.instagram.com/reel/DeT62NjBYMP/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"ils": 40,
+"runs": {
+"type": "unknown",
+"note": "ימי ושעות הפתיחה לא נבדקו מול המקום."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-bkk-perfume-balm",
+{
+"region": "thailand",
+"cat": "workshop",
+"name": "בלם בושם ב-First Aid Kiss",
+"lat": 13.745029,
+"lng": 100.533772,
+"sub": "בישום, בנגקוק",
+"price": "מחיר הבלם לא פורסם; סדנאות אחרות בסטודיו מ-฿559",
+"info": "מערבבים שלושה ריחות לבלם בושם מוצק, בוחרים צבע ומקשטים את האריזה כמחזיק מפתחות.\nמקום: Siam Square One, 2nd floor, BTS Siam exit 4.\nשפה: אנגלית.\nהמחיר הוא של סדנאות אחרות באותו סטודיו. מחיר הבלם עצמו לא פורסם.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.instagram.com/reel/Df6ox_oRNBE/",
+"https://gowabi.com/en/provider/first-aid-kiss-house-of-scents-and-beauty-siam-square-one"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"dur": "כ-45 דקות",
+"ils": 55,
+"runs": {
+"type": "daily",
+"note": "פתוח כל יום, 10:00 עד 21:00."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-cm-free-brass",
+{
+"region": "thailand",
+"cat": "workshop",
+"name": "תכשיט מתכת בחינם ליד Wat Sri Suphan",
+"lat": 18.778537,
+"lng": 98.98332,
+"sub": "חריטת מתכת, צ'יאנג מאי",
+"price": "חינם, ฿50 לתכשיט שלוקחים",
+"info": "לומדים מאומנים לדפוק ולחרוט תכשיט ממתכת ליד מקדש הכסף.\nמקום: Behind Wat Sri Suphan (Silver Temple), Wualai Rd.\nהלימוד בחינם, ומשלמים 50 באט על כל תכשיט שלוקחים.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.instagram.com/reel/DeaCNJhtC63/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"ils": 0,
+"runs": {
+"type": "unknown",
+"note": "ימי ושעות הפעילות לא פורסמו."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-cm-khuatong",
+{
+"region": "thailand",
+"cat": "workshop",
+"name": "קישוט פליז Khua Tong ב-Kalm Village",
+"lat": 18.783523,
+"lng": 98.986463,
+"sub": "ריקוע פליז, צ'יאנג מאי",
+"price": "฿590",
+"info": "בוחרים דוגמה וחותכים אותה בפליז עם פטיש ואזמל, לצד אומנים מקומיים מבוגרים.\nמקום: 14 Phra Pok Klao Rd Soi 4, Old City.\nטכניקה עתיקה של צפון תאילנד שנשארו בה מעט אומנים. תאריכים באתר kalmvillage.com.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.instagram.com/reel/DdBCEyiT05t/",
+"https://www.timeout.com/chiang-mai/things-to-do/try-something-new-with-chiang-mais-best-workshops"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"dur": "שעתיים",
+"ils": 58,
+"runs": {
+"type": "unknown",
+"note": "מתקיים רק בשבת הראשונה והשנייה של כל חודש, לפי Time Out."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-bkk-hairpin",
+{
+"region": "thailand",
+"cat": "workshop",
+"name": "סיכת שיער אישית ב-Roshambo",
+"lat": 13.716293,
+"lng": 100.584561,
+"sub": "תכשיטים וחרוזים, בנגקוק",
+"price": "฿550",
+"info": "בוחרים בסיס, חרוזים וגדילים, ומרכיבים סיכת שיער בעזרת מדריכה.\nמקום: 115 Soi Sukhumvit 42.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.tiktok.com/@baochitravel/video/7684927046224514337"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"ils": 55,
+"runs": {
+"type": "unknown",
+"note": "ימי ושעות הפתיחה לא פורסמו."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-cm-batik",
+{
+"region": "thailand",
+"cat": "workshop",
+"name": "בנדנה בבאטיק בשוק Jing Jai",
+"lat": 18.808099,
+"lng": 98.994902,
+"sub": "באטיק, צ'יאנג מאי",
+"price": "฿150",
+"info": "מטביעים דוגמאות בשעווה חמה על בד, והאומן צובע אותו בצבע טבעי.\nמקום: Jing Jai Market, Atsadathon Rd.\nאחת הסדנאות הזולות ברשימה.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.instagram.com/reel/DeYJprpRWf2/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"ils": 15,
+"runs": {
+"type": "daily",
+"closed_weekdays": [
+1,
+2,
+3,
+4,
+5
+],
+"note": "בשוק סוף השבוע, בשבת ובראשון. השעות לא נבדקו."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-cm-glass-paint",
+{
+"region": "thailand",
+"cat": "workshop",
+"name": "ציור על זכוכית ב-Porsa Studio",
+"lat": 18.776749,
+"lng": 98.948264,
+"sub": "ציור על זכוכית, צ'יאנג מאי",
+"price": "฿399",
+"info": "צובעים עגילים או פסלוני זכוכית קטנים ולוקחים אותם מיד.\nמקום: Baan Kang Wat artist village, Suthep.\nבתוך כפר אמנים קטן ונעים.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.instagram.com/reel/Ded7Lnqx77U/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"ils": 40,
+"runs": {
+"type": "unknown",
+"note": "ימי ושעות הפתיחה של הסטודיו לא פורסמו."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-bkk-mini-magnet",
+{
+"region": "thailand",
+"cat": "workshop",
+"name": "מגנט אוכל מיניאטורי ב-SookSiam",
+"lat": 13.726822,
+"lng": 100.510294,
+"sub": "מיניאטורות, בנגקוק",
+"price": "בערך $10",
+"info": "בוחרים ממאות חלקים זעירים ומדביקים מגנט של שולחן אוכל תאילנדי.\nמקום: SookSiam, ground floor of ICONSIAM.\nהמחיר תלוי בחלקים שבוחרים.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.tiktok.com/@lexi.jameson/video/7678002267944963342"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"ils": 34,
+"runs": {
+"type": "unknown",
+"note": "ימי ושעות הדוכן לא פורסמו."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-cm-charmlearn",
+{
+"region": "thailand",
+"cat": "workshop",
+"name": "קרמיקה ב-Charm Learn Studio",
+"lat": 18.758026,
+"lng": 99.077968,
+"sub": "קרמיקה, צ'יאנג מאי",
+"price": "המחיר לא פורסם",
+"info": "מכיירים בחימר, מציירים על קערות לבנות או מכינים תכשיט מחרוזי קרמיקה, בסטודיו עם בית קפה.\nמקום: 84/3 Ton Pao, San Kamphaeng district.\nחובה להזמין מראש פיסול וציור על קרמיקה. חרוזים אפשר גם במקום.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.instagram.com/p/DdoeaqOE1-6/",
+"https://fahthaimag.com/?p=9344"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"runs": {
+"type": "unknown",
+"note": "ימי ושעות הפתיחה לא פורסמו."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-hakone-tombodama",
+{
+"region": "japan",
+"cat": "workshop",
+"name": "חרוז זכוכית בלהבה, Hakone Craft House",
+"lat": 35.248638,
+"lng": 139.045249,
+"sub": "זכוכית, Hakone",
+"price": "מ-¥2,500 ועוד כניסה לפארק ¥650",
+"info": "ממיסים מקל זכוכית מעל להבה ומגלגלים ממנו חרוז צבעוני.\nמקום: 1300 Gora, inside Gora Park.\nיש שם גם ניפוח זכוכית, אובניים וחריטה. הכניסה לפארק חינם עם Hakone Free Pass. מגיל 7.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.instagram.com/reel/DcwhGcauIee/",
+"https://iko-yo.net/facilities/2199",
+"https://www.hakonenavi.jp/gorapark/intro/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"dur": "כ-75 דקות",
+"ils": 52,
+"runs": {
+"type": "daily",
+"note": "פתוח כל יום, בחורף 9:30 עד 16:30. סגור ב-1 בינואר, ביום שני השלישי של ינואר וביום שני השני של מאי."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-nikko-shibori",
+{
+"region": "japan",
+"cat": "workshop",
+"name": "צביעת אינדיגו בבית של Kawada-san",
+"lat": 36.747502,
+"lng": 139.61901,
+"sub": "אינדיגו ושיבורי, Nikko",
+"price": "המחיר לא פורסם",
+"info": "קושרים בד וצובעים אותו באינדיגו עם אומנית כבת 90, בבית שלה.\nמקום: Ginrei 銀麗, Nikko; exact address not published.\nשפה: יפנית, דרך מארח דובר אנגלית.\nמזמינים בהודעה ל-@locallivingjapan באינסטגרם, והמחיר נמסר שם.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.instagram.com/reel/DdY1z-dTTsX/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"runs": {
+"type": "unknown",
+"note": "רק בתיאום מראש."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-kyoto-wagasa",
+{
+"region": "japan",
+"cat": "workshop",
+"name": "מטריית נייר יפנית ב-Hiyoshiya",
+"lat": 35.034101,
+"lng": 135.752783,
+"sub": "מטריות נייר, קיוטו",
+"price": "¥8,800",
+"info": "מדביקים נייר וואשי על שלד במבוק ומכינים מטרייה קטנה, כ-30 ס\"מ.\nמקום: 546 Dodo-cho, Kamigyo-ku.\nשפה: בעיקר יפנית.\nחובה להזמין מראש. באתר הזמנות אחד הסדנה הופיעה כאזלה, אז כדאי לפנות ישירות.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.tiktok.com/@keeganhasegawa/video/7692398444329159966",
+"https://www.homofaber.com/en/experiences/mini-wagasa-workshop-euiw1m"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"dur": "שעה וחצי",
+"approx": true,
+"ils": 183,
+"runs": {
+"type": "daily",
+"closed_weekdays": [
+0,
+6
+],
+"note": "ימי שני עד שישי, 10:00 עד 17:00. סגור בראש השנה."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-tokyo-furin",
+{
+"region": "japan",
+"cat": "workshop",
+"name": "פעמון רוח מזכוכית, Shinohara Furin",
+"lat": 35.699009,
+"lng": 139.902201,
+"sub": "ניפוח זכוכית, טוקיו",
+"price": "¥2,400, ציור בלבד ¥1,800, במזומן",
+"info": "מנפחים פעמון רוח מזכוכית ומציירים עליו מבפנים, בסדנה מסורתית של טוקיו.\nמקום: 4-22-5 Minami-Shinozaki, Edogawa-ku.\nשפה: יפנית, קצת אנגלית.\nחובה להזמין מראש. אפשר גם רק לצייר, ב-¥1,800.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.instagram.com/reel/DehGeSSSOWM/",
+"https://www.gotokyo.org/jp/workshop/sd001/index.html",
+"https://reserva.be/shinoharafurinhonpo/about"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"dur": "60 עד 90 דקות",
+"ils": 50,
+"runs": {
+"type": "daily",
+"closed_weekdays": [
+0
+],
+"note": "סגור בראשון, בחגים ובסוף השנה, ולפעמים גם בימים נוספים."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-osaka-chusen",
+{
+"region": "japan",
+"cat": "workshop",
+"name": "צביעת בד בשבלונות עם Okada-san",
+"lat": 34.586094,
+"lng": 135.619244,
+"sub": "צביעת טקסטיל, Kashiwara, אוסקה",
+"price": "המחיר לא פורסם",
+"info": "צובעים בד בשיטה יפנית ישנה עם שבלונות ומשחה, בבית מלאכה פעיל.\nמקום: Kashiwara, Osaka prefecture; exact address not published.\nשפה: דרך מארח דובר אנגלית.\nמזמינים דרך @sugalenin באינסטגרם, והמחיר נמסר שם.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.instagram.com/reel/DYkCSeKpthr/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"runs": {
+"type": "unknown",
+"note": "בערך פעם בחודש, בתאריכים שמתפרסמים באינסטגרם."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-tokyo-kimono",
+{
+"region": "japan",
+"cat": "workshop",
+"name": "להפוך קימונו ישן לבגד שלכם",
+"lat": 35.672329,
+"lng": 139.812885,
+"sub": "תפירה וקימונו, טוקיו",
+"price": "בערך $42",
+"info": "בוחרים קימונו משומש, גוזרים ומתאימים אותו אליכם, ולוקחים אותו הביתה.\nמקום: 5-25-15 Toyo, Koto-ku.\nשפה: אנגלית, יפנית.\nהסרטון לא מציין את שם המקום. הכתובת והמחיר הם של סדנה תואמת ב-Klook, וכדאי לוודא לפני שמזמינים.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.tiktok.com/@the.savvytourist/video/7690860855725952262",
+"https://www.klook.com/en-AU/activity/86238-kimono-remake-experience-tokyo/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"dur": "שעה וחצי עד שעתיים",
+"approx": true,
+"ils": 142,
+"runs": {
+"type": "unknown",
+"note": "ימי הפעילות מופיעים ביומן ההזמנות של Klook."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-tokyo-jeans",
+{
+"region": "japan",
+"cat": "workshop",
+"name": "ג'ינס בעיצוב אישי ב-Daruma Jeans",
+"lat": 35.671513,
+"lng": 139.705731,
+"sub": "ג'ינס, טוקיו",
+"price": "בערך $155, בלי מזומן",
+"info": "בוחרים ג'ינס יפני ומוסיפים לו כפתורים, ניטים ותוויות עור במכונות של החנות.\nמקום: 4F Harajuku TW Building, 1-14-24 Jingumae, Shibuya-ku.\nשפה: אנגלית.\nרקמה מוכנה רק אחרי יומיים. אין תשלום במזומן.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.instagram.com/reel/DcXJqEkzI-K/",
+"https://www.klook.com/en-PH/activity/194175-tokyo-denim-jeans-making-workshop/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"dur": "45 עד 60 דקות",
+"approx": true,
+"ils": 524,
+"runs": {
+"type": "unknown",
+"note": "ימי הפעילות מופיעים ביומן ההזמנות של Klook."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-busan-najeon",
+{
+"region": "korea",
+"cat": "workshop",
+"name": "תליון צדף (norigae) ב-SSILUK",
+"lat": 35.152816,
+"lng": 129.065343,
+"sub": "שיבוץ צדף, בוסאן",
+"price": "המחיר לא פורסם",
+"info": "משבצים פיסות צדף זעירות וקושרים תליון קוריאני מסורתי עם גדיל.\nמקום: Jeonpo, Busanjin-gu; exact address not published.\nשפה: אנגלית.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.instagram.com/reel/De1qcjHTwGS/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"dur": "שעתיים",
+"approx": true,
+"runs": {
+"type": "unknown",
+"note": "ימי ושעות הפעילות לא פורסמו."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-seoul-ricecake",
+{
+"region": "korea",
+"cat": "workshop",
+"name": "עוגות אורז ב-Yieum Studio",
+"lat": 37.521668,
+"lng": 126.924301,
+"sub": "אוכל, סיאול",
+"price": "המחיר לא פורסם",
+"info": "מאדים קמח אורז, לשים ומעצבים עוגות אורז קוריאניות במילוי, ואוכלים אותן בסוף.\nמקום: 이음떡공방, near Yeouido; exact address not published.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.instagram.com/reel/DdByNQJyGpZ/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"runs": {
+"type": "unknown",
+"note": "ימי ושעות הפעילות לא פורסמו."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-seoul-miniature",
+{
+"region": "korea",
+"cat": "workshop",
+"name": "אוכל קוריאני מיניאטורי באינסאדונג",
+"lat": 37.574255,
+"lng": 126.984819,
+"sub": "מיניאטורות, סיאול",
+"price": "₩33,000",
+"info": "מפסלים מחימר שולחן קוריאני זעיר: אורז, ביבימבאפ וטוקבוקי.\nמקום: 상상을담다, 3F Ssamziegil, 44 Insadong-gil, Jongno-gu.\nתוספות עולות יותר. יש גם סדנת חדר מיניאטורי ב-₩50,000.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.instagram.com/reel/DaCnAsPvX7r/",
+"https://mom-mom.net/travel/places/697890a61fd744a48ca236c4"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"ils": 84,
+"runs": {
+"type": "daily",
+"note": "פתוח כל יום, 10:30 עד 20:30. סגור בראש השנה הקוריאני ובצ'וסוק."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-seoul-templestay",
+{
+"region": "korea",
+"cat": "workshop",
+"name": "הדפס עץ ותה עם נזיר, בחינם",
+"lat": 37.573824,
+"lng": 126.983165,
+"sub": "הדפס ומלאכות בודהיסטיות, סיאול",
+"price": "חינם",
+"info": "כל יום מלאכה אחרת: הדפס עץ, מחרוזת תפילה או פנס. ברוב הימים יש גם תה ושיחה עם נזיר.\nמקום: Templestay Information Center, 56 Ujeongguk-ro, Jongno-gu.\nהדפס עץ מופיע ביום שישי. הלוח משתנה, כדאי לבדוק בטלפון 02-2031-2000.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.instagram.com/reel/Dcm_I4zhlLL/",
+"https://english.visitseoul.net/attractions/Templestay-Information-Center/ENP019558"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"ils": 0,
+"runs": {
+"type": "daily",
+"note": "ימי חול 9:00 עד 19:00, סוף שבוע עד 18:00. סגור ב-1 בינואר, בראש השנה הקוריאני ובצ'וסוק."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-hanoi-mosaic",
+{
+"region": "vietnam",
+"cat": "workshop",
+"name": "תמונת פסיפס ב-Viet Home",
+"lat": 21.013529,
+"lng": 105.81839,
+"sub": "פסיפס, האנוי",
+"price": "המחיר לא פורסם",
+"info": "בוחרים דוגמה ואריחים ומדביקים תמונת פסיפס של 20 על 20 ס\"מ.\nמקום: P105, Ngõ 154 Yên Lãng.\nהתמונה מוכנה רק למחרת, אז כדאי לבוא ביום הראשון בעיר. טלפון על השלט: 0961 609 992.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.tiktok.com/@travelledbysharkie/photo/7676097167559380245"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"runs": {
+"type": "unknown",
+"note": "ימי ושעות הפתיחה לא פורסמו."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-hanoi-silver-ring",
+{
+"region": "vietnam",
+"cat": "workshop",
+"name": "טבעת כסף ב-M.land",
+"lat": 21.022746,
+"lng": 105.858672,
+"sub": "צורפות, האנוי",
+"price": "המחיר לא פורסם",
+"info": "מעצבים, מרקעים ומלטשים טבעת כסף בעזרת הצוות.\nמקום: P104, Khu tập thể 3B Đặng Thái Thân.\nחובה להזמין מראש.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.tiktok.com/@travelledbysharkie/photo/7676097167559380245"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"dur": "שעה עד שעתיים",
+"runs": {
+"type": "unknown",
+"note": "ימי ושעות הפתיחה לא פורסמו."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-dali-flower-stamp",
+{
+"region": "dali",
+"cat": "workshop",
+"name": "הדפסת פרחים בבקתה בגינה",
+"lat": 25.698269,
+"lng": 100.162485,
+"sub": "הדפסת פרחים על בד, דאלי",
+"price": "המחיר לא פורסם",
+"info": "בוחרים פרחים מהגינה ודופקים אותם על בד, ויוצא לוח שנה מצויר בפרחים.\nמקום: Garden cottage in the Dali area; name and address unknown.\nשם המקום לא מופיע בסרטון. אפשר לשאול את היוצרת באינסטגרם.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.instagram.com/reel/Dd6Vgz4zKWc/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"runs": {
+"type": "unknown",
+"note": "ימי ושעות הפתיחה לא ידועים."
+}
+}
+],
+[
+"trips/yunnan2027/items/ws-budapest-linocut",
+{
+"region": "hungary",
+"cat": "workshop",
+"name": "חיתוך לינולאום בגלריה",
+"lat": 47.497878,
+"lng": 19.040238,
+"sub": "הדפס לינולאום, בודפשט",
+"price": "המחיר לא פורסם",
+"info": "מציירים דוגמה, חורטים אותה בלינולאום ומדפיסים אותה בצבע.\nמקום: Gallery sign reads Mester Galéria (partly covered); address unverified.\nשפה: הונגרית.\nהעיר והשם נקראו משלט בסרטון ולא אומתו.\nפרטים מתוך סרטון של מבקרים ומדפי הזמנה. זמינות לא נבדקה.",
+"links": [
+"https://www.tiktok.com/@ginsyke_/video/7698462115161558294"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"runs": {
+"type": "unknown",
+"note": "תאריכים לא פורסמו."
 }
 }
 ]
