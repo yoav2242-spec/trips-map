@@ -36,6 +36,18 @@
 {
 "id": "guilin",
 "name": "Guilin ו-Longji"
+},
+{
+"id": "jdz",
+"name": "ג'ינגדג'ן"
+},
+{
+"id": "japan",
+"name": "יפן"
+},
+{
+"id": "thailand",
+"name": "צ'יאנג מאי"
 }
 ]
 }
@@ -1881,6 +1893,462 @@
 "img/trek_tlg2.jpg",
 "img/trek_tlg4.jpg"
 ]
+}
+],
+[
+"trips/yunnan2027/items/ws-jianchuan-wood",
+{
+"region": "shaxi",
+"cat": "workshop",
+"name": "גילוף בעץ במוזיאון Tianyiyuan",
+"lat": 26.4608,
+"lng": 99.9188,
+"sub": "גילוף בעץ, Jianchuan",
+"price": "כ-¥228",
+"dur": "כ-3 שעות",
+"info": "מוזיאון Tianyiyuan בעיירה Diannan, כ-100 מ׳ צפונית לצומת עם G214.\nשפה: לא צוינה, להניח סינית.\nחובה להזמין מראש. מגלפים מגש פירות, והוא נשלח אחרי כחודש.\nהמיקום הוא מרכז Diannan. מנווטים לפי השם בסינית.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.kikiholidays.com/post/jianchuan-wood-carving-workshop-visit-and-responsible-buying-guide"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"cn": "天艺园木雕博物馆",
+"q": "天艺园木雕博物馆"
+}
+],
+[
+"trips/yunnan2027/items/ws-dali-jiama",
+{
+"region": "dali",
+"cat": "workshop",
+"name": "הדפס עץ Jiama בדאלי",
+"lat": 25.69964,
+"lng": 100.16942,
+"sub": "הדפס עץ, העיר העתיקה של דאלי",
+"price": "מ-$58",
+"dur": "שעתיים",
+"info": "נקודת המפגש: השער המזרחי (洱海门) בעיר העתיקה.\nשפה: מדריך באנגלית.\nמדפיסים מלוח מוכן, לא מגלפים אותו. כולל מאפה ורדים.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.getyourguide.com/dali-city-l32344/dali-old-town-bai-woodblock-printing-tour-rose-pastry-t1613674/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/ws-shangrila-thangka",
+{
+"region": "north",
+"cat": "workshop",
+"name": "ציור Thangka ב-Shangri-La",
+"lat": 27.81051,
+"lng": 99.70759,
+"sub": "ציור טיבטי, Shangri-La",
+"price": "מ-$150",
+"dur": "2 עד 3 שעות ועוד סיור (בדף ההזמנה לא ברור)",
+"info": "בדף ההזמנה מצוינת רק העיר.\nשפה: אנגלית וסינית.\nהתנסות קצרה בציור, רוב הזמן סיור.\nהמיקום הוא העיר העתיקה Dukezong ולא הסדנה עצמה.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.getyourguide.com/shangri-la-city-l247848/shangri-la-thangka-and-tibetan-culture-workshop-t1338612/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true
+}
+],
+[
+"trips/yunnan2027/items/ws-lijiang-mural",
+{
+"region": "lijiang",
+"cat": "workshop",
+"name": "ציור בסגנון ציורי הקיר של Baisha",
+"lat": 26.9572,
+"lng": 100.2172,
+"sub": "ציור במינרלים, ליג'יאנג",
+"price": "מ-$40",
+"dur": "שעה ו-40 דקות",
+"info": "הכתובת לא מפורסמת.\nשפה: לא צוינה.\nיוצאים עם ציור ממוסגר. הכתובת נמסרת בהזמנה.\nהמיקום הוא Baisha. הכתובת לא ידועה.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.aaa.com/tripcanvas/thing-to-do/unveiling-the-culture-of-lijiang-murals-workshop-5578271P3"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true
+}
+],
+[
+"trips/yunnan2027/items/ws-kunming-enamel",
+{
+"region": "south",
+"cat": "workshop",
+"name": "אמייל פיליגרן בקונמינג",
+"lat": 25.05147,
+"lng": 102.70392,
+"sub": "אמייל ומתכת, קונמינג",
+"price": "מ-$40",
+"dur": "3 שעות, מפגש ב-9:30",
+"info": "Wanyi Home, סניף Cuihu, סמטת Zhonghe, מחוז Wuhua.\nשפה: סינית ואנגלית.\nהשריפה כ-20 דקות, אז לוקחים את העבודה מיד.\nהמיקום הוא אזור הפארק Cuihu.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.getyourguide.com/kunming-l1043/kunming-filigree-enamel-intangible-heritage-workshop-t1514000/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true
+}
+],
+[
+"trips/yunnan2027/items/ws-zhoucheng-indigo",
+{
+"region": "dali",
+"cat": "workshop",
+"name": "צביעת אינדיגו ב-Zhoucheng",
+"lat": 25.90011,
+"lng": 100.10262,
+"sub": "צביעת בד, כפר Zhoucheng",
+"price": "צעיף ¥20-35, שמלה ¥69-298",
+"dur": "1.5 עד 2.5 שעות",
+"info": "蓝续 Lanxu, רחוב Dachong 84 בכפר Zhoucheng.\nשפה: סינית.\nלסגור מחיר סופי לפני שמתחילים. יש גם גרסה עם הסעה ואנגלית בסיסית, מ-£66.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://travelchinawith.me/attractions/yunnan/dali/zhoucheng-village/",
+"https://www.getyourguide.com/en-gb/dali-city-l32344/dali-bai-ethnic-group-tie-dye-workshop-with-transfer-t1336540/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"cn": "蓝续",
+"q": "蓝续 周城"
+}
+],
+[
+"trips/yunnan2027/items/ws-dali-pottery-day",
+{
+"region": "dali",
+"cat": "workshop",
+"name": "שוק וקרמיקה בדאלי",
+"lat": 25.69827,
+"lng": 100.16249,
+"sub": "קרמיקה, יום שלם מדאלי",
+"price": "מ-$191",
+"dur": "10 שעות",
+"info": "איסוף מהמלון. כתובת הסדנה לא מפורסמת.\nשפה: מדריך באנגלית.\nתופס יום שלם.\nהמיקום הוא העיר העתיקה של דאלי.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.tripadvisor.com/AttractionProductReview-g303781-d32983950-Dali_Yunnan_Local_Market_Pottery_Making_Eco_Tour-Dali_Dali_Bai_Autonomous_Prefectu.html"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true
+}
+],
+[
+"trips/yunnan2027/items/ws-baisha-crafts",
+{
+"region": "lijiang",
+"cat": "workshop",
+"name": "נייר, רקמה, קליגרפיה או תה ב-Baisha",
+"lat": 26.9572,
+"lng": 100.2172,
+"sub": "כמה יצירות, Baisha",
+"price": "מ-$50",
+"dur": "1 עד 2 שעות",
+"info": "Baisha Jinxiu Art Academy בכפר Baisha.\nשפה: אנגלית.\nבוחרים סדנה אחת או שתיים וכותבים אותן בהזמנה. דירוג 4.3 מ-5 ביקורות.\nהמיקום הוא מרכז האזור ולא הסדנה עצמה.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.getyourguide.com/lijiang-l1075/lijiang-traditional-craft-workshop-with-paper-tea-art-t1180300/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true
+}
+],
+[
+"trips/yunnan2027/items/ws-nixi-pottery",
+{
+"region": "north",
+"cat": "workshop",
+"name": "קרמיקה שחורה ב-Nixi",
+"lat": 28.04955,
+"lng": 99.50569,
+"sub": "קרמיקה, כפר Tangdui ליד Shangri-La",
+"price": "מ-$238",
+"dur": "לפי הדף שעתיים, עד יום שלם",
+"info": "כפר Tangdui (汤堆村), Nixi.\nשפה: מדריך באנגלית.\nהמחיר כולל מדריך והסעה.\nהמיקום הוא העיירה Nixi ולא הכפר עצמו.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.getyourguide.com/yunnan-l1042/tangdui-village-black-pottery-day-trip-from-shangri-la-t1338851/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"cn": "汤堆村",
+"q": "汤堆村"
+}
+],
+[
+"trips/yunnan2027/items/ws-jianshui-zitao",
+{
+"region": "south",
+"cat": "workshop",
+"name": "קרמיקה סגולה ב-Jianshui",
+"lat": 23.63178,
+"lng": 102.81173,
+"sub": "קרמיקה, רחוב Zitao ב-Jianshui",
+"price": "¥180-400, התנסות קצרה ¥30-80",
+"dur": "כחצי יום",
+"info": "רחוב Zitao (紫陶街). לא נבחרה סדנה מסוימת.\nשפה: להניח סינית.\nהשריפה אחרי שעוזבים, צריך משלוח.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.kikiholidays.com/post/yunnan-intangible-heritage-workshops",
+"https://chinawondersguide.com/purple-pottery-street-jianshui-crafts/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"cn": "紫陶街",
+"q": "建水紫陶街"
+}
+],
+[
+"trips/yunnan2027/items/ws-manzhang-dai",
+{
+"region": "south",
+"cat": "workshop",
+"name": "אריגה, נייר וקרמיקה של בני הדאי ב-Manzhang",
+"lat": 22.08779,
+"lng": 100.89316,
+"sub": "אריגה, נייר וקרמיקה, ליד Jinghong",
+"price": "¥80-150",
+"dur": "2.5 עד 4 שעות",
+"info": "כפר Manzhang (曼掌村), 30 עד 40 דקות נסיעה מ-Jinghong.\nשפה: לא צוינה, להניח סינית.\nלתאם מראש.\nהכפר לא נמצא במפה. המיקום הוא העיירה Mengyang, לפי כתבה על כפר קרמיקה בשם הזה. יש כפר נוסף באותו שם ליד Menglong, אז לאמת עם המארגנים לפני שיוצאים.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://foyochinatrip.com/manzhang-village-intangible-cultural-experience-xishuangbanna/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"cn": "曼掌村",
+"q": "勐养镇曼掌村"
+}
+],
+[
+"trips/yunnan2027/items/ws-jdz-taoye",
+{
+"region": "jdz",
+"cat": "workshop",
+"name": "הקורס מהסרטון: 陶也 CERAMICS",
+"lat": 29.32531,
+"lng": 117.31582,
+"sub": "קורס קרמיקה, Xianghu",
+"price": "כ-$415 אחרי הנחה (לפי היוצרת של הסרטון)",
+"dur": "15 ימי לימוד על פני כמעט 3 שבועות",
+"info": "陶也 CERAMICS, אזור Xianghu.\nשפה: סינית.\nמתאים למתחילים. תאריכים רק דרך Little Red Book.\nהמיקום הוא העיירה Xianghu ולא הסטודיו.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.tiktok.com/@skylarisooo/video/7713785737883208963",
+"https://www.tiktok.com/@skylarisooo/video/7715772209456827670"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"cn": "陶也",
+"q": "陶也陶艺 湘湖"
+}
+],
+[
+"trips/yunnan2027/items/ws-jdz-experiences",
+{
+"region": "jdz",
+"cat": "workshop",
+"name": "קרמיקה 3 עד 7 ימים בג'ינגדג'ן",
+"lat": 29.28622,
+"lng": 117.24629,
+"sub": "קרמיקה, כפר Hutian",
+"price": "3 ימים $464 לאדם לזוג, 7 ימים מ-$759",
+"dur": "3 או 7 ימים",
+"info": "כפר Hutian (湖田村) 87, מחוז Zhushan.\nשפה: תרגום לאנגלית.\nהמיקום הוא מוזיאון הכבשנים של Hutian ולא בית מספר 87.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://jingdezhenexperiences.com/jingdezhen-pottery-classes-foreigners/",
+"https://jingdezhenexperiences.com/pottery-courses/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true,
+"cn": "湖田村",
+"q": "景德镇湖田村87号"
+}
+],
+[
+"trips/yunnan2027/items/ws-mashiko",
+{
+"region": "japan",
+"cat": "workshop",
+"name": "קרמיקה ולינה ב-Mashiko",
+"lat": 36.46533,
+"lng": 140.10417,
+"sub": "קרמיקה ולינה, Mashiko",
+"price": "יום ¥8,800 ועוד ¥6,600 לאנגלית",
+"dur": "חצי יום או יום",
+"info": "Mashiko Ceramic Art Club (益子陶芸倶楽部). חצי יום ¥5,500 ועוד ¥3,300, שריפה מ-¥880 לכלי, חדר מ-¥4,500.\nשפה: אנגלית בתוספת תשלום.\nאפשר כמה ימים ברצף עם לינה במקום.\nהמיקום הוא מוזיאון הקרמיקה של Mashiko.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://mashiko-tougei-club.jp/school.html",
+"https://mashiko-tougei-club.jp/plan.html"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true
+}
+],
+[
+"trips/yunnan2027/items/ws-awagami",
+{
+"region": "japan",
+"cat": "workshop",
+"name": "הכנת נייר ב-Awagami",
+"lat": 34.04591,
+"lng": 134.23098,
+"sub": "הכנת נייר, Tokushima",
+"price": "3 שעות ¥5,000 ועוד כניסה, קורס 4 ימים ¥120,000",
+"dur": "3 שעות, או קורס ב-13 עד 16.2.2027",
+"info": "Awagami Washi Hall (阿波和紙伝統産業会館).\nשפה: לא צוינה.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.awagami.or.jp/hall/papermaking/index.html?mc_eid=de8372a7e4"
+],
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/ws-ainoyakata",
+{
+"region": "japan",
+"cat": "workshop",
+"name": "צביעת אינדיגו ב-Ai no Yakata",
+"lat": 34.11511,
+"lng": 134.4825,
+"sub": "צביעת אינדיגו, Aizumi",
+"price": "מ-¥1,000",
+"dur": "לא צוין",
+"info": "Ai no Yakata (藍の館), Aizumi.\nשפה: לא צוינה.\nסגור בימי שלישי.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://discovertokushima.net/en/spots/aizumicho-historical-museum-ai-no-yakata/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/ws-saori-tokyo",
+{
+"region": "japan",
+"cat": "workshop",
+"name": "אריגת SAORI בטוקיו",
+"lat": 35.68108,
+"lng": 139.71118,
+"sub": "אריגה, טוקיו",
+"price": "¥12,000 ועוד 10% מס",
+"dur": "יום, 10:30 עד 16:30",
+"info": "SAORI Sendagaya.\nשפה: יפנית, אנגלית מוגבלת.\nסגור 1 עד 20.1. להזמין לפחות 5 ימים מראש. יש גם סניפים באוסקה.\nהמיקום הוא תחנת Sendagaya.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.saoriglobal.com/1day-visitors-class"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true
+}
+],
+[
+"trips/yunnan2027/items/ws-saori-osaka",
+{
+"region": "japan",
+"cat": "workshop",
+"name": "אריגת SAORI באוסקה",
+"lat": 34.70696,
+"lng": 135.49581,
+"sub": "אריגה, אוסקה",
+"price": "¥12,000 ועוד 10% מס",
+"dur": "יום, 10:30 עד 16:30",
+"info": "SAORI Umeda: בניין Nissei East, חדר 301, Shibata 2-2-13, Kita-ku (כתובת מאתר SAORI).\nשפה: יפנית, אנגלית מוגבלת.\nסגור 1 עד 20.1. להזמין לפחות 5 ימים מראש.\nהמיקום הוא הבלוק Shibata 2 ולא הבניין המדויק.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.saoriglobal.com/1day-visitors-class"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true
+}
+],
+[
+"trips/yunnan2027/items/ws-mokuhanga",
+{
+"region": "japan",
+"cat": "workshop",
+"name": "הדפס עץ mokuhanga בקיוטו",
+"lat": 35.03373,
+"lng": 135.77927,
+"sub": "הדפס עץ, קיוטו",
+"price": "יום ¥30,000, יומיים ¥58,000 (פרטי)",
+"dur": "1 עד 5 ימים",
+"info": "Mokuhanga Den, Tanaka Nogamicho, Sakyo-ku.\nשפה: האתר באנגלית, שפת ההוראה לא צוינה.\nכולל חומרים וארוחת צהריים.\nהמיקום הוא השכונה. הכתובת נמסרת אחרי ההזמנה.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://miao-artwork.online/about-workshop/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true
+}
+],
+[
+"trips/yunnan2027/items/ws-knife-kyoto",
+{
+"region": "japan",
+"cat": "workshop",
+"name": "חישול סכין בקיוטו",
+"lat": 35.06523,
+"lng": 135.8085,
+"sub": "חישול סכין, קיוטו (Yase)",
+"price": "מ-$152 לאדם",
+"dur": "כ-3 שעות",
+"info": "Studio NIN Yase, נקודת מפגש כדקה מתחנת Yase-Hieizanguchi (לפי אתר הסדנה).\nשפה: אנגלית.\nהסכין רק במזוודה לבטן המטוס.\nהמיקום הוא תחנת Yase-Hieizanguchi.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://knifemakingkyoto.com/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true
+}
+],
+[
+"trips/yunnan2027/items/ws-nova-silver",
+{
+"region": "thailand",
+"cat": "workshop",
+"name": "צורפות כסף בצ'יאנג מאי",
+"lat": 18.78745,
+"lng": 98.99345,
+"sub": "צורפות כסף, צ'יאנג מאי",
+"price": "מ-$150 ועוד 110 באט לגרם כסף",
+"dur": "כ-5 שעות",
+"info": "Nova ArtLab, רחוב Thapae ליד שער Thapae.\nשפה: אנגלית.\nהמיקום הוא שער Thapae.\nהמחיר הוא מחיר התחלתי שנקרא בדף המקור. זמינות לא נבדקה.",
+"links": [
+"https://www.viator.com/tours/Chiang-Mai/Jewelry-Making-Class-with-Silversmithing/d5267-271785P1",
+"https://www.klook.com/en-AU/activity/233879-jewelry-making-and-silversmithing-class-nova-artlab-chiang-mai/"
+],
+"type": "place",
+"status": "idea",
+"rank": 2,
+"approx": true
 }
 ]
 ]
