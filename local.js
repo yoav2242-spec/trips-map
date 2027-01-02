@@ -89,6 +89,41 @@ const restore = async file => {
   kick();
   return { docs: n, photos: ph.filter(x => !x[1].del).length };
 };
+// The trip's private photos ship encrypted with the app. A phone that was given the key downloads and opens them by
+// itself. They are marked 'got', so phones don't send them to each other: each one fetches them from here.
+let loadingPics = null;
+const pics = (code, progress) => loadingPics ??= (async () => {
+  await ready;
+  const raw = Uint8Array.from(atob(code.replace(/-/g, '+').replace(/_/g, '/') + '='), c => c.charCodeAt(0));
+  const key = await crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
+  const open = async (name, opt) => { const r = await fetch('ph/' + name, opt); if (!r.ok) throw Error('net'); const u = new Uint8Array(await r.arrayBuffer()); try { return await crypto.subtle.decrypt({ name: 'AES-GCM', iv: u.subarray(0, 12) }, key, u.subarray(12)); } catch { throw Error('key'); } };
+  const ix = JSON.parse(new TextDecoder().decode(await open('index.bin', { cache: 'no-cache' })));
+  // a photo someone deleted has a record too, so it doesn't come back
+  const todo = Object.entries(ix.photos).filter(([id]) => !photos.has(id));
+  todo.forEach(([id]) => { if (S?.want[id]) delete S.want[id]; });
+  let n = 0;
+  const attach = () => {
+    const out = [];
+    for (const [p, ids] of Object.entries(ix.places)) {
+      const r = docs.get(p);
+      if (!r || r.del) continue;
+      const have = r.d.photos || [], add = ids.filter(id => photos.get(id)?.blob && !have.includes('asset:' + id)).map(id => 'asset:' + id);
+      if (add.length) out.push([p, { ...r, d: { ...r.d, photos: [...have, ...add] } }]);
+    }
+    return out.length ? save(out) : null;
+  };
+  await attach(); // photos that arrived on an earlier try
+  for (let i = 0; i < todo.length; i += 6) {
+    const got = await Promise.all(todo.slice(i, i + 6).map(async ([id, name]) => [id, { at: 1, got: true, app: true, blob: new Blob([await open(name)], { type: 'image/jpeg' }) }]));
+    await commit(['photos'], o => got.forEach(([id, r]) => o.put(r, id)));
+    got.forEach(([id, r]) => { photos.set(id, r); addUrl(id, r); });
+    n += got.length;
+    await attach();
+    progress?.(n, todo.length);
+  }
+  return n;
+})().finally(() => loadingPics = null);
+
 // Brings in records from the other phone or from a backup. The later change wins, per place.
 const take = async (inDocs, ph, seen) => {
   if (ph.length) await commit(['photos'], s => ph.forEach(([id, r]) => s.put(r, id)));
@@ -265,7 +300,7 @@ const kick = () => { if (S) { clearTimeout(timer); timer = setTimeout(run, 1200)
 const link = async (secret, slot) => {
   await ready; await busy;
   S = { secret, slot, seen: {}, want: {}, made: false }; sync.secret = secret;
-  docs.forEach(r => { delete r.sent; }); photos.forEach((r, id) => { if (!r.del) photos.set(id, { blob: r.blob, at: r.at }); else delete r.sent; });
+  docs.forEach(r => { delete r.sent; }); photos.forEach((r, id) => { if (r.app && !r.del) return; /* ships with the app: every phone fetches its own */ if (!r.del) photos.set(id, { blob: r.blob, at: r.at }); else delete r.sent; });
   checked = false;
   await commit(['docs', 'photos', 'meta'], (o, q, t) => { docs.forEach((r, p) => o.put(r, p)); photos.forEach((r, id) => q.put(r, id)); t.put(S, 'sync'); });
   await run();
@@ -285,6 +320,6 @@ addEventListener('online', kick); setInterval(() => { if (S && document.visibili
 
 // A photo the other phone has announced but that has not arrived yet.
 const COMING = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 30"><path fill="#8da0c0" d="M0 0h40v30H0z"/><path fill="none" stroke="#fff" stroke-width="1.6" d="M20 9v10m-4-4 4 4 4-4M14 22h12"/></svg>');
-window.LOCAL = { slot: () => S?.slot || 1, url: id => urls.get(id) || (photos.get(id)?.del ? '' : COMING), sync, linked, pair, join, unpair, syncNow: run, unsent: () => dirtyDocs().length + dirtyPhotos().length, coming: () => S ? Object.keys(S.want).length : 0, pretty: s => s.match(/.{1,4}/g).join('-'), backup, restore, off, prepare, standalone, ios: /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1), canInstall: () => !!prompt, install: async () => { const p = prompt; prompt = null; await p?.prompt(); say(); } };
+window.LOCAL = { slot: () => S?.slot || 1, url: id => urls.get(id) || (photos.get(id)?.del ? '' : COMING), pics, sync, linked, pair, join, unpair, syncNow: run, unsent: () => dirtyDocs().length + dirtyPhotos().length, coming: () => S ? Object.keys(S.want).length : 0, pretty: s => s.match(/.{1,4}/g).join('-'), backup, restore, off, prepare, standalone, ios: /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1), canInstall: () => !!prompt, install: async () => { const p = prompt; prompt = null; await p?.prompt(); say(); } };
 window.claude = { use: async n => n === 'db' ? db : n === 'assets' ? assets : null };
 })();
