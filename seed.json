@@ -60,6 +60,10 @@
 {
 "id": "hungary",
 "name": "הונגריה"
+},
+{
+"id": "farwest",
+"name": "מערב סין"
 }
 ]
 }
@@ -4705,6 +4709,167 @@
 "status": "idea",
 "rank": 2,
 "maybe": true
+}
+],
+[
+"trips/yunnan2027/items/yy-seda",
+{
+"region": "farwest",
+"cat": "culture",
+"name": "Seda ו-Larung Gar",
+"cn": "喇荣五明佛学院",
+"lat": 32.15309,
+"lng": 100.46932,
+"sub": "בתים אדומים על הרכס, סצ'ואן",
+"info": "עמק מלא בתי נזירים אדומים ליד העיר Seda.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"links": [
+"https://yuyu-website.pages.dev/"
+],
+"warn": "ככל הידוע האזור סגור לזרים כבר כמה שנים. לא מצאתי אישור עדכני לפתיחה, לבדוק לפני שמתכננים."
+}
+],
+[
+"trips/yunnan2027/items/yy-cypress",
+{
+"region": "farwest",
+"cat": "nature",
+"name": "הר הברושים ליד Delingha",
+"cn": "柏树山",
+"lat": 37.45,
+"lng": 97.37,
+"sub": "הרים ופיקניק, צ'ינגהאי",
+"info": "הרים רחבים ובקר חופשי, צפונית ל-Delingha.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"links": [
+"https://yuyu-website.pages.dev/"
+],
+"approx": true
+}
+],
+[
+"trips/yunnan2027/items/yy-pasture",
+{
+"region": "farwest",
+"cat": "nature",
+"name": "מרעה הנוודים סביב Delingha",
+"cn": "德令哈牧区",
+"lat": 37.37,
+"lng": 97.36,
+"sub": "אזור מרעה, צ'ינגהאי",
+"info": "אזור מרעה עם אוהלים ובתי רועים.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"links": [
+"https://yuyu-website.pages.dev/"
+],
+"approx": true,
+"alt": 2980
+}
+],
+[
+"trips/yunnan2027/items/yy-keluke",
+{
+"region": "farwest",
+"cat": "nature",
+"name": "אגם Keluke",
+"cn": "可鲁克湖",
+"lat": 37.28557,
+"lng": 96.90396,
+"sub": "אגם בגובה, צ'ינגהאי",
+"info": "אגם, ביצות ומדבר ליד Delingha.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"links": [
+"https://yuyu-website.pages.dev/"
+],
+"alt": 2817
+}
+],
+[
+"trips/yunnan2027/items/yy-chaka",
+{
+"region": "farwest",
+"cat": "nature",
+"name": "אגם המלח Chaka",
+"cn": "茶卡盐湖",
+"lat": 36.69173,
+"lng": 99.11367,
+"sub": "\"מראת השמים\", צ'ינגהאי",
+"info": "אגם מלח רדוד שמשקף את השמים.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"links": [
+"https://yuyu-website.pages.dev/"
+],
+"alt": 3100
+}
+],
+[
+"trips/yunnan2027/items/yy-yardang",
+{
+"region": "farwest",
+"cat": "nature",
+"name": "Water Yardang, תצורות במים",
+"cn": "乌素特水上雅丹",
+"lat": 37.6188,
+"lng": 93.7507,
+"sub": "עמודי אדמה בתוך אגם, צ'ינגהאי",
+"info": "תצורות סחף בצבע חום שעולות מתוך מים טורקיז.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"links": [
+"https://yuyu-website.pages.dev/"
+],
+"alt": 2800
+}
+],
+[
+"trips/yunnan2027/items/yy-tuyoq",
+{
+"region": "farwest",
+"cat": "culture",
+"name": "Tuyugou, כפר וקניון ליד Turpan",
+"cn": "吐峪沟",
+"lat": 42.845,
+"lng": 89.68278,
+"sub": "כפר עתיק ומערות בודהיסטיות, שינג'יאנג",
+"info": "קניון עם כפר אויגורי ישן ומערות בודהיסטיות.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"links": [
+"https://yuyu-website.pages.dev/"
+]
+}
+],
+[
+"trips/yunnan2027/items/yy-drolma",
+{
+"region": "farwest",
+"cat": "nature",
+"name": "מעבר Drolma בסיבוב הר Kailash",
+"cn": "卓玛拉山口",
+"lat": 31.09502,
+"lng": 81.37036,
+"sub": "מעבר בגובה 5,600 מטר, טיבט",
+"info": "הנקודה הגבוהה בסיבוב הקדוש סביב Kailash.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"links": [
+"https://yuyu-website.pages.dev/"
+],
+"alt": 5630,
+"warn": "טיבט מותרת לזרים רק עם אישור ובטיול מאורגן. גובה קיצוני, ובחורף הסיבוב לרוב סגור."
 }
 ]
 ]
