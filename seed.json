@@ -64,6 +64,10 @@
 {
 "id": "farwest",
 "name": "מערב סין"
+},
+{
+"id": "shenzhen",
+"name": "שנזן"
 }
 ]
 }
@@ -4870,6 +4874,163 @@
 ],
 "alt": 5630,
 "warn": "טיבט מותרת לזרים רק עם אישור ובטיול מאורגן. גובה קיצוני, ובחורף הסיבוב לרוב סגור."
+}
+],
+[
+"trips/yunnan2027/items/xz-kashgar",
+{
+"region": "farwest",
+"cat": "town",
+"name": "העיר העתיקה של Kashgar",
+"cn": "喀什古城",
+"lat": 39.4721,
+"lng": 75.9876,
+"sub": "עיר עתיקה אויגורית, שינג'יאנג",
+"info": "סמטאות חימר, בזאר, בתי תה ומסגד Id Kah.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"links": [
+"https://hellochinatrip.com/xinjiang-for-foreign-travellers-permits-open-areas-and-7-10-and-15-day-routes/"
+],
+"warn": "נושאים דרכון תמיד, יש הרבה בדיקות ביטחוניות."
+}
+],
+[
+"trips/yunnan2027/items/xz-jiaohe",
+{
+"region": "farwest",
+"cat": "culture",
+"name": "Turpan, העיר ההרוסה Jiaohe",
+"cn": "交河故城",
+"lat": 42.9526,
+"lng": 89.062,
+"sub": "עיר מדברית עתיקה, שינג'יאנג",
+"info": "עיר אדמה עתיקה על רמה בין שני ערוצי נהר.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"links": [
+"https://hellochinatrip.com/xinjiang-for-foreign-travellers-permits-open-areas-and-7-10-and-15-day-routes/"
+],
+"warn": "בחורף קר ויבש, אין צל בקיץ."
+}
+],
+[
+"trips/yunnan2027/items/xz-sayram",
+{
+"region": "farwest",
+"cat": "nature",
+"name": "אגם Sayram",
+"cn": "赛里木湖",
+"lat": 44.6083,
+"lng": 81.1806,
+"sub": "אגם הרים קפוא בחורף, שינג'יאנג",
+"info": "אגם גבוה בין הרים מושלגים, ליד Bole.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"links": [
+"https://hellochinatrip.com/xinjiang-for-foreign-travellers-permits-open-areas-and-7-10-and-15-day-routes/"
+],
+"warn": "בינואר קר מאוד בצפון שינג'יאנג. לבדוק פתיחה וגישה לפני שמזמינים."
+}
+],
+[
+"trips/yunnan2027/items/xz-hemu",
+{
+"region": "farwest",
+"cat": "town",
+"name": "כפר Hemu",
+"cn": "禾木村",
+"lat": 48.5692,
+"lng": 87.4304,
+"sub": "כפר בקתות עץ בהרי Altai",
+"info": "בקתות עץ, נהר ושלג עמוק ליד הגבול הצפוני.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"links": [
+"https://hellochinatrip.com/xinjiang-for-foreign-travellers-permits-open-areas-and-7-10-and-15-day-routes/"
+],
+"warn": "בינואר קר מאוד בצפון שינג'יאנג. לבדוק פתיחה וגישה לפני שמזמינים. הטמפרטורה יורדת הרבה מתחת ל-20 מעלות מתחת לאפס."
+}
+],
+[
+"trips/yunnan2027/items/xz-nantou",
+{
+"region": "shenzhen",
+"cat": "town",
+"name": "העיר העתיקה Nantou",
+"cn": "南头古城",
+"lat": 22.5404,
+"lng": 113.9194,
+"sub": "עיר עתיקה מחודשת, Shenzhen",
+"info": "סמטאות עם אוכל, חנויות מעצבים ובתי קפה.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"links": [
+"https://www.shenzhendecoded.com/en/guides/things-to-do-shenzhen"
+]
+}
+],
+[
+"trips/yunnan2027/items/xz-octloft",
+{
+"region": "shenzhen",
+"cat": "culture",
+"name": "OCT-LOFT",
+"cn": "华侨城创意文化园",
+"lat": 22.5412,
+"lng": 113.9886,
+"sub": "רובע אמנות במפעלים ישנים, Shenzhen",
+"info": "מחסנים שהפכו לגלריות, חנויות ובתי קפה.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"links": [
+"https://www.shenzhendecoded.com/en/guides/things-to-do-shenzhen"
+]
+}
+],
+[
+"trips/yunnan2027/items/xz-dafen",
+{
+"region": "shenzhen",
+"cat": "culture",
+"name": "כפר ציירי השמן Dafen",
+"cn": "大芬油画村",
+"lat": 22.6125,
+"lng": 114.1319,
+"sub": "כפר אמנים, Shenzhen",
+"info": "סמטאות מלאות ציירים שעובדים מול העוברים ושבים.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"links": [
+"https://www.shenzhendecoded.com/en/guides/things-to-do-shenzhen"
+]
+}
+],
+[
+"trips/yunnan2027/items/xz-dapeng",
+{
+"region": "shenzhen",
+"cat": "nature",
+"name": "חצי האי Dapeng",
+"cn": "大鹏所城",
+"lat": 22.5979,
+"lng": 114.5077,
+"sub": "מבצר עתיק וחופים, Shenzhen",
+"info": "מבצר Dapeng העתיק, וחופים כמו Xichong.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"links": [
+"https://www.shenzhendecoded.com/en/guides/things-to-do-shenzhen"
+],
+"warn": "רחוק ממרכז העיר ופקוק בסופי שבוע. שבילי חוף נסגרים לעיתים, לבדוק לפני הליכה."
 }
 ]
 ]

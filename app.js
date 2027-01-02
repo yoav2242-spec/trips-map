@@ -185,7 +185,7 @@ const phone=()=>innerWidth<=760,pad=()=>{const v=Math.min(vis_(),innerHeight*.62
 const go=(ll,z)=>{const p=pad(),c=map.unproject(map.project(ll,z).add([(p.r-p.l)/2,(p.b-p.t)/2]),z);calm()?map.setView(c,z):map.flyTo(c,z,{duration:1.1,easeLinearity:.2})};
 const frame=(b,maxZoom=13)=>{const p=pad(),o={paddingTopLeft:[36+p.l,p.t+60],paddingBottomRight:[36+p.r,p.b+20],maxZoom};calm()?map.fitBounds(b,o):map.flyToBounds(b,{...o,duration:1})};
 // areas far from Yunnan: shown on the map, but they don't pull the opening view out
-const FAR=new Set(['guilin','jdz','japan','thailand','korea','vietnam','hungary','farwest']);
+const FAR=new Set(['guilin','jdz','japan','thailand','korea','vietnam','hungary','farwest','shenzhen']);
 const fit=firm=>{let v=vis().filter(hasLL);if(firm===true&&v.some(i=>!i.maybe))v=v.filter(i=>!i.maybe);if(!reg&&!on.size&&v.some(i=>!FAR.has(i.region)))v=v.filter(i=>!FAR.has(i.region));const p=v.map(i=>[i.lat,i.lng]);if(!p.length)return toast('אין מקומות להציג על המפה.');frame(p)};
 // ---------- the sheet: closed strip, small card, half, full
 let sheet='peek',before='peek',shown=0;const P=()=>$('panel');
