@@ -140,3 +140,4 @@ dialog.driver .ask{font-size:28px;margin:8px 0}dialog.driver .big{font-size:clam
 
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0}.tags:empty{display:none}.tag{font-size:12.5px;line-height:1.5;padding:1px 8px;border-radius:10px;background:var(--soft);color:var(--ink);white-space:nowrap}
 .it .grow>span.tags,.mini .grow>span.tags{display:flex}
+.leaflet-tooltip.stn{background:var(--bg);color:var(--ink);border:0;box-shadow:none;padding:0 5px;font-size:12px;font-weight:600}.leaflet-tooltip.stn::before{display:none}.stp{display:flex;flex-direction:column;gap:6px;text-align:start}.stp b{font-size:18px}.stp .row a.btn{color:inherit}.stp .row a.btn.pri{color:#fff}
