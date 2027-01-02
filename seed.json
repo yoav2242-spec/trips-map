@@ -3821,5 +3821,890 @@
 "note": "תאריכים לא פורסמו."
 }
 }
+],
+[
+"trips/yunnan2027/items/jp-omoide",
+{
+"region": "japan",
+"cat": "food",
+"name": "Omoide Yokocho",
+"cn": "思い出横丁",
+"lat": 35.69288,
+"lng": 139.6994,
+"sub": "סמטת איזקאיות, שינג'וקו",
+"info": "סמטה צרה של דוכני יקיטורי ליד תחנת שינג'וקו.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-cat3d",
+{
+"region": "japan",
+"cat": "town",
+"name": "שלט החתול התלת-ממדי",
+"cn": "クロス新宿ビジョン",
+"lat": 35.69262,
+"lng": 139.7008,
+"sub": "מסך ענק, שינג'וקו",
+"info": "מסך פינתי שבו מופיע חתול ענק בתלת-ממד.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-fukagawa",
+{
+"region": "japan",
+"cat": "culture",
+"name": "מקדש Fukagawa Fudo",
+"cn": "深川不動堂",
+"lat": 35.67302,
+"lng": 139.79828,
+"sub": "טקס אש, Monzen-nakacho",
+"info": "מקדש בודהיסטי שבו מתקיים טקס אש עם תופים.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-tsukiji",
+{
+"region": "japan",
+"cat": "food",
+"name": "השוק החיצוני של Tsukiji",
+"cn": "築地場外市場",
+"lat": 35.66539,
+"lng": 139.77047,
+"sub": "שוק אוכל, Tsukiji",
+"info": "שוק רחוב של דגים, אוכל וכלי מטבח.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-sensoji",
+{
+"region": "japan",
+"cat": "culture",
+"name": "מקדש Senso-ji",
+"cn": "浅草寺",
+"lat": 35.7134,
+"lng": 139.79553,
+"sub": "המקדש העתיק בטוקיו, Asakusa",
+"info": "המקדש העתיק ביותר בטוקיו, עם שער Kaminarimon.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-yanaka",
+{
+"region": "japan",
+"cat": "town",
+"name": "Yanaka Ginza",
+"cn": "谷中銀座",
+"lat": 35.72767,
+"lng": 139.76532,
+"sub": "רחוב שוק בשכונה ישנה",
+"info": "רחוב קניות קטן בשכונה ששמרה על אופי ישן.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-nezu",
+{
+"region": "japan",
+"cat": "culture",
+"name": "מקדש Nezu",
+"cn": "根津神社",
+"lat": 35.71997,
+"lng": 139.76066,
+"sub": "מקדש שינטו עם שערי torii",
+"info": "מקדש שינטו ותיק עם שדרת שערים אדומים.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-ameyoko",
+{
+"region": "japan",
+"cat": "food",
+"name": "שוק Ameyoko",
+"cn": "アメ横",
+"lat": 35.71002,
+"lng": 139.77454,
+"sub": "שוק פתוח, Ueno",
+"info": "שוק צפוף לאורך פסי הרכבת ליד Ueno.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-meiji",
+{
+"region": "japan",
+"cat": "culture",
+"name": "מקדש Meiji",
+"cn": "明治神宮",
+"lat": 35.67484,
+"lng": 139.69963,
+"sub": "מקדש ביער, Harajuku",
+"info": "מקדש שינטו גדול בתוך יער בלב העיר.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-takeshita",
+{
+"region": "japan",
+"cat": "town",
+"name": "Harajuku ו-Urahara",
+"cn": "竹下通り",
+"lat": 35.67116,
+"lng": 139.70496,
+"sub": "Takeshita Street והסמטאות",
+"info": "רחוב אופנת הנוער, והסמטאות השקטות של Ura-Harajuku.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-omotesando",
+{
+"region": "japan",
+"cat": "town",
+"name": "Omotesando",
+"cn": "表参道",
+"lat": 35.66523,
+"lng": 139.71239,
+"sub": "שדרת עצים ואדריכלות",
+"info": "שדרה רחבה של עצים, אדריכלות וחנויות.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-daikanyama",
+{
+"region": "japan",
+"cat": "culture",
+"name": "Daikanyama והבית של משפחת Asakura",
+"cn": "旧朝倉家住宅",
+"lat": 35.64744,
+"lng": 139.70079,
+"sub": "בית יפני מסורתי עם גן",
+"info": "שכונה שקטה ובה בית מגורים ישן עם גן יפני.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-meguro",
+{
+"region": "japan",
+"cat": "nature",
+"name": "נהר Meguro",
+"cn": "目黒川",
+"lat": 35.64391,
+"lng": 139.69937,
+"sub": "טיילת לאורך הנהר, Nakameguro",
+"info": "טיילת לאורך תעלה עם עצי דובדבן ובתי קפה.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-ghibli",
+{
+"region": "japan",
+"cat": "culture",
+"name": "מוזיאון Ghibli",
+"cn": "三鷹の森ジブリ美術館",
+"lat": 35.69625,
+"lng": 139.57045,
+"sub": "Mitaka",
+"info": "מוזיאון של סטודיו Ghibli. כרטיסים מראש בלבד.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-inokashira",
+{
+"region": "japan",
+"cat": "nature",
+"name": "פארק Inokashira",
+"cn": "井の頭恩賜公園",
+"lat": 35.69891,
+"lng": 139.5787,
+"sub": "אגם ושבילים, Kichijoji",
+"info": "פארק עם אגם וסירות, ליד מוזיאון Ghibli.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-shimokita",
+{
+"region": "japan",
+"cat": "town",
+"name": "Shimokitazawa",
+"cn": "下北沢",
+"lat": 35.66127,
+"lng": 139.66692,
+"sub": "יד שנייה, קפה והופעות",
+"info": "שכונה של חנויות יד שנייה, בתי קפה ומועדונים קטנים.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-shibuyafood",
+{
+"region": "japan",
+"cat": "food",
+"name": "Tokyu Food Show ב-Shibuya",
+"cn": "渋谷スクランブルスクエア",
+"lat": 35.65838,
+"lng": 139.70222,
+"sub": "אולם אוכל בתחנת Shibuya",
+"info": "אולם מזון גדול בתוך תחנת Shibuya.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-gyoen",
+{
+"region": "japan",
+"cat": "nature",
+"name": "Shinjuku Gyoen",
+"cn": "新宿御苑",
+"lat": 35.68507,
+"lng": 139.70955,
+"sub": "גן לאומי, שינג'וקו",
+"info": "גן רחב עם חלקים בסגנון יפני, צרפתי ואנגלי.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-teamlabb",
+{
+"region": "japan",
+"cat": "culture",
+"name": "teamLab Borderless",
+"cn": "麻布台ヒルズ",
+"lat": 35.66147,
+"lng": 139.74083,
+"sub": "אמנות דיגיטלית, Azabudai Hills",
+"info": "מוזיאון אמנות דיגיטלית בלי גבולות בין החדרים.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-teamlabp",
+{
+"region": "japan",
+"cat": "culture",
+"name": "teamLab Planets",
+"cn": "チームラボプラネッツ",
+"lat": 35.64938,
+"lng": 139.78973,
+"sub": "אמנות ומים, Toyosu",
+"info": "מוזיאון שהולכים בו יחפים, חלקו בתוך מים.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-kappabashi",
+{
+"region": "japan",
+"cat": "town",
+"name": "Kappabashi",
+"cn": "かっぱ橋道具街",
+"lat": 35.71389,
+"lng": 139.78798,
+"sub": "רחוב כלי המטבח",
+"info": "רחוב שלם של חנויות ציוד מטבח.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-ueno",
+{
+"region": "japan",
+"cat": "nature",
+"name": "פארק Ueno",
+"cn": "上野恩賜公園",
+"lat": 35.71402,
+"lng": 139.77393,
+"sub": "פארק ומוזיאונים",
+"info": "פארק גדול עם מוזיאונים, מקדשים ושדרת דובדבנים.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-ginza",
+{
+"region": "japan",
+"cat": "town",
+"name": "Ginza",
+"cn": "銀座",
+"lat": 35.67174,
+"lng": 139.76501,
+"sub": "שדרות קניות ואדריכלות",
+"info": "הרובע היוקרתי של טוקיו, עם בניין Wako.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-akiba",
+{
+"region": "japan",
+"cat": "town",
+"name": "Akihabara",
+"cn": "秋葉原",
+"lat": 35.69889,
+"lng": 139.77404,
+"sub": "אלקטרוניקה, אנימה ומשחקים",
+"info": "רובע האלקטרוניקה והאנימה.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"maybe": true
+}
+],
+[
+"trips/yunnan2027/items/jp-fushimi",
+{
+"region": "japan",
+"cat": "culture",
+"name": "Fushimi Inari Taisha",
+"cn": "伏見稲荷大社",
+"lat": 34.96752,
+"lng": 135.77971,
+"sub": "אלפי שערי torii, קיוטו",
+"info": "מקדש עם שבילים מכוסים בשערים אדומים.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-pontocho",
+{
+"region": "japan",
+"cat": "food",
+"name": "Pontocho",
+"cn": "先斗町",
+"lat": 35.00425,
+"lng": 135.77121,
+"sub": "סמטת מסעדות ליד נהר Kamo",
+"info": "סמטה צרה עם מסעדות ובתי תה, טובה לערב.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-arashiyama",
+{
+"region": "japan",
+"cat": "nature",
+"name": "יער הבמבוק ב-Arashiyama",
+"cn": "竹林の小径",
+"lat": 35.01739,
+"lng": 135.67036,
+"sub": "שביל בין קני במבוק, מערב קיוטו",
+"info": "שביל בין במבוקים גבוהים, עדיף מוקדם בבוקר.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-ryoanji",
+{
+"region": "japan",
+"cat": "culture",
+"name": "מקדש Ryoan-ji",
+"cn": "龍安寺",
+"lat": 35.03346,
+"lng": 135.71809,
+"sub": "גן הסלעים",
+"info": "מקדש זן עם גן הסלעים המפורסם.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-kinkakuji",
+{
+"region": "japan",
+"cat": "culture",
+"name": "Kinkaku-ji, ביתן הזהב",
+"cn": "金閣寺",
+"lat": 35.03953,
+"lng": 135.72954,
+"sub": "ביתן מצופה זהב מעל בריכה",
+"info": "ביתן הזהב שמשתקף בבריכה.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-nijo",
+{
+"region": "japan",
+"cat": "culture",
+"name": "טירת Nijo",
+"cn": "二条城",
+"lat": 35.01401,
+"lng": 135.74854,
+"sub": "ארמון השוגון, עם רצפות מצייצות",
+"info": "טירת השוגונים, עם ציורי קיר ורצפות ש\"שרות\".",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-nishiki",
+{
+"region": "japan",
+"cat": "food",
+"name": "שוק Nishiki",
+"cn": "錦市場",
+"lat": 35.00502,
+"lng": 135.76557,
+"sub": "\"המטבח של קיוטו\"",
+"info": "רחוב מקורה של דוכני אוכל וכלי מטבח.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-gion",
+{
+"region": "japan",
+"cat": "town",
+"name": "Gion",
+"cn": "花見小路通",
+"lat": 35.00802,
+"lng": 135.77546,
+"sub": "רובע הגיישות",
+"info": "רחובות עם בתי עץ ובתי תה ישנים.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-byodoin",
+{
+"region": "japan",
+"cat": "culture",
+"name": "מקדש Byodo-in",
+"cn": "平等院",
+"lat": 34.8895,
+"lng": 135.80745,
+"sub": "אולם הפניקס, Uji",
+"info": "המקדש שמופיע על מטבע 10 ין, ב-Uji.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-sanjusan",
+{
+"region": "japan",
+"cat": "culture",
+"name": "Sanjusangen-do",
+"cn": "三十三間堂",
+"lat": 34.98817,
+"lng": 135.77178,
+"sub": "1,001 פסלי Kannon",
+"info": "אולם עץ ארוך מאוד עם 1,001 פסלים.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-kiyomizu",
+{
+"region": "japan",
+"cat": "culture",
+"name": "Kiyomizu-dera",
+"cn": "清水寺",
+"lat": 34.9943,
+"lng": 135.78444,
+"sub": "מרפסת עץ מעל העיר",
+"info": "מקדש על ההר עם מרפסת עץ ונוף לקיוטו.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-sannenzaka",
+{
+"region": "japan",
+"cat": "town",
+"name": "Sannenzaka ו-Higashiyama",
+"cn": "産寧坂",
+"lat": 34.9968,
+"lng": 135.78102,
+"sub": "מדרחוב אבן בדרך ל-Kiyomizu",
+"info": "רחוב אבן עם בתי עץ וחנויות.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-shirakawa",
+{
+"region": "japan",
+"cat": "town",
+"name": "Shirakawa ב-Gion",
+"cn": "祇園白川",
+"lat": 35.00669,
+"lng": 135.77637,
+"sub": "תעלה, ערבות וגשר Tatsumi",
+"info": "פינה שקטה של Gion לאורך תעלה.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-philosopher",
+{
+"region": "japan",
+"cat": "nature",
+"name": "שביל הפילוסוף",
+"cn": "哲学の道",
+"lat": 35.01886,
+"lng": 135.79447,
+"sub": "הליכה לאורך תעלה",
+"info": "שביל שקט לאורך תעלה עם עצי דובדבן.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-ginkakuji",
+{
+"region": "japan",
+"cat": "culture",
+"name": "Ginkaku-ji, ביתן הכסף",
+"cn": "銀閣寺",
+"lat": 35.0269,
+"lng": 135.79837,
+"sub": "מקדש זן וגן חול",
+"info": "מקדש זן עם גן חול מסוגנן ואזוב.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-kyocera",
+{
+"region": "japan",
+"cat": "culture",
+"name": "מוזיאון Kyocera",
+"cn": "京都市京セラ美術館",
+"lat": 35.01356,
+"lng": 135.78329,
+"sub": "אמנות, פארק Okazaki",
+"info": "המוזיאון העירוני לאמנות של קיוטו.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-narapark",
+{
+"region": "japan",
+"cat": "nature",
+"name": "פארק Nara",
+"cn": "奈良公園",
+"lat": 34.6829,
+"lng": 135.8546,
+"sub": "איילים חופשיים",
+"info": "פארק שבו איילים מסתובבים בין המבקרים.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-todaiji",
+{
+"region": "japan",
+"cat": "culture",
+"name": "מקדש Todai-ji",
+"cn": "東大寺",
+"lat": 34.68349,
+"lng": 135.8407,
+"sub": "הבודהה הגדול של Nara",
+"info": "אולם עץ ענק ובו פסל בודהה מברונזה.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-yoshino",
+{
+"region": "japan",
+"cat": "nature",
+"name": "הר Yoshino",
+"cn": "吉野山",
+"lat": 34.36833,
+"lng": 135.85883,
+"sub": "אלפי עצי דובדבן",
+"info": "רכס הררי שידוע בפריחת הדובדבן.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"maybe": true
+}
+],
+[
+"trips/yunnan2027/items/jp-shirakawago",
+{
+"region": "japan",
+"cat": "town",
+"name": "Shirakawa-go",
+"cn": "白川村荻町",
+"lat": 36.25412,
+"lng": 136.90574,
+"sub": "כפר בתי קש",
+"info": "כפר הררי עם בתים בעלי גגות קש תלולים.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-takayama",
+{
+"region": "japan",
+"cat": "town",
+"name": "Takayama",
+"cn": "高山市上三之町",
+"lat": 36.14169,
+"lng": 137.25951,
+"sub": "עיר עתיקה בהרים",
+"info": "עיר הררית עם רחובות עץ משוחזרים.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"maybe": true
+}
+],
+[
+"trips/yunnan2027/items/jp-kanazawa",
+{
+"region": "japan",
+"cat": "nature",
+"name": "גן Kenroku-en ב-Kanazawa",
+"cn": "兼六園",
+"lat": 36.56243,
+"lng": 136.66235,
+"sub": "אחד משלושת הגנים הגדולים",
+"info": "גן טיולים גדול מתקופת Edo.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"maybe": true
+}
+],
+[
+"trips/yunnan2027/items/jp-dotonbori",
+{
+"region": "japan",
+"cat": "town",
+"name": "Dotonbori",
+"cn": "道頓堀",
+"lat": 34.66903,
+"lng": 135.50157,
+"sub": "שלטי ניאון ואוכל רחוב, אוסקה",
+"info": "רחוב הבילוי של אוסקה לאורך התעלה.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-shinsaibashi",
+{
+"region": "japan",
+"cat": "town",
+"name": "Shinsaibashi-suji",
+"cn": "心斎橋筋商店街",
+"lat": 34.67335,
+"lng": 135.50137,
+"sub": "רחוב קניות מקורה",
+"info": "מדרחוב קניות מקורה וארוך.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-hozenji",
+{
+"region": "japan",
+"cat": "town",
+"name": "Hozenji Yokocho",
+"cn": "法善寺横丁",
+"lat": 34.66797,
+"lng": 135.50312,
+"sub": "סמטה ישנה ופסל מכוסה אזוב",
+"info": "סמטת אבן שקטה ליד Dotonbori.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-ajinoya",
+{
+"region": "japan",
+"cat": "food",
+"name": "Ajinoya",
+"cn": "味乃家",
+"lat": 34.66808,
+"lng": 135.50103,
+"sub": "okonomiyaki, ליד Dotonbori",
+"info": "מסעדת okonomiyaki ותיקה ומוכרת.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-kuromon",
+{
+"region": "japan",
+"cat": "food",
+"name": "שוק Kuromon",
+"cn": "黒門市場",
+"lat": 34.6667,
+"lng": 135.50705,
+"sub": "שוק אוכל מקורה",
+"info": "שוק מקורה של דגים, פירות ואוכל לאכילה במקום.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-osakacastle",
+{
+"region": "japan",
+"cat": "culture",
+"name": "טירת אוסקה",
+"cn": "大阪城",
+"lat": 34.68718,
+"lng": 135.5254,
+"sub": "טירה, חפירים וגנים",
+"info": "טירה מפורסמת עם חפירים ופארק.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-umeda",
+{
+"region": "japan",
+"cat": "culture",
+"name": "Umeda Sky Building",
+"cn": "梅田スカイビル",
+"lat": 34.70529,
+"lng": 135.49053,
+"sub": "תצפית שקיעה",
+"info": "שני מגדלים מחוברים עם תצפית פתוחה בגג.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-takimi",
+{
+"region": "japan",
+"cat": "food",
+"name": "Takimi Koji",
+"cn": "滝見小路",
+"lat": 34.70455,
+"lng": 135.49064,
+"sub": "רחוב אוכל בסגנון ישן",
+"info": "סמטת מסעדות משוחזרת בקומת המרתף של Umeda Sky.",
+"type": "place",
+"status": "idea",
+"rank": 2
+}
+],
+[
+"trips/yunnan2027/items/jp-botanical",
+{
+"region": "japan",
+"cat": "nature",
+"name": "teamLab Botanical Garden",
+"cn": "長居植物園",
+"lat": 34.61235,
+"lng": 135.52396,
+"sub": "אמנות אור בגן בוטני, Nagai",
+"info": "מיצגי אור בתוך הגן הבוטני, בערב.",
+"type": "place",
+"status": "idea",
+"rank": 2,
+"maybe": true
+}
 ]
 ]
